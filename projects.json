@@ -1,19 +1,19 @@
 {
  "discovery": {
-  "at": "2026-11-29T20:45:37Z",
-  "forkNetworkFound": 529,
+  "at": "2026-11-30T08:41:59Z",
+  "forkNetworkFound": 534,
   "seedCount": 83,
   "unavailable": 13
  },
  "projects": {
   "1464807522": {
    "created": "2026-11-20T00:25:27Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "66e6cafaac631539e446f43a0d5c211bcd7c2aef"
+    "1e59305492559c2cfa0a2212fc944ff18b329550"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xvalkyrie",
    "node": "R_kgDOV08wYg",
    "owner": "8598fac0b543",
@@ -22,12 +22,12 @@
   },
   "1465090372": {
    "created": "2026-11-20T06:54:47Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "01c642cf62a6d9978f535e2c438c488ebcb4cd39"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "ScarlettX",
    "node": "R_kgDOV1OBRA",
    "owner": "3340fc320f7f",
@@ -36,12 +36,12 @@
   },
   "1465568297": {
    "created": "2026-11-20T15:07:18Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "82ccaa5d4b3fdc1edb9cdd95c8dbab4ee7cde352"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "G6Recomp",
    "node": "R_kgDOV1rMKQ",
    "owner": "c3fbd0bb6f89",
@@ -50,10 +50,10 @@
   },
   "1465728637": {
    "created": "2026-11-20T17:43:52Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "ff9dcef0339b15cdc3487bdc0b3ab75bb63e7255",
+    "2e30cc5928d939bfcd82df68e275870146270821",
     "024619df23fd0c69a470c14c04b4316ebfd6e822",
     "02ea97edfa10c001eb232e0ef7a5e0fd2938edce",
     "0530cfaf45155296bd18f50906230ef51ed0b089",
@@ -86,7 +86,7 @@
     "f8da4cf7fa6521db4ad85e991497f1d602bef4a0",
     "f9b1ba2a2a31ca2eee402033233ea017a75763bc"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Xbox2Windows",
    "node": "R_kgDOV10-fQ",
    "owner": "6cd5375e4afc",
@@ -96,18 +96,18 @@
   },
   "1465852099": {
    "created": "2026-11-20T20:03:21Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "1bd9cee1e5b0f828a462a22334f9f503cec76536",
+    "d52ff48caade1f5350d513bfffd370396dadfeb6",
     "315abfda19807729871d9c55351bda9cd76d8fd6",
     "54225f5884a94cd23b7aab3f703a7c975070aa77",
     "6bab0c531ce205cdf3d3c8a4ef334146efdd32ac",
     "af2cecc40886a8682ecf3267f5328c6dc4b66ad7",
-    "d5148e4dc8c0863c98f1b741680ca512be851237",
-    "fedf8a38c12a20229f4dd69805b0faa323722712"
+    "bf81e7a15e9549ee95e92bc64c446d80759ef67e",
+    "d5148e4dc8c0863c98f1b741680ca512be851237"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV18gww",
    "owner": "40d12ce64126",
@@ -117,12 +117,12 @@
   },
   "1466014709": {
    "created": "2026-11-20T23:54:18Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "0e436b3e1c654765b193c1cb705918fbf101b10b"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "scarlett-layer",
    "node": "R_kgDOV2Gb9Q",
    "owner": "5b2b1970aa03",
@@ -131,7 +131,7 @@
   },
   "1466028817": {
    "created": "2026-11-21T00:18:13Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "66b92fbe48c82ecbb334eba19c872f0c538ff1fb",
@@ -166,14 +166,14 @@
     "ceb38a0b286f1f4b13529c4458ac80b952bae642",
     "cee85bfbad4e325a55a74f8d66d35335ed822779",
     "d15fa746c504170c14abd8f97765e9309e55789f",
-    "d36bb406a0b9217c1ac1d709227f5a27ddbde1fc",
     "d9b4632cd7d3e2a024f2810a3994098be749668b",
     "dbe2ec54c1126329eb3f8dfa8b1cd1d38795bff7",
     "dc628ed4c3cb3937e3ec143e972b41656405c968",
     "ed7e61b38b80e44de62f1500906bd38a41878113",
+    "f6d0c44f0c8147bf7e916cfa910ab64a9bd042a5",
     "ff77f8fe2cf0cf037b6af5989013d50ae8ad6c41"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "AnyXboxX",
    "node": "R_kgDOV2HTEQ",
    "owner": "26f5e59d6131",
@@ -183,13 +183,13 @@
   },
   "1466187599": {
    "created": "2026-11-21T04:47:46Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "e043ba44c9b894656939f21d4d33ef2c97e5f081",
     "c0f2c98f1f4e0cc39b7d3852a24fce3577395dde"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "OpenScarlett",
    "node": "R_kgDOV2Q_Tw",
    "owner": "7c47fcec4ee3",
@@ -199,14 +199,14 @@
   },
   "1466325515": {
    "created": "2026-11-21T08:08:39Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "a618736df799d21d9a565d08893355fc3c96fdf5",
     "14e873c2d00bcfb234ea21ed8692ebdbae6fafa6",
     "aeb4205e0309b3f32081e73aea9cee6daf2e4830"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xbox-emulator",
    "node": "R_kgDOV2ZaCw",
    "owner": "8fa773e780f4",
@@ -216,13 +216,13 @@
   },
   "1466336453": {
    "created": "2026-11-21T08:24:20Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "489fd5c0845315010cebf06762bb8bc95d5a6ea0",
     "00f48366d93ccf0cf4293445c730513e10a96ea2"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "g6shim",
    "node": "R_kgDOV2aExQ",
    "owner": "a57733aa522e",
@@ -232,12 +232,12 @@
   },
   "1466504257": {
    "created": "2026-11-21T12:07:28Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "4198b48c7d61c1915680b25bf4ceb7fbcd03e68c"
+    "e5d2e9131b0ea29632bfd7bf0102eed9f5f5d011"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "TuxBox",
    "node": "R_kgDOV2kUQQ",
    "owner": "e93ecab8241d",
@@ -247,13 +247,13 @@
   },
   "1466630994": {
    "created": "2026-11-21T14:35:25Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "48a98fcd31a9f5d6c8ba344592215c1539d6e7dc",
     "be560d84b27c93ca7f6d14a67abb38abced817af"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "OpenScarlett",
    "node": "R_kgDOV2sDUg",
    "owner": "47bbe68e2530",
@@ -263,13 +263,13 @@
   },
   "1466673182": {
    "created": "2026-11-21T15:20:54Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "8816a7ce0c0ffe620c4a17db90d3deb505a5bdc4",
-    "7cd02ca813475fdfe33e3879617b35ad17f06b69"
+    "1e997a0e4e3b23702e0abe40b5e167b842dca913"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "AnyXboxX",
    "node": "R_kgDOV2uoHg",
    "owner": "36b92fd2a412",
@@ -278,7 +278,7 @@
   },
   "1466706822": {
    "created": "2026-11-21T15:56:42Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "bbf4687b9dc4e6f175b8d5eb8de53a961b982700",
@@ -330,7 +330,7 @@
     "f4e859e9785435e8b6d3742b5dc9588bf9052bd2",
     "f9ecbb5c013d34468d1103e9f02e2412938118ff"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Xbox2Windows",
    "node": "R_kgDOV2wrhg",
    "owner": "19aff1c9f24b",
@@ -339,7 +339,7 @@
   },
   "1466709274": {
    "created": "2026-11-21T15:59:11Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "5de0b114f580ace9ac015954856feea2225fa6e4",
@@ -389,7 +389,7 @@
     "f8f4d539a5ab3749f12d1ed901d8d1421435f720",
     "f97be9b17bd2a63dd0db6cbf2e1ee3bdbef5bcee"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Xbox2Windows",
    "node": "R_kgDOV2w1Gg",
    "owner": "5896429a8d81",
@@ -398,7 +398,7 @@
   },
   "1466741943": {
    "created": "2026-11-21T16:34:26Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "c2ee10e4e905eb736e56953c52b749e18bcc7ede",
@@ -447,6 +447,7 @@
     "1d942ea82dbff38a8ee049b260c8d0fc07f237e1",
     "1dccf8319feebba97acf5997885c7cc936cc96a4",
     "1dd68d36aa0a2418d02aa97d371f32f4128896fa",
+    "1f517a05efdb76b13744ffc1b7a48be3270029b4",
     "1f9ae8432b0a9b52c2472ca85ee506f9b9561a66",
     "1f9ae8432b0a9b52c2472ca85ee506f9b9561a66",
     "20748ea6bc013948f47d4a233b6f21a709e936ec",
@@ -656,6 +657,7 @@
     "a07629344f45052886f977b29fae9b95e88e704c",
     "a07809427a1a6b760d5c986ffe432b8dc19189bc",
     "a19c48b6585e19a4da077e5e13ed49e256aac4b9",
+    "a26adcd7fbf91fa969cb2d81812709c2ff0d126e",
     "a2d66d6a5b910453ff10dd2e217f8831ebf9e873",
     "a2f31d3ba371b90959458480a3d093d31c817b9f",
     "a34eaed4d9a49626ca1e84c4f4a2f09f89c8a82b",
@@ -704,6 +706,7 @@
     "c1c963b7401f8b07ae0de16d40d060c75ea40734",
     "c1d62da162db9a8171a7ce190b2b50ba45b67213",
     "c22c0ac2481b9ac0adabb1a0c53f46d2059f536d",
+    "c2393f82f8f6fa9440f85bfc0a51224a23bc1066",
     "c35d24a8eacf7c839b79db9f5b8c0f94c3d40cee",
     "c3c2ce314625ad3dcf8169a79ef65660c5f7fb9a",
     "c3d701a6f664d1bea3456f926aacf936ebc3361f",
@@ -803,7 +806,7 @@
     "fdd9df7b33a50c33e0ae7c11cd282719059e1e9f",
     "fe348253a84a4d10dd61e3c8b2cff38cbfcfb91b"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV2y0tw",
    "owner": "ebdef6c68a4c",
@@ -812,7 +815,7 @@
   },
   "1466745224": {
    "created": "2026-11-21T16:37:49Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "9bdbb203ab907c983177ea5764d17a9585af3481",
@@ -885,7 +888,7 @@
     "f8f4d539a5ab3749f12d1ed901d8d1421435f720",
     "f97be9b17bd2a63dd0db6cbf2e1ee3bdbef5bcee"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Xbox2Windows",
    "node": "R_kgDOV2zBiA",
    "owner": "5bbdd83217f3",
@@ -894,12 +897,12 @@
   },
   "1466755883": {
    "created": "2026-11-21T16:49:38Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "0c7868b90e224e7a152c8feb5339084fe10573b5"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "PercyScarlett",
    "node": "R_kgDOV2zrKw",
    "owner": "472151ae4aea",
@@ -909,7 +912,7 @@
   },
   "1467008435": {
    "created": "2026-11-21T22:29:49Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "41839f26e8b57755f4fa31bf6dd05ff7404eea4a",
@@ -975,7 +978,7 @@
     "f8f4d539a5ab3749f12d1ed901d8d1421435f720",
     "f97be9b17bd2a63dd0db6cbf2e1ee3bdbef5bcee"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Xbox2Windows",
    "node": "R_kgDOV3DFsw",
    "owner": "5df80642ef8c",
@@ -984,7 +987,7 @@
   },
   "1467241605": {
    "created": "2026-11-22T05:25:16Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "624f5927da01e2f4079bf0f897459e3b23029043",
@@ -1137,7 +1140,7 @@
     "fea0d47ea2b5c25a1b1329b1bab4c6d63da20ebd",
     "ff2297cc7f045719bc6fdbb626ebf8715a4caa1c"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Xbox2Windows",
    "node": "R_kgDOV3RUhQ",
    "owner": "1c34d7002264",
@@ -1146,7 +1149,7 @@
   },
   "1467693037": {
    "created": "2026-11-22T15:22:08Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "b505c32b20fee62bafd51f86a87a26a6f48b5ecb",
@@ -1249,7 +1252,7 @@
     "f8f4d539a5ab3749f12d1ed901d8d1421435f720",
     "f97be9b17bd2a63dd0db6cbf2e1ee3bdbef5bcee"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Xbox2Windows",
    "node": "R_kgDOV3s37Q",
    "owner": "91a1be2bcb40",
@@ -1258,7 +1261,7 @@
   },
   "1467934750": {
    "created": "2026-11-22T19:56:55Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "ec71c2907bb09fee9c1df0d71d1041b9f8532f12",
@@ -1292,6 +1295,7 @@
     "133bb38ef5845c02ccbbd3ad38889f72ff18f847",
     "155deac4ce45dcd859b1394fd76de4fe1522e1f1",
     "1591557076e9b4bf353fb018f5400f61db6698a7",
+    "17ce5a89136405fca91dabfa0b98e97fae76a144",
     "1819e533cbb224644cacac1ee314606710ca0fc4",
     "19b5383383d356874860bf77ed9244042ca80853",
     "1a5db4b7d388667484bd460b2d305d2699ed5170",
@@ -1326,6 +1330,7 @@
     "362cede4bcb5668cb6649bea59dff1685174a789",
     "36dbe7f33cf6e951252767b551ca2666bde702d5",
     "38cf76b1a80d9d070a314a765ae901263f46033b",
+    "393900706b956a961267ed9e6ebcfbe3655172ec",
     "39d989ce5c66779064a7c664f56c588d9c8a3002",
     "3b12eb35ee8e96da96a9dbf34e93bfd4e70a520a",
     "3b94f17dbd4110eec5ec2544b73e32fdbfe4e05e",
@@ -1440,7 +1445,6 @@
     "9a2b9cd81f083a290f0dcf5ee6ad9bee0de5b44e",
     "9c05e76f0bcf8221ca84ae4af48b0ec5bebd750b",
     "9db7a26bdd756e17580b434c2fdbcb51e22bf929",
-    "9e987c4405ae3338fd7fa25716579e0cd2e7615a",
     "9efc1be668ec8e61a021310781673f7b37f9371c",
     "a16feab8b75030a9547ea140143fddb7023742d9",
     "a31f236679200ba675f612a4bcf99782c0f55c0d",
@@ -1494,7 +1498,6 @@
     "d5ec5d84e83163b3f2c4359f45edb5295f76468d",
     "d763b204d0080af8a76026571674b68f037b4a21",
     "d9536df46656e4156e059c79fdd4ffe3c22db2c1",
-    "d99425fb951a21e0396b6d9dcd193eb76adaa6d8",
     "dac64774fd823aa2602d37882bca832314592750",
     "dbca848d5e5f78f012c272ee4e5398c913a0402c",
     "dce8d0bc0e0323391c1d55058deb7531e526773c",
@@ -1533,7 +1536,7 @@
     "f97be9b17bd2a63dd0db6cbf2e1ee3bdbef5bcee",
     "feada14a1af1a40f40614910116065dd7eebd156"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Xbox2Windows",
    "node": "R_kgDOV37oHg",
    "owner": "1b8acb9ef978",
@@ -1542,7 +1545,7 @@
   },
   "1468072211": {
    "created": "2026-11-22T23:10:09Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T16:50:13Z",
    "heads": [
     "052abe6f28f7f2aba31b58273afa81e79fbac841",
@@ -1662,7 +1665,7 @@
     "f97be9b17bd2a63dd0db6cbf2e1ee3bdbef5bcee",
     "fb071338d4d82b0532b521b8c72bb8a740554840"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Xbox2Windows",
    "node": "R_kgDOV4EBEw",
    "owner": "bc25740a54e8",
@@ -1671,14 +1674,14 @@
   },
   "1468207981": {
    "created": "2026-11-23T02:45:46Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "b3524e6882e514d423c911fba2390100aac805f3",
     "b2da8d48deef57e9a101dbbdf6fbf4650885442c",
     "f6550b289611b71d4107d0b541bff7980514dcfb"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "ScarlettCompat",
    "node": "R_kgDOV4MTbQ",
    "owner": "aefb88fa75c5",
@@ -1687,7 +1690,7 @@
   },
   "1468326594": {
    "created": "2026-11-23T05:26:53Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T16:50:13Z",
    "heads": [
     "f6ae8866ca691c1e0ec8953bbb22d7db51c96d3c",
@@ -1740,7 +1743,7 @@
     "ead7d3ad6fe538264c8cd8ce89c12aa247b00db3",
     "f780c2abd24cbbb43d9006139ab555acfdf98ed7"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xbox-emulator",
    "node": "R_kgDOV4Tiwg",
    "owner": "98c9504ce46a",
@@ -1749,12 +1752,12 @@
   },
   "1468579536": {
    "created": "2026-11-23T09:57:42Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "e836e6068a06ea1ab193e292d56df8988041ce9c"
+    "eedd19fb81b8c1b2f135bf75101aabe2b6be0291"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "five-star-recomp",
    "node": "R_kgDOV4i-0A",
    "owner": "8581d608d185",
@@ -1764,17 +1767,16 @@
   },
   "1468964955": {
    "created": "2026-11-23T15:45:02Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "0d5dbe41f72e1922c76a899ca4936f8e0169fadd",
-    "0cf6d13e5637fc53803a27762fd0e2ac9f0d582c",
-    "76d708e03186bad5d43df743ea7526495649359b",
-    "b195a55aaff5995bbec0d9fad20fc96f232f1156",
-    "cc1dc1a2af1156c6140028ec5354dca46da77300",
-    "e540f9084be3f6fa54d635fda530b0a53e3e0159"
+    "ed0ba3e2bfbd8acfa20b3ffc4c9f32a72e443576",
+    "59cbe6b7494956ec89b224b3982f67e778a3710e",
+    "80804984daa2e42e6c7374bf8d42505c6aed735b",
+    "977e36d6ea5aa576cfcd9aa63c592d37304bf5a4",
+    "a07bf2dfb751e7cdcf6613a388c9b5e229c50675"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Xbox2Windows",
    "node": "R_kgDOV46gWw",
    "owner": "c7e0ade2b9a2",
@@ -1783,12 +1785,12 @@
   },
   "1469018747": {
    "created": "2026-11-23T16:30:37Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "9eca5bc5af03e20a77a98d6c022fa34d61dcb197"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Holy-Interoperability",
    "node": "R_kgDOV49yew",
    "owner": "0e776e45431f",
@@ -1798,12 +1800,12 @@
   },
   "1469022902": {
    "created": "2026-11-23T16:34:11Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "32683d8fe2841bddeb0b437109e97bc32cf55724"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "GTA6-BootTest",
    "node": "R_kgDOV4-Ctg",
    "owner": "ff8561a93d4d",
@@ -1813,13 +1815,13 @@
   },
   "1469344551": {
    "created": "2026-11-23T21:47:25Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "63bcca43c6a00a758510398fa43096ce7e4f7df0",
     "66d9dc3a3c64eae52ba112aeceacfbd1fe21cfd5"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory",
    "node": "R_kgDOV5RrJw",
    "owner": "10b8060c4bd6",
@@ -1829,12 +1831,12 @@
   },
   "1469353366": {
    "created": "2026-11-23T21:58:14Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "66b92fbe48c82ecbb334eba19c872f0c538ff1fb"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "AnyXboxX",
    "node": "R_kgDOV5SNlg",
    "owner": "0a1e65224d6b",
@@ -1843,12 +1845,12 @@
   },
   "1469354230": {
    "created": "2026-11-23T21:59:18Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "5de0b114f580ace9ac015954856feea2225fa6e4"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Xbox2Windows",
    "node": "R_kgDOV5SQ9g",
    "owner": "0a1e65224d6b",
@@ -1857,7 +1859,7 @@
   },
   "1469388731": {
    "created": "2026-11-23T22:42:21Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "8b957bec6f82495aec940944c6bf47faa02db590",
@@ -1892,7 +1894,7 @@
     "f40e1fea726d0e1e8f25c9b0f4fc1d58fc55df67",
     "f792c4d718610073e96b18155362e6478350a401"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV5UXuw",
    "owner": "ab46211f5051",
@@ -1901,12 +1903,12 @@
   },
   "1469417232": {
    "created": "2026-11-23T23:19:55Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "8b957bec6f82495aec940944c6bf47faa02db590"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV5WHEA",
    "owner": "2f280365a73d",
@@ -1915,13 +1917,13 @@
   },
   "1469435745": {
    "created": "2026-11-23T23:45:55Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "24d21a41423ebdceec7824272bdd83cd4f16c4ab",
     "d150bf3d0e1b6c758b2a75cb9b054a1940924f32"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV5XPYQ",
    "owner": "0a1e65224d6b",
@@ -1930,7 +1932,7 @@
   },
   "1469438150": {
    "created": "2026-11-23T23:49:28Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "14f488bca62f4cb63294a48324e89b548368ea33",
@@ -1963,6 +1965,7 @@
     "59c92385a68a2496a5082168f2ed89be0d4edfb4",
     "5c24bf25b3df46d4760bd6bcc3d4485721c9b056",
     "61441e3a132f7954dc9215301f77d962d093c0e2",
+    "63e8eb00d568ee120433d773c0b55fa6de1d4448",
     "6425862c23832226ce723a1f07d7511bd167b796",
     "6e05ca8f81be0dd41258b41208c00a864f5271da",
     "70b24460666b411df149646e760aded6edf1784e",
@@ -1977,7 +1980,6 @@
     "7e5a8e9d2bc75844dd30e184f8fadcbfd0404c5a",
     "803f4878193f9c4d5abbd671d65a7067971da36d",
     "8335d5c54c6b8f9f3f569fd7b0ce080a44ba9119",
-    "84e6f874795e82e543d9b3582954dd501d5a744e",
     "8893dc722c639eae3fcbd056a35521b7f10ae4ec",
     "88dff9f1502ef7ba26f7986faa79252b7ad089cf",
     "8ae3db6bd7caded6bdc8978ba2ae1ffbc365ebcb",
@@ -2017,7 +2019,7 @@
     "f1354280a4674432ae2b28d9819f892105096718",
     "fe62e76da3bf0ddc8660f644249cde2b428b14a6"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "AnyXboxX",
    "node": "R_kgDOV5XYxg",
    "owner": "c20337824ce9",
@@ -2026,10 +2028,10 @@
   },
   "1469441675": {
    "created": "2026-11-23T23:54:39Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "7bbc1d223b062b4ed325180c55e85016323588a7",
+    "dcba958e52efe681343fc25bbb9706b40420e222",
     "005f6ec20f81552052cf7563912a6dff153fb4de",
     "026362d0d0b74edb40abbd21bb1693364aeb3338",
     "0285d161d1008598cdc15caa0b41d235f5abd8ea",
@@ -2167,11 +2169,13 @@
     "633f5208ba0754d8be685e9288cc9e04c8e51588",
     "645a1ea904b8a6e44e90123fb22ef652c101481a",
     "68a826062501abe427b26625c2b682291850c21c",
+    "69454e705ad0581eaf6b2135e4f5248c3dab9785",
     "6a592eb96edb35468c6939989e1984d34707dfd9",
     "6aa8eb11c66e66cf38a8f789c76bf7c7200a842d",
     "6b09de493cef367f2fd48c1e73583a277732c9ff",
     "6c3603e883885197fc0c4ea801e0561562b90b8b",
     "6c8151d6e1a8e6e45bcd93f369e3aa05312496ec",
+    "6ce261718abb3abf0c0f731b8f9808be4f1add8b",
     "6cfe5ef1bacd9fc0ada04555eb96f2e8fa750cad",
     "6d0afc8cc8a6862b32c286530709662006879471",
     "6e067f94afac7fcc9d1f541228a52caa1e6fe2b3",
@@ -2186,6 +2190,7 @@
     "78afb4eaa1ee5e459b489423387ba6ee97a0663d",
     "793724fbf4b17d066a174c8ea1d9d374d8883575",
     "7b31674e1ead28893b313d3b05f8b9ddac861c93",
+    "7d0e8df1134fa6a4104eaa7754a82a38c7490091",
     "7e7a0d952aabff4fce5c9be58acd5a5067c641f4",
     "809eca2a9baf80673f6a375de943f7a234142c19",
     "82bdc54ffea152d60f3290ba6a3119bd54661ec2",
@@ -2326,7 +2331,7 @@
     "fde408da00b6fafbb15d90fa8d53976f5cc9ab41",
     "ff80152d2374b9680a082dd7350d5c79fa796969"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "mandy",
    "node": "R_kgDOV5Xmiw",
    "owner": "3d469253d5e5",
@@ -2336,10 +2341,10 @@
   },
   "1469448765": {
    "created": "2026-11-24T00:04:56Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "01722a170bf7030f61def0b15c139c649a4c638e",
+    "841e95dfeccff5cb76543556e3a5db4264b21c69",
     "00451869a9d99d9cfff8a44441192864b84884c2",
     "005af960a6727667b1cae044996332a34fbf4316",
     "0075aa93231b3430a4900f1a44ac2084bf3bcc95",
@@ -2353,8 +2358,6 @@
     "012319ac84536b5ddd80bc44d434daf17dc79c62",
     "0156d3ed4127eaea6503736fd1c1347a97963c0e",
     "0171c2ac483b7655466912662b15cf594ce8fbca",
-    "01722a170bf7030f61def0b15c139c649a4c638e",
-    "01722a170bf7030f61def0b15c139c649a4c638e",
     "0184ac8521447e8a830f1150e79aaa608935edd1",
     "019305725afaab5f9a48bef650dfa2c2edfde954",
     "019f4f02d152ac9c6bc12dc1e9fa6d40c13b79af",
@@ -2980,6 +2983,8 @@
     "83c7d77724e6a946c73b83a27d11d1389c9ef0e8",
     "83dd0896c98b973101c6a3b9bba7af2b6361e2f5",
     "83f840b4d1c228c62a9e80b1ec84029fb4e40e46",
+    "841e95dfeccff5cb76543556e3a5db4264b21c69",
+    "841e95dfeccff5cb76543556e3a5db4264b21c69",
     "845eddbed073f32cf408efb1ac26d7a36696b77f",
     "84776b021bd9bcf446b6e74e80ae380124a88b75",
     "8494b98cd06212379850232d370dfa7ac6209bb0",
@@ -3570,7 +3575,7 @@
     "ffbbf5262263be06dc7f201b9a93653d3aa461b8",
     "ffe5d3d495bcfe92d62fbb78eae011a695b98dc1"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Xbox2Windows",
    "node": "R_kgDOV5YCPQ",
    "owner": "00a5b83bbc49",
@@ -3579,15 +3584,15 @@
   },
   "1469463679": {
    "created": "2026-11-24T00:25:30Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "9d3e6c89f50d34910cc7f65a95bf417d339ca602",
-    "1440ffc9e2267f3bf40542b01da0024c13bb09c9",
+    "2550452e6d9a90592ad6d08a6f689305060d3027",
     "b49be1836844fe0b0cdb3211dce3cb7fb4e21ac7",
     "b91930b2d6db0755ebceaefe61e66dbd5640f887"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV5Y8fw",
    "owner": "7c916a69bccc",
@@ -3596,12 +3601,12 @@
   },
   "1469469998": {
    "created": "2026-11-24T00:34:50Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "246791612080cae89dc40cd20c5cdb8d92f90066"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "leonida-upstream",
    "node": "R_kgDOV5ZVLg",
    "owner": "86c7fceeb987",
@@ -3610,7 +3615,7 @@
   },
   "1469473119": {
    "created": "2026-11-24T00:39:00Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "1bd9cee1e5b0f828a462a22334f9f503cec76536",
@@ -3640,7 +3645,7 @@
     "f4c7bba3ed20aa968a54e0394a5d069c26b65956",
     "fe298296acc956286144bec89b4adbd05a4ebe0b"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV5ZhXw",
    "owner": "08c423ef42ae",
@@ -3649,10 +3654,10 @@
   },
   "1469478835": {
    "created": "2026-11-24T00:46:39Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "0f91e3e24fff41c04ca1a6dabde544c3e03075fd",
+    "7fadf90f70e54a685d1ce14c4ad938bcd3ea92bf",
     "014d52dedf837d1ac660a0bd256c4704be9eeb40",
     "056a9b5260700dac8d8c18fc8f6a86f84886a3f8",
     "090920e50ec0188eb1de524ef1975e9e83325968",
@@ -3663,7 +3668,6 @@
     "0dcdd14b3d89483d44ae4bec4156910a6f485f0d",
     "0ddd686cf7b8fa40dcc128c8ab7736b14ca73ba9",
     "0e8f23ea1d33eaa27964451a8d275ed1914e3245",
-    "0f91e3e24fff41c04ca1a6dabde544c3e03075fd",
     "142aa83e8f9653a967eb725cd254e0b17a800128",
     "1833821c65eff3ae6123e7627a34e37aa824a2f8",
     "1bb10cb071a2f69c2c93a3ec561b636ffe8bc00d",
@@ -3718,6 +3722,7 @@
     "7626b29744a49f62e263128b21910a5af1de0562",
     "784bbc84df8df8867cc63d3c4bcd980b1b378552",
     "7f576c6e23602e4c484450de07ec2b9a924beba5",
+    "7fadf90f70e54a685d1ce14c4ad938bcd3ea92bf",
     "7fc32de0dc1cc0f138b5be0199238e488f35d419",
     "846d01c8bb9fedebfcf0ac816315d5cf647127d9",
     "855b96ff29d096ca93b98b292465d1f1dd72f0cf",
@@ -3774,7 +3779,7 @@
     "f99a5a97323878435a7adf404fe1f6c2073820e6",
     "fe1f28492efa68568c4a7df23935b494cca44d77"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-forkAMD",
    "node": "R_kgDOV5Z3sw",
    "owner": "a73129d94f3e",
@@ -3783,7 +3788,7 @@
   },
   "1469488848": {
    "created": "2026-11-24T00:59:59Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "2997c9aca6ebf4577fed34ebdb3cb0a77dd9ec21",
@@ -3845,7 +3850,7 @@
     "fe87896d84ad581ac8a25b275d0889eaf938f2b0",
     "ff2ef9297438f2c81775edb6aeac36c618bbe8cf"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV5ae0A",
    "owner": "9ae455328150",
@@ -3854,11 +3859,10 @@
   },
   "1469500379": {
    "created": "2026-11-24T01:16:16Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "ffe310eb2098e52169f4c44db5ffdabf43a72622",
-    "0759751edd8db9e1d1c702a885156c00b777a287",
     "0a43566532c57b34a5397d6fdc91e419de32e8e9",
     "0b9c4cb8609b1c56afdf8a629958153b1c1c5979",
     "18be57b303b8e19e173bc40ab7a98b556c1c4834",
@@ -3869,6 +3873,7 @@
     "2aba35e906dc642b8a2760d42a102bdb21c4e763",
     "4532b36a119171a0724ba7f02babc17309323544",
     "4c053599c48a0929557e2afd287e769b7f5fa9b0",
+    "4dc2bfbb54271b37afc206a288c2b6550831a331",
     "5807688c17f8adce6b8b9e6d4fe9f1e7f3dfdc87",
     "6034385b9eb078884cba083d6df931e716c6e605",
     "621298d20a0418c0d05a96931b8e8255168d034b",
@@ -3902,7 +3907,7 @@
     "ddcc433ab57e42483cef6b1475ad29924242f640",
     "e9a9b20bc727464679a46398b6f9c3516e396ba3"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-fork",
    "node": "R_kgDOV5bL2w",
    "owner": "d6749313f264",
@@ -3911,12 +3916,12 @@
   },
   "1469500577": {
    "created": "2026-11-24T01:16:31Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "403cddaa14cd57845e7013b010ed3627358f9e97"
+    "df7425b9049164be24162066c2380ed5785281e7"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "leonida2",
    "node": "R_kgDOV5bMoQ",
    "owner": "a823e9b23828",
@@ -3925,10 +3930,10 @@
   },
   "1469511481": {
    "created": "2026-11-24T01:31:07Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "1bd9cee1e5b0f828a462a22334f9f503cec76536",
+    "d52ff48caade1f5350d513bfffd370396dadfeb6",
     "047019a20477ac418d23255243a00e6460ec3e53",
     "37b5ed3b04bc085cfec026cbe7d8853a7342b192",
     "3bc23e67a61bdd103fd0a48837e32616b1975fa7",
@@ -3940,7 +3945,7 @@
     "9a9adb44bed9ef231ea2653fbed19d4117e01b0a",
     "e6da808171fabebc0313417bb369f03e02fab0cd"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV5b3OQ",
    "owner": "5d8c329195da",
@@ -3949,12 +3954,12 @@
   },
   "1469524465": {
    "created": "2026-11-24T01:48:05Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "681b72e4c1e85fbb752fda8ba5aad8b1a9cc4153"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "XSXEmu",
    "node": "R_kgDOV5cp8Q",
    "owner": "e2bd36614a2c",
@@ -3963,13 +3968,13 @@
   },
   "1469537197": {
    "created": "2026-11-24T02:04:32Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "6b4ee303fabdd34bf4d59e53e4d05bfeba4a71af",
     "7d7d0a881a4b014a804efffc49078e17eac1c098"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "kta-vic",
    "node": "R_kgDOV5dbrQ",
    "owner": "5cf5ecb4d85c",
@@ -3978,13 +3983,13 @@
   },
   "1469543367": {
    "created": "2026-11-24T02:12:40Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "0fe06eb0f05459007ebfffc67bb9983acb3a832d",
     "2fa4927e0dea8676e235f7dcdb5c847f8514f606"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV5dzxw",
    "owner": "0536c8238202",
@@ -3993,13 +3998,13 @@
   },
   "1469558315": {
    "created": "2026-11-24T02:32:38Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "fa204595a488c60c6c5f905244f0172072c9c2a9",
     "da9dc8681f532f97bee45040438e2ae86909c12d"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV5euKw",
    "owner": "61d03e94b222",
@@ -4008,7 +4013,7 @@
   },
   "1469560584": {
    "created": "2026-11-24T02:35:42Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "4bb264b5961bc13dea5984d71890ecef14f0ed56",
@@ -4027,7 +4032,7 @@
     "e8319479a9dab5841322fbf02e8179fe1e488916",
     "f1e6604b38a942d66882113164ad4ef73c31e91d"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "cblvictoryvi",
    "node": "R_kgDOV5e3CA",
    "owner": "5c0a1b5da49b",
@@ -4037,12 +4042,12 @@
   },
   "1469566565": {
    "created": "2026-11-24T02:43:03Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "01d077663f71db8691df9860f9c1759403670e77"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xxl",
    "node": "R_kgDOV5fOZQ",
    "owner": "5aa3accd83e5",
@@ -4051,7 +4056,7 @@
   },
   "1469569381": {
    "created": "2026-11-24T02:46:38Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "6a8070c2a4b5c6321f722d16ef7c550d193a3f9b",
@@ -4064,7 +4069,7 @@
     "b775ff85760912faf6e75afd0589691c68afe6ac",
     "cb3902a4897ad5cdad4cb6a0091d639134d22537"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV5fZZQ",
    "owner": "216e5b3e6b9c",
@@ -4073,10 +4078,10 @@
   },
   "1469571854": {
    "created": "2026-11-24T02:49:47Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "edf0ff5d0227082035a317e2e81dd1898efcb221",
+    "dcba958e52efe681343fc25bbb9706b40420e222",
     "09970b7531519f7244e4daaf6c5718f2b8e40dc7",
     "0c3acdc03056908d30724e9fd2bcc7acc8021936",
     "0d27fdcf9a1e511bad33247b9753f3d3fa78d326",
@@ -4106,7 +4111,7 @@
     "e95d2c16baebb007b8129d5c53d8bc70b60aa6bc",
     "fd0a5390753c24c92428b6beadd41b704a93cbb1"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "leonida",
    "node": "R_kgDOV5fjDg",
    "owner": "fb0ad4864807",
@@ -4115,7 +4120,7 @@
   },
   "1469573772": {
    "created": "2026-11-24T02:52:09Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "97b8ad3192def18d491fe72ea3a55e204bc77a5d",
@@ -4139,7 +4144,7 @@
     "d49808d6bea531d08e4e2ce387dd498d4aadf606",
     "dd7970072684b3f6bffeb1d2a98755a10fb35393"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "TuxBox",
    "node": "R_kgDOV5fqjA",
    "owner": "eaf06f228b31",
@@ -4148,33 +4153,48 @@
   },
   "1469585003": {
    "created": "2026-11-24T03:07:05Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "2063ca130fda7060cffc6113ab52e6175bd8166f",
+    "05544b06a816a6100166204feeae79eb680a198a",
     "00620ea11d6e98620e86dcd3acf13fde55fd7277",
-    "07a4a2939c090c3af0ea42fc55082679130784c9",
+    "00620ea11d6e98620e86dcd3acf13fde55fd7277",
+    "049cced891d681459ce0e8916eeda23830ed7b06",
+    "05544b06a816a6100166204feeae79eb680a198a",
     "0eb84449629fae0a769afd4e5c571edf6f0bfd4d",
-    "19501f15c79861cda3f1ec10fa7c7e7e058d1639",
-    "336d3bcf15971190c132870b140a5cfe89947aaf",
+    "315cca12ea827f2060a44718ef567f2bbf2a8429",
+    "44293b72754c13e64fe8e1c81fb2ffa7edcb3ee3",
     "48177f6a060c51e451918574c323732f6004c0f6",
-    "84a3cd4885bfa1c9d2119386c9d136cc5aa23a6a",
+    "5009a815f9611970824626740a0449bf053657bd",
+    "523eccb6b265b328dfcf0f6ffd0e4cd566a13eaa",
+    "5441f99af75cbe1ea380fb2338a01fa521592f7a",
+    "5441f99af75cbe1ea380fb2338a01fa521592f7a",
+    "568c5e5d2b19f97a9e5562c0e6923581eb6fa360",
+    "5d986fe1373cf3e7c78ddc4689e7da462d133178",
+    "6056ebb02274b22d478d7dbf961dbd82f77bbd9e",
+    "7a24bdfd9cc7116a4c55e530331578774220ba83",
     "8a49b91fd0b60fa8cd02a3138268f8c2eaca7528",
     "8c16fa7560e1d11cbc11c0861aa899e85a240ad9",
+    "941488d316ceac73053c27514a34ea61f435922e",
     "96f327699ea11d1373a674ea92ce9b97f1f6b4ec",
     "97a7213c2ecf1bfce23cae70146df0ef81f1e707",
+    "97fb79bc4ea7a49a5de32eb63cc820e66899fcf0",
+    "9fdc0505d0e60cabb803020321677feebba454c6",
     "a1745b86d298e99f3bc91534156e9f7cb201012e",
+    "b3f64eee49ade9ee07f599383878160b05819185",
     "b53fbc693d3d74078da6b413d8baae0d3ec9c16a",
-    "bb4456a72f65467a3c36b62362b464363d1056be",
+    "be8a1f7e7c9ef667f8e9f637d1f55335f68f1d4b",
     "c174c244b72e3098961bab6830f262866e72f026",
     "c60f463f48ace909d473def50a10270e80f35112",
-    "cfa7ac4e8509c645b96181a04532dfecc425d2d1",
+    "caba5fa610cd843ae944bbf8c2796ab33d2c33e0",
+    "d16c1e79b18bbc6e71271cb94f2a34c592a24274",
+    "d3fbbee601ef95414ceaa4a9370930a6cdfa58fe",
+    "e509dfb7be29256ed972aaf5318db357027242ef",
     "e64f816bb4e838b66e6c1901b7b83513c7a903be",
-    "ea3518362239f5223603892fbe4c19f6de3fca81",
-    "eb86b2439cae587a009ae61f855a25daceac86b2",
+    "f09f562aefd2727dbea1d042e3cf5c3a0b9aa12f",
     "fd3e6486ca47f70175dc11d02282d9ca3eba2d80"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VI-BR-PORT",
    "node": "R_kgDOV5gWaw",
    "owner": "4b5fc4deab45",
@@ -4184,7 +4204,7 @@
   },
   "1469586115": {
    "created": "2026-11-24T03:08:35Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "63cdc25bc0d2b59cc2af85e6e23f619dfaf72866",
@@ -4207,7 +4227,7 @@
     "cfed80cff0cd8a06aee72d6898daf2955dcf3690",
     "d08648bc1e7eb655a94b961e8727221955fecce0"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV5gaww",
    "owner": "d86a517b3a28",
@@ -4216,10 +4236,10 @@
   },
   "1469586166": {
    "created": "2026-11-24T03:08:40Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "5d564a983398c0fa44c50dfd28c456dfe543f5a3",
+    "ce70393ea7f006f61226508ae268660076fe95ad",
     "041ffd85a811dd8dc451ada310ec482b6c38a261",
     "11cef881fa6dd5430db8a2215233128cdc55b5dd",
     "1ce618633e89c0c7d3092244150b5cea06f4ee8b",
@@ -4266,7 +4286,7 @@
     "f03d4a43304daaf9e0c35c2e1f0d0281941f1106",
     "f423d27961920b496803ab108bd414151646f6f3"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-macOS",
    "node": "R_kgDOV5ga9g",
    "owner": "b3709b516fbb",
@@ -4276,7 +4296,7 @@
   },
   "1469604019": {
    "created": "2026-11-24T03:32:08Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "d2a4bae1f49533ef5cb512fd1b1ba1513f2e1989",
@@ -4524,7 +4544,7 @@
     "fcbf76bec21456a0fe25a714c09b0801d350c7b4",
     "fe530463ae293e5b082b516c0506804db31e0e7b"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory",
    "node": "R_kgDOV5hgsw",
    "owner": "0633abfcae39",
@@ -4533,10 +4553,11 @@
   },
   "1469655974": {
    "created": "2026-11-24T04:39:05Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "ee0c171238836d18c710d66ef8fcf44f83d2f66e",
+    "07e9056992dcf9d27de4641040992ebcee8a5ac3",
     "08856b738bdecf12ebfcd70f7d9e3aa2ac4a4afb",
     "0ac73447fcfdb37fb82c5229221e7f632bcee0c4",
     "0e0d3838111c232910bbf1368d6abed27d5f5241",
@@ -4627,7 +4648,6 @@
     "e4d7505ac96a1ad97665b77c114715e472a49eb8",
     "e5bcc02a99cad5cc788e2b5648fc1a05b3ccb259",
     "e70dfb62b0d85eb52557c7fb584e67f1df0b934e",
-    "e9f453134c4d77d058ea3e7b9d50df5b447680af",
     "ea7825c072e752d8416f77a3b54bf5efecea7dad",
     "eba9f1e9351be01c5c69c7716e977cdb2d1d32f8",
     "ec9247f408f29566eba17bb17707aa12c93d777b",
@@ -4641,7 +4661,7 @@
     "f9f493f6f505445be8472ed73d7f1cbe704514d2",
     "fef0278ec1f7c098a04100ab6e3fa195e07e66fd"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "project-flamingo",
    "node": "R_kgDOV5krpg",
    "owner": "dd31ab0fec45",
@@ -4650,13 +4670,13 @@
   },
   "1469771151": {
    "created": "2026-11-24T06:54:48Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "644ff1fb1d20ed5d9a711d7352323d38e0b603bb",
-    "be360dbf88242c36edef9068e3eb1387c77f1366"
+    "67de4da535ee7c6c586b23acc0ee85230987d319"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory",
    "node": "R_kgDOV5rtjw",
    "owner": "e26edff6ee6b",
@@ -4665,13 +4685,13 @@
   },
   "1469772078": {
    "created": "2026-11-24T06:55:44Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "1bd9cee1e5b0f828a462a22334f9f503cec76536",
+    "d52ff48caade1f5350d513bfffd370396dadfeb6",
     "08a4376053f26ab3b25318b5450b52f471537c72"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV5rxLg",
    "owner": "34e79ef37f50",
@@ -4680,13 +4700,13 @@
   },
   "1469776532": {
    "created": "2026-11-24T07:00:13Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "d8bd9a38204667f3ca7dd9eeffcc2f1c937b07b0",
     "2150ddc1fd0e2c73721b41f55325ab9ae6813f9f"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV5sClA",
    "owner": "5896429a8d81",
@@ -4695,7 +4715,7 @@
   },
   "1469860994": {
    "created": "2026-11-24T08:25:32Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "98a46e42525bb1e91770d96a4b58bd660e8db938",
@@ -4711,7 +4731,7 @@
     "b327d6970840f16364419b2b8726c838d472a99d",
     "bed544a1d36db77b6e675594ceac5da692b5756c"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "leonida",
    "node": "R_kgDOV5xMgg",
    "owner": "b780e72fd0f4",
@@ -4720,14 +4740,15 @@
   },
   "1469893123": {
    "created": "2026-11-24T08:55:24Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "ec91d695ca5ffebbf327c2127ea49d89547a4e81",
-    "0004f9c3dfedc8b6da558ff2df9b811bcf8f925b",
     "0667ec19ebc673545dd9e950a5f0d6ee455ccba3",
     "0f71e76707127a1cf09d4351740759d790ed312f",
+    "155317822f98f2ae548a093f674a8eda5537aaa6",
     "1c5e2dcab1921e171b9bb507ce7aeba52ae136db",
+    "206bb4b68825cfbd586a09e5f6768be98655bbe2",
     "242d32db8c6c2d6d28b8041e1ac12654374e721e",
     "245c959ea0a109904b0fb6f1f6f1bafee241f8f4",
     "3a0a26b778c48afb97fef54fee51b5c076b7db42",
@@ -4748,10 +4769,9 @@
     "a7d86d8c769f944de0e1c406e41795ca1753707d",
     "ab95ff8427caa30a5f87d85af097580d7e7d086f",
     "c05912ee4c93d7e7abbe0fc6dd3a9c38cfed87f1",
-    "caf4fc3698927c0e529209ab08c2bceb4dc1c672",
     "ec91d695ca5ffebbf327c2127ea49d89547a4e81"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "leonida",
    "node": "R_kgDOV5zKAw",
    "owner": "ed084141285d",
@@ -4760,7 +4780,7 @@
   },
   "1469910497": {
    "created": "2026-11-24T09:11:19Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "11a278a993652c6d0b39399531282d10705daddc",
@@ -4797,7 +4817,7 @@
     "fae14df94ce822aab8c42b347eb71b75d1281a7c",
     "fb925b13e9fb98c5dd98d6c3ade4d6b8e3308bd9"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "TuxBox",
    "node": "R_kgDOV50N4Q",
    "owner": "b62cbfeffe39",
@@ -4806,10 +4826,10 @@
   },
   "1469938415": {
    "created": "2026-11-24T09:36:26Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "ee24dbfdfa9442c88d8445d87c156e5786e6f186",
+    "dde2cf1a08c66099fed79389b858f96ca9ef3711",
     "0a47889cd34a012c3002d1e77f422e2d5c990884",
     "0fdec5f6755673b4d9836692692955eed9201abf",
     "1a531f7e974ff3de72474180e79ca75597380f21",
@@ -4819,6 +4839,7 @@
     "2d038ee0cca29280c3d48cf29bb7e5e37a2c0c41",
     "2ec5f8b86d199d6d4619965a494c78161f74ba9c",
     "39c0ef6063b243ec379193055db7c6c54fdf2c9e",
+    "3c6f246f7ee5adbcd3c758048f331c2f47d1a3a7",
     "42d218b23a8d56b9ac20e63e4175bbcce768fc26",
     "4da681c28d58674c267733f5cff1583d498fa53b",
     "5b2d210f6a23fe5ea74df3ff91052cf5caaa4cd2",
@@ -4829,6 +4850,7 @@
     "67bb1a79cc325e067c8b56cd8cf12b6c2cf256a9",
     "69c1a7a1e321fd389920893c8b3440a24c47df21",
     "71c24597a3b52049ae4ff6cf0c4d1b8967741009",
+    "73e48085fb639a0fa3538e801cf7f998909f1579",
     "7a1df6175879e1fb45ea8f6a64c6df88702bdc98",
     "7adfda25d1be8567293bb092a3ccffba5975e191",
     "7b87dd55964158804ee6cea57d786f7006903e8a",
@@ -4848,7 +4870,7 @@
     "fa5a40ede67a2d49346185ce743d5c6d64c13ac7",
     "fc9c3bd909e7c3647acfbf0281b750b2ad34951d"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "ScarlettPort",
    "node": "R_kgDOV5167w",
    "owner": "94bfdb811151",
@@ -4858,7 +4880,7 @@
   },
   "1469941612": {
    "created": "2026-11-24T09:39:13Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "2017e1bb35223e12406e76931029d315bbf20c6c",
@@ -4872,7 +4894,7 @@
     "b4081238df34b180d575e7f307128332b14713ae",
     "d04a5c4f7cbbe5b8e5982507033689526b09c38d"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "x2w-patch-backports",
    "node": "R_kgDOV52HbA",
    "owner": "b3c39e21395e",
@@ -4881,7 +4903,7 @@
   },
   "1469945250": {
    "created": "2026-11-24T09:42:26Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "eedd72e309647529bc3a025b1b13a9ef329c9233",
@@ -4892,7 +4914,7 @@
     "165402ddebb9f3a7e0cfc26b5223d9add488071b",
     "16b5b540c0085f7ef7fd03aad67342c84e3e8ac9",
     "198b5c5bcdd5c17934da836dceacb97dcb3c3cbd",
-    "1d0867c4a76184fce5eccc51b64c92a7400adb03",
+    "1aefed0dacd492a040909c9a423f270ebdab84f4",
     "1ff35186d372e7d7d6755f7205e557cfbc30116a",
     "296508e19d65f18209c3cc78d2a6cbcaaf12949a",
     "2a79af5a81ac6a62bdee7711d0fe84a0d1ae5725",
@@ -4921,9 +4943,10 @@
     "ca9e45dbd136feae14936ffbbe300d18bcda48c7",
     "cd92de745fa4e385f11b3b21025afad886d32cb3",
     "d16eb1ff0a55cbc3bd09730a66aa9abe2266f7ea",
+    "d2befefad70eb5de8f7e1bbdf547a971b4dabec7",
     "de8cb53d5498ce914ba82bc02c6a3f39dc03f3bf"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "leonida",
    "node": "R_kgDOV52Vog",
    "owner": "04c605304a21",
@@ -4932,7 +4955,7 @@
   },
   "1469952781": {
    "created": "2026-11-24T09:48:49Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "63bcca43c6a00a758510398fa43096ce7e4f7df0",
@@ -4987,7 +5010,7 @@
     "f8df6ee37676be292da706c2fb3cb5dc85275a8f",
     "fb5546dc8d108c57db7dd812b3f31ffd98a583ee"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory",
    "node": "R_kgDOV52zDQ",
    "owner": "edd88b8f4c6d",
@@ -4996,12 +5019,12 @@
   },
   "1469971590": {
    "created": "2026-11-24T10:05:17Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "15779f8197fe846b0cdf4509c15a8ef00433e216"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VItoriaBr",
    "node": "R_kgDOV538hg",
    "owner": "cf3915725a07",
@@ -5011,12 +5034,12 @@
   },
   "1470001718": {
    "created": "2026-11-24T10:31:26Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "66b92fbe48c82ecbb334eba19c872f0c538ff1fb"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "AnyXboxX",
    "node": "R_kgDOV55yNg",
    "owner": "34e79ef37f50",
@@ -5025,12 +5048,12 @@
   },
   "1470006413": {
    "created": "2026-11-24T10:35:42Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "60c54c45b225c3c7ba76e5633e2a0b303718d032"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "gta-vi-astral",
    "node": "R_kgDOV56EjQ",
    "owner": "35ba6ab5eff5",
@@ -5039,7 +5062,7 @@
   },
   "1470010601": {
    "created": "2026-11-24T10:39:15Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "11a278a993652c6d0b39399531282d10705daddc",
@@ -5133,7 +5156,7 @@
     "ff033aa844200a0f3528f5f935dddd27bf317e03",
     "ff28edef917e1bea556c1d38bc24cda43e5910e9"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "TuxBox",
    "node": "R_kgDOV56U6Q",
    "owner": "8abbfd61f790",
@@ -5142,7 +5165,7 @@
   },
   "1470032683": {
    "created": "2026-11-24T10:58:15Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "a00b2f79bf3f20abc4aec3de1f957c82fc0bd4cf",
@@ -5154,7 +5177,7 @@
     "d6333ffa2354131a6577e532249a77683be5db4b",
     "fef9f6230f8c91e4f3181aa0e3d055a39866b030"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "CCS03",
    "node": "R_kgDOV57rKw",
    "owner": "c742609f3107",
@@ -5163,7 +5186,7 @@
   },
   "1470048975": {
    "created": "2026-11-24T11:13:15Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "21625bca8c675c62f9dbffc318ce6a59d57faf31",
@@ -5455,7 +5478,7 @@
     "fde408da00b6fafbb15d90fa8d53976f5cc9ab41",
     "ff80152d2374b9680a082dd7350d5c79fa796969"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "leonida-continued",
    "node": "R_kgDOV58qzw",
    "owner": "c8e5a994b009",
@@ -5464,7 +5487,7 @@
   },
   "1470065186": {
    "created": "2026-11-24T11:27:58Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "3359acedc49755df51ff3277de31c1967aa335eb",
@@ -5497,8 +5520,8 @@
     "5c38af513302d8271512e94443c553fcc9d0bfa0",
     "5c5d6c99704289119adf2d3480ff2972048fb49e",
     "5fa374c15f3229ef5a97fe1218812be0fb282bc1",
-    "5fab16c0ea1f752295ba28a90768efb738937f4a",
     "60bad4782fb6b1824cb699268b4b7b1256530286",
+    "625764ebc96f0f7a392906a19c18caf6dc558fdc",
     "688fb91dffff4f0e4cf61f6fa9e9e93881f2a38c",
     "6a43a0a86892597c0ca3421fd2f8766617e86ba3",
     "6d22c2a82b6f97be9442e93d36225fd811ac825e",
@@ -5523,6 +5546,7 @@
     "ab3ba5691b7b3b71fe83559c690854f6bf42ac44",
     "ab44ab12afffae746f8acb46b6c807ff7da62dc4",
     "af733c868d90472329a7245da547037f60abfa04",
+    "b08d51c0cb61eae15356049cd8c812d8d14979e8",
     "b0ac7a80f0ae25ce9ebabaa3001b6fa2ea305b21",
     "b1d75580dd76c85efd51ddcbf7e894a33e776d06",
     "b583c1510bc7b06c52c70b52c8a58db39f26e887",
@@ -5545,7 +5569,7 @@
     "f6eed0d65939a4f1aa9f51ebc335febb704b14fe",
     "f6ff3be414eb41350fe215c84f007f749595b547"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "AnyXboxX",
    "node": "R_kgDOV59qIg",
    "owner": "f16093a45655",
@@ -5554,7 +5578,7 @@
   },
   "1470068074": {
    "created": "2026-11-24T11:30:34Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "21625bca8c675c62f9dbffc318ce6a59d57faf31",
@@ -5798,6 +5822,7 @@
     "ce27f4dfe843cca8d72a417816155bd077562e93",
     "d01ed69b068a58d81ae645ca6c05606250573650",
     "d077c5a4c766080976d4fc10e8326d84fa6610d6",
+    "d1539971a96ff2b4ee287489441909d343b9a89c",
     "d165a3d6fbe0b4ca943da0d85a3f00c956160174",
     "d1a1e249f4fafbb9d9d7d8129c1f2438c9ad2608",
     "d24ef75598fcc3e7b72ca65f0feb22fa3d2a828e",
@@ -5851,7 +5876,7 @@
     "fde408da00b6fafbb15d90fa8d53976f5cc9ab41",
     "ff80152d2374b9680a082dd7350d5c79fa796969"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "leonida",
    "node": "R_kgDOV591ag",
    "owner": "49e0de12166f",
@@ -5860,12 +5885,12 @@
   },
   "1470083426": {
    "created": "2026-11-24T11:44:09Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "b505c32b20fee62bafd51f86a87a26a6f48b5ecb"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Xbox2Windows",
    "node": "R_kgDOV5-xYg",
    "owner": "016c2fc5ed5d",
@@ -5874,12 +5899,12 @@
   },
   "1470084298": {
    "created": "2026-11-24T11:44:58Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "53e15847bf2e1cc1e30d46bc55b29400462b8860"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "AnyXboxX",
    "node": "R_kgDOV5-0yg",
    "owner": "016c2fc5ed5d",
@@ -5888,7 +5913,7 @@
   },
   "1470112210": {
    "created": "2026-11-24T12:09:23Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "6b38848c3ef83dfd6672b9bb57138ba79215e13c",
@@ -5903,7 +5928,7 @@
     "fa57dc551722662b6748502fa7fcd8763a8f6760",
     "feb1e53c4a2f28a4a782cef80d1261002c7ec1c5"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory",
    "node": "R_kgDOV6Ah0g",
    "owner": "709f05c69288",
@@ -5912,7 +5937,7 @@
   },
   "1470119747": {
    "created": "2026-11-24T12:15:51Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "b15d8821bffcd8fbc98e56f41daf07fc91118192",
@@ -5990,7 +6015,7 @@
     "fa6d16c6bb0add0cc6c069d3df445f22f14508f6",
     "fcb4b0b6900f9c1614fbd0ed1394303bc457e91b"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "AnyXboxX",
    "node": "R_kgDOV6A_Qw",
    "owner": "658f6296d21f",
@@ -5999,7 +6024,7 @@
   },
   "1470124126": {
    "created": "2026-11-24T12:19:36Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "e2298b0068223370dc079c576b13224ac8712021",
@@ -6017,7 +6042,7 @@
     "d4c76f80f84c5092a9d6ebe2c39695880330053a",
     "fa35267b745001460dab277216f46c0f151bbcf0"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "XTP",
    "node": "R_kgDOV6BQXg",
    "owner": "be759db2d5e2",
@@ -6026,16 +6051,17 @@
   },
   "1470126956": {
    "created": "2026-11-24T12:22:06Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "fd636d09153029330260c4fccff77fb147c81fa5",
+    "e5d2e9131b0ea29632bfd7bf0102eed9f5f5d011",
     "1bce402866d7cc78564a31d78a3f44e04bb200cd",
+    "4d9a48a0e4db5b9e4bdbe36f7a87f6fb8cd4229b",
     "78abe5dd03e10d4c8f9ca79e57e1128aead0ff31",
     "b0f14212fa07f89f2ef3a97bb150585d3a1897af",
     "d8b212d9891af31b3e8ee9bdc81bd4da62704a15"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "TuxBox",
    "node": "R_kgDOV6BbbA",
    "owner": "b55014a40e25",
@@ -6044,14 +6070,15 @@
   },
   "1470174307": {
    "created": "2026-11-24T13:02:16Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "5f45ae2a73b2b29ef31ba3562649df8b6de4b7fd",
     "354e6ba091fa1e996e8fe88774c5306c3f6f622f",
-    "3f9a603c74a66d51de2158f88e02bc4215809e2f"
+    "3f9a603c74a66d51de2158f88e02bc4215809e2f",
+    "e00446bdb170805d3650bb6efcfa98ed506bb5c5"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xenstride-public",
    "node": "R_kgDOV6EUYw",
    "owner": "17fcaca8c69a",
@@ -6060,14 +6087,15 @@
   },
   "1470179366": {
    "created": "2026-11-24T13:06:35Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-27T01:52:38Z",
    "heads": [
-    "2f4d462e30be322dbf7a0207027c2c05efdbb700",
+    "aa13b0216a5f0f88ac64a10d436b2a1c59981d2f",
     "20c03fc8d26ec17710ebecaf0e688493561fb8b5",
-    "810a2520b7de59d80c6f1a30995879592722d172"
+    "810a2520b7de59d80c6f1a30995879592722d172",
+    "e5ac41f15368de5ea3c5c54c9038246379ac679b"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIcky",
    "node": "R_kgDOV6EoJg",
    "owner": "67bf4e395c56",
@@ -6076,7 +6104,7 @@
   },
   "1470207939": {
    "created": "2026-11-24T13:30:09Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "2d73c242fddfe26d57b52ee150704e6c3b23cff4",
@@ -6391,7 +6419,7 @@
     "fde408da00b6fafbb15d90fa8d53976f5cc9ab41",
     "ff80152d2374b9680a082dd7350d5c79fa796969"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "leonida-continued",
    "node": "R_kgDOV6GXww",
    "owner": "8446bf093df2",
@@ -6420,7 +6448,7 @@
   },
   "1470237533": {
    "created": "2026-11-24T13:53:23Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "ffe310eb2098e52169f4c44db5ffdabf43a72622",
@@ -7093,7 +7121,7 @@
     "ff79cff79a077fe0c1c34faae4c03f026648f91b",
     "ff810291b3c4baf339200de62988e6bc0a1c865b"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory",
    "node": "R_kgDOV6ILXQ",
    "owner": "934833f03a92",
@@ -7102,7 +7130,7 @@
   },
   "1470263408": {
    "created": "2026-11-24T14:14:12Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "d8811ad047a7c334da33da934f6d5f826e61d795",
@@ -7415,7 +7443,7 @@
     "ffadf0017e2600762714386cb2981019f2d2f56c",
     "ffe310eb2098e52169f4c44db5ffdabf43a72622"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "ScarLight",
    "node": "R_kgDOV6JwcA",
    "owner": "06cbd97355bf",
@@ -7425,7 +7453,7 @@
   },
   "1470274872": {
    "created": "2026-11-24T14:23:09Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "d0da7dade8b688f2e0f7f23f4155d6cbb438809e",
@@ -7698,7 +7726,7 @@
     "fde408da00b6fafbb15d90fa8d53976f5cc9ab41",
     "ff80152d2374b9680a082dd7350d5c79fa796969"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "leonida-continued",
    "node": "R_kgDOV6KdOA",
    "owner": "6dcbca1810dc",
@@ -7707,7 +7735,7 @@
   },
   "1470289299": {
    "created": "2026-11-24T14:34:03Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "ffe310eb2098e52169f4c44db5ffdabf43a72622",
@@ -7719,7 +7747,7 @@
     "78524a786676cd452f6d49f8a83b4283678560e3",
     "b83c07d54531dd5efd310a6087cbb545d13f116e"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory",
    "node": "R_kgDOV6LVkw",
    "owner": "eb556f066cf9",
@@ -7728,12 +7756,12 @@
   },
   "1470309212": {
    "created": "2026-11-24T14:49:14Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "b804cce86127640211236096f4683267784929ef"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "HybridGt",
    "node": "R_kgDOV6MjXA",
    "owner": "520302a20e50",
@@ -7742,10 +7770,10 @@
   },
   "1470344626": {
    "created": "2026-11-24T15:17:30Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "1bd9cee1e5b0f828a462a22334f9f503cec76536",
+    "d52ff48caade1f5350d513bfffd370396dadfeb6",
     "315abfda19807729871d9c55351bda9cd76d8fd6",
     "54225f5884a94cd23b7aab3f703a7c975070aa77",
     "6bab0c531ce205cdf3d3c8a4ef334146efdd32ac",
@@ -7753,7 +7781,7 @@
     "b374f40e01edb9ed3ca260ac3ae4b35ce86dcd54",
     "d5148e4dc8c0863c98f1b741680ca512be851237"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV6Otsg",
    "owner": "6d92f3d702b5",
@@ -7762,10 +7790,10 @@
   },
   "1470345655": {
    "created": "2026-11-24T15:18:18Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "ff9dcef0339b15cdc3487bdc0b3ab75bb63e7255",
+    "2e30cc5928d939bfcd82df68e275870146270821",
     "024619df23fd0c69a470c14c04b4316ebfd6e822",
     "02ea97edfa10c001eb232e0ef7a5e0fd2938edce",
     "0530cfaf45155296bd18f50906230ef51ed0b089",
@@ -7798,7 +7826,7 @@
     "f8da4cf7fa6521db4ad85e991497f1d602bef4a0",
     "f9b1ba2a2a31ca2eee402033233ea017a75763bc"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Xbox2Windows",
    "node": "R_kgDOV6Oxtw",
    "owner": "6d92f3d702b5",
@@ -7807,13 +7835,13 @@
   },
   "1470354173": {
    "created": "2026-11-24T15:25:04Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "4198b48c7d61c1915680b25bf4ceb7fbcd03e68c",
-    "7e39cc81d5034245383411116815c70fe4c9edae"
+    "e5d2e9131b0ea29632bfd7bf0102eed9f5f5d011",
+    "40cca20eb838f880000c591f7f3e1712deadc3fa"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "TuxBox",
    "node": "R_kgDOV6PS_Q",
    "owner": "6d92f3d702b5",
@@ -7822,7 +7850,7 @@
   },
   "1470379284": {
    "created": "2026-11-24T15:45:36Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "da82e444ec46a162ca779c82d4cf191a69182971",
@@ -7846,7 +7874,7 @@
     "f7a44b768bce0a5dadc1c494d6b0359202d903e1",
     "fc067b6605e69d2bd5d47e0579494cea86f7c8fe"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory",
    "node": "R_kgDOV6Q1FA",
    "owner": "fb377ae8b32c",
@@ -7855,7 +7883,7 @@
   },
   "1470447507": {
    "created": "2026-11-24T16:32:38Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "933b61b24c2c5531ec35b7f38861ce073abe4ce8",
@@ -7864,7 +7892,7 @@
     "a7aaa68cd7f07b589f73d320a9398c1cf860fec5",
     "fadddc00ab5c66a98ad67768daa541a07dab7ad6"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV6U_kw",
    "owner": "027ab527875d",
@@ -7873,7 +7901,7 @@
   },
   "1470448796": {
    "created": "2026-11-24T16:33:32Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "4b84235f39cc05ff90a9662c25355941a5d51db2",
@@ -8099,7 +8127,7 @@
     "ffbbf5262263be06dc7f201b9a93653d3aa461b8",
     "ffc92c064ad15ab40d891fef94d1fe265fa9de7f"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Xbox2Windows",
    "node": "R_kgDOV6VEnA",
    "owner": "35feabe34bba",
@@ -8108,13 +8136,13 @@
   },
   "1470476050": {
    "created": "2026-11-24T16:51:54Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "d8bd9a38204667f3ca7dd9eeffcc2f1c937b07b0",
     "467b41f65cb79ed4edea96435cdc3eace8faa8fe"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV6WvEg",
    "owner": "ee17fe23af9f",
@@ -8123,12 +8151,12 @@
   },
   "1470550439": {
    "created": "2026-11-24T17:42:30Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "76b7bafebb9623b6b4bca3c0bb4faf8b704c3e46"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "TuxBox",
    "node": "R_kgDOV6bRpw",
    "owner": "7e1a13c5fbb8",
@@ -8137,7 +8165,7 @@
   },
   "1470576665": {
    "created": "2026-11-24T18:00:26Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "3aa975421d470b76da1aa986a91282c59e20d642",
@@ -8148,7 +8176,7 @@
     "854a115f1e302e311c9ac6837bdbace685f34264",
     "ef12c755616c82d8f9cdfb739dfe4fb29db38745"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "leonidaRe",
    "node": "R_kgDOV6c4GQ",
    "owner": "5bc534d047bb",
@@ -8157,7 +8185,7 @@
   },
   "1470579726": {
    "created": "2026-11-24T18:02:37Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "368967f8fea2a982cea134c5a051b2afe7d9fc8f",
@@ -8165,7 +8193,7 @@
     "450ed9bd8893fc67f2a3a768b589275579ad94a9",
     "b3694a26942d1fe403ecf6d41408fb874a57b265"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-fork",
    "node": "R_kgDOV6dEDg",
    "owner": "e0faa3ec6894",
@@ -8175,13 +8203,13 @@
   },
   "1470626296": {
    "created": "2026-11-24T18:35:23Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "0fe06eb0f05459007ebfffc67bb9983acb3a832d",
     "df5819f6ae822ffa3199cc1d7acace31a12c4803"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV6f5-A",
    "owner": "4053eca19b38",
@@ -8221,12 +8249,12 @@
   },
   "1470794552": {
    "created": "2026-11-24T20:40:03Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "368967f8fea2a982cea134c5a051b2afe7d9fc8f"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-gta6",
    "node": "R_kgDOV6qLOA",
    "owner": "0a1e65224d6b",
@@ -8235,12 +8263,12 @@
   },
   "1470833989": {
    "created": "2026-11-24T21:10:24Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "ffe310eb2098e52169f4c44db5ffdabf43a72622"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory",
    "node": "R_kgDOV6slRQ",
    "owner": "f9de017ecc0e",
@@ -8249,13 +8277,13 @@
   },
   "1470838892": {
    "created": "2026-11-24T21:14:22Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "61db46fac9a3d83e452391d88799fb63c4fa5718",
     "d12eb1b23da4cad2f551a3dd49e82a87e564122a"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "NVIctory",
    "node": "R_kgDOV6s4bA",
    "owner": "984b02512dd6",
@@ -8264,7 +8292,7 @@
   },
   "1470847830": {
    "created": "2026-11-24T21:21:33Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "ffe310eb2098e52169f4c44db5ffdabf43a72622",
@@ -8329,7 +8357,7 @@
     "faf6fe015795bfaddf60ea65765435207aa2dd8f",
     "fbaa41ed90da91fcf7f232ea5f66b038e3648af0"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory",
    "node": "R_kgDOV6tbVg",
    "owner": "f93b39e5c146",
@@ -8338,7 +8366,7 @@
   },
   "1470848678": {
    "created": "2026-11-24T21:22:13Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "d56316bb283495181651a7528b6f0d9c625f32e2",
@@ -8416,7 +8444,7 @@
     "fc582385cee118528a8d6bc7aa20fa3af834c4bc",
     "fd14c3000ae4c6ea352bf2147388e2c77e15b8a2"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory",
    "node": "R_kgDOV6tepg",
    "owner": "1abf8d0d78e6",
@@ -8425,7 +8453,7 @@
   },
   "1470857366": {
    "created": "2026-11-24T21:29:20Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "219ff1b101a07a1efffafb21896fe1981afb261b",
@@ -8438,7 +8466,7 @@
     "a7740292178390416980ae051706afb375a9c506",
     "e20705607bb10b20218d38c9900dc4ff4a301845"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-dlss",
    "node": "R_kgDOV6uAlg",
    "owner": "37e8c1ee83d8",
@@ -8447,12 +8475,12 @@
   },
   "1470900252": {
    "created": "2026-11-24T22:05:23Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "026035cd92727464872a8295f580a86e1ea8ae7b"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "palmetto",
    "node": "R_kgDOV6woHA",
    "owner": "08570068c6a3",
@@ -8462,7 +8490,7 @@
   },
   "1470935083": {
    "created": "2026-11-24T22:35:22Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "f5660fdcfdd6eb5cb6495be47a23af9aa30f5617",
@@ -8510,7 +8538,7 @@
     "f426e5d99e57552b02e458aa214f0eebc7f931a5",
     "fa8195851cc66b7e30a00a171a5be6c9f587a132"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-macOS",
    "node": "R_kgDOV6ywKw",
    "owner": "414e1a5f676c",
@@ -8519,17 +8547,18 @@
   },
   "1470952320": {
    "created": "2026-11-24T22:50:54Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "021a6ea720eef0ae5f0127ea61cf0b9269e3f3bf",
     "3a31ef8c6cfd55c3c04c8d0ede24b27681775af1",
     "65bd75ff4de995101f2f03311051b4549c1661eb",
     "6a5eea2ec0f2b93b040ddd81bf006ce7431ef0d0",
+    "9435ad3a971bbe266902c131c9bb9b07874a214b",
     "a236b6543ae44e00e26ddf2418a43e8b067b43ae",
-    "c8b7ba174de7bea6b867a93577513d143ef53e9d"
+    "adf7db1d4747262f4dd50c98650378956e89fe78"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Vertex",
    "node": "R_kgDOV6zzgA",
    "owner": "99c01de5efad",
@@ -8539,7 +8568,7 @@
   },
   "1470958869": {
    "created": "2026-11-24T22:56:49Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "689f2db477c3c062cf162649781640ef8a977c18",
@@ -8626,7 +8655,7 @@
     "fa4bfd1149330ae4e0831702a9ce0eddb327981e",
     "ffa475a38d0356e8a4f17be8f2c014b43b0e5a37"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV60NFQ",
    "owner": "4ee70f2e0d04",
@@ -8635,14 +8664,14 @@
   },
   "1470960216": {
    "created": "2026-11-24T22:58:04Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "6fdf85a5f99d09cf4eb9e5ac6e9fe2f41e178817",
     "8a4a9d77f1a0f718e768e53e05d71b4f21740bf8",
     "d5b8eac8b8914af3cd0d16864a34c02fcde2d84c"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "kelvaroq",
    "node": "R_kgDOV60SWA",
    "owner": "4323826308e7",
@@ -8652,7 +8681,7 @@
   },
   "1470995531": {
    "created": "2026-11-24T23:47:42Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "2119b0e44c53aa9648307b0c5c73590290305b1f",
@@ -8667,19 +8696,19 @@
     "37c5d8773aac0a9e5796e5b817b02f76da261044",
     "498dd68b2e1e1ba03baf472b246f29c17625cbf3",
     "4fa0fe196fe3a0d9a8db03e6e29e3a7f7bec2b2a",
-    "5b2333000b7eb85ff694fab9760817e1c9506ae3",
     "5d21ac48423b9f25d9459c797532e66305b3b685",
     "64ada4ba9154e9b0445c1a2ca8d25aabf4d7edce",
+    "671fe1d3513667e37023a71f4404b6902b89b8b0",
     "6b5291d3242f35998f3a6cca0475b99dea4866fe",
     "71aa112d8f0f31878995bc74a8db063521d7569d",
     "7d4363dd0e49e85acad53f6c1ae5667799967e60",
     "90e7426ba2c74a4303135fc4828237958a21555f",
+    "9d79dc07a97aae148d68e8de5b5960c146f44717",
     "a861c1e34b13bba06e11cf8acfcb694abc78fe53",
     "b73d744681dad6cf795dcff36ea1aa28bc75fe2b",
     "ba287350e8811e42817daad4eed53f42a3b40f88",
     "bdda713cde873267be9df1e28d7832663916c6c6",
     "bf8773075d4bd8224e7794a5afa0e6a78311894e",
-    "d30b2e9e3787b854cb9aa0f5cfbfe39232efecab",
     "d4c458cb78dc8849afa495f8423e36ce9e027b4c",
     "d5b45db669ec714251f8666ea53fc1ced9358f55",
     "e4169c06cb41e5c6e7674af549c7bf9c2da7bb1f",
@@ -8687,7 +8716,7 @@
     "f93c8dfdc8fc52a6c77016bbd46f6f76b97797a0",
     "f984823e11a08d4d4a2b46ec245b14aaf84e35e7"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-fork",
    "node": "R_kgDOV62cSw",
    "owner": "35416803f528",
@@ -8696,7 +8725,7 @@
   },
   "1470996996": {
    "created": "2026-11-24T23:49:52Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "aa8399e5b5e96af2cab80d01aa636c772cdae54e",
@@ -8704,7 +8733,7 @@
     "2119b0e44c53aa9648307b0c5c73590290305b1f",
     "5d058ff0ab3eb28c0004a2edbd44d4fd034d0552"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-amd",
    "node": "R_kgDOV62iBA",
    "owner": "caa49d29a516",
@@ -8714,7 +8743,7 @@
   },
   "1470999054": {
    "created": "2026-11-24T23:52:39Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "862fbbb4a82327b9836845ea4e3d5831bbe5f492",
@@ -8727,7 +8756,7 @@
     "c11086832f2404ef7c150ffeae94260d16e22cd8",
     "e07dba790977c4f580b8a10e9b4bb1db572364a4"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-fork",
    "node": "R_kgDOV62qDg",
    "owner": "2dc486cefc6c",
@@ -8736,7 +8765,7 @@
   },
   "1471008111": {
    "created": "2026-11-25T00:05:58Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "63bcca43c6a00a758510398fa43096ce7e4f7df0",
@@ -8744,7 +8773,7 @@
     "26dc2d2fea74161aa1e13fae0aa796740ecbadbb",
     "ff33360a21c0e3a0b84e5abc3fc908881662767a"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory",
    "node": "R_kgDOV63Nbw",
    "owner": "8269e0df2ee9",
@@ -8753,10 +8782,11 @@
   },
   "1471026983": {
    "created": "2026-11-25T00:31:45Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "63bcca43c6a00a758510398fa43096ce7e4f7df0",
+    "00cf75316fb00d067b9501c49bf7ef48e484537a",
     "044c1ae53a216774b9a303b3715f78df6131f389",
     "047e3d0eff19dbf8389d5272162da2fa929cde5b",
     "05206e5d082cf8265c00a7a8c8508418152b5847",
@@ -8764,6 +8794,7 @@
     "06c49dfd22a387a61de5ff998d332b0a92a80277",
     "077baeb1de24c7e96d117a4a33cb06a9ef0ca92e",
     "0c997d402733a66300721cf1b5bc6d61170c5f9b",
+    "1040db89e9c875f3461535c18d7fbe3b7ece1f19",
     "115f6294cf1a5d0fb1084998cd734ae7b6574ca1",
     "1a6d42ebf77f8fe02c11b60a8259d6e157800a99",
     "1b93d3064588a63f3f49df0e5c868e52fe69d65e",
@@ -8772,6 +8803,7 @@
     "1fbadba9d86463c74bb86340bcd41b12796ae218",
     "27d781a2fcc21b28cb1589b6a78ea272a2624f1e",
     "2c45703559e68104c07adaf1c40c1a51f5974657",
+    "2c87ad6042683c2bca42ebf82d120716b8f1cf45",
     "2f940516d1e6008924bfab6e5144ffe7ee79093b",
     "32981e370e24639a68face9f4229c55aabe5b057",
     "39ffeb515d4792bc3957de7fb20d8c9b6bb56dc8",
@@ -8783,7 +8815,9 @@
     "47647a7b0916b8976c241e5d1f3ffa4e59ac8a12",
     "4b8f570680db91e4282083bdbdbc9d01d4e69553",
     "4c4ad325e9b8299a7e4614a02f8dd89e25d29196",
+    "4cfc58e5971966eecf59457b9de5d130db800f2d",
     "4f12df8f51b9fd1fe74d5b5b8d804887c039d904",
+    "4f24b3151fb9c768227aa3bf4d681c8c8c0d6fb7",
     "50a2f9dd6fe8124ac9c120e09e9b1c321b99f90d",
     "535248c68c977854b6777eb30341557b242d0a38",
     "547243eead7fcdcda689b93659aa3b17f94f05d9",
@@ -8810,11 +8844,13 @@
     "8807f0869048c405d97af7f90c7854210acee2f6",
     "8a01ba5ee38488e0ad8c73033ecf33334f2a79fa",
     "8a5964a5538279abc9ab771f64c0f0cfff0b1235",
+    "8add206873ba099043c4afa9349ec51f9a21da55",
     "8c341b8c15c794bdffc0214a0d68d5371d8c9f64",
     "8e4737889807cfe6f03cdfa9b7a9e703c612e9fd",
     "90102a3d529f43846af851f84621382e44994035",
     "90230403f7447c14b69e79e06a21d463ca8f248f",
     "97abc79d57d3c0ee7e5588c00e18649185e55e1d",
+    "981a87a05e1aab67ced509e25117d81ee00c3ef4",
     "99527e595ed056c5092295433f416d7450c1d599",
     "9b5ca730fe238f44d4dbe4e518e2b0cdfa3d7e4b",
     "9ddec99852f4ea26752b9aa2cada48a5e2d4f918",
@@ -8822,6 +8858,7 @@
     "a00ea3601cc011a2cef90a526848f923e44f5750",
     "a0cb0911858daa4f747db2ddca06e8ec6c0ed9e2",
     "a174d86607ebb9f1c006edcdc1b1e625ad9b2a24",
+    "a1bcb0154b2e96f44899147f53f4676cee472ff2",
     "a4cfa229353170612102442a2ee0226648c0db29",
     "a554b1575ea328d69706555481146857905b367e",
     "a91a349736cd755e83eb24276f451ab878458142",
@@ -8832,6 +8869,8 @@
     "b57dfaf73b7880224d7dcf79c6e2fb03d1cb5e96",
     "b6bd736264c67bb61f7c1084c913c078f5b84047",
     "b89988ab3297823236d111235e4996c62c377d43",
+    "babcaf1bb420aa3ffc5d9496ad4eb1e02591cc90",
+    "bd5c020a3d226cba16870c8d17ad6f13bc22d524",
     "bf996815f8dd566952be60855e755c051d5fc415",
     "c034edc0e6736da04ff5171d244dbc03cf2af39a",
     "c135a241bb2fea732f8bd3e65baf895b423f72f1",
@@ -8840,9 +8879,11 @@
     "c335a9cca3cb220a846b01d65440f112bb01da17",
     "c38967780fa52b06e6842802b3e2a459ff8f0a97",
     "c47c2a4400aa748996f8712857dccd9d2720b337",
+    "c795b26bdb6cae7a82090233a056f96fa4d52a18",
     "ce2c5ba6e534d13de4212f22bb8414220dcdd410",
     "cf92ad9dda703adc0ec435a745de1cf512b02812",
     "d0374662a883b9086bf799697044104c08d2e82d",
+    "d13d3a06c342b01b3df9ba6b27fa369c97df37a7",
     "d273a8238e2a8bb1c10819dece8a599d6aed1d66",
     "d2f360f79780e413f708e65c2c5a850bf839abdd",
     "d35fda2b80acc502e4537152e44fce14fb5f5650",
@@ -8851,15 +8892,16 @@
     "d5441b8f3c6190f638e798110006fff61e27730f",
     "d5ce0a20d897caa0b3165abfb22166882fe00187",
     "d807613f00ad545a79e1e21712dcf553d7d47ac6",
+    "d956758b6eb489ffa48bc70b873e8ee59f98923e",
     "db1de273ebec9eb3ecd5ec38314bb7c73b1029fd",
     "de08fcca6df1650881ea76589478a5866bac1f57",
     "e1a82711fe60573f22fbfd9c65b5a523f0dc2eb1",
     "e45de228c801db0abf66e7a8a527cddbad273ae0",
-    "e48748d44b9b5f8dedf18faac23c75e9ff4ad8d0",
     "e56de5c188e314cb713a388af3a248c0afdef832",
     "e5838d8cdbd13ee14eebfc89bd0a10301af909f1",
     "e5e7252bb5a8b4bc1278ded541a8f3ba9949060d",
     "e76edafac908ba64340003ac3830e2b99a6a8047",
+    "e7e3dcb427b70cbafc4410517ad65a7ca952f021",
     "ea489669197838f13e632f118c5d7ec0cf301db6",
     "ecb1967e558bbbd10311f4744d9a0a3e3fea710b",
     "ed47e603933a28f0b80307c30243bbda15bee8d5",
@@ -8869,12 +8911,11 @@
     "f49383d8e774d418b0114737fdae90d14422253d",
     "f4de35a874371fe51d98c12921036af70e662227",
     "f5c5f4cacff9acd4a80752f0388ce11f682d6b6d",
-    "f9a07ed3325d7a0fc25249128cc4fca604cb2a39",
     "fae4efa0df3578f235e8d5fd342dd1d259363a3c",
     "fe0c131e22c71dd35935880586660e0995ad8740",
     "fe939043c3dfc97dda706920669d8363778ba8e5"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory",
    "node": "R_kgDOV64XJw",
    "owner": "f5d2b0a029f0",
@@ -8883,7 +8924,7 @@
   },
   "1471056487": {
    "created": "2026-11-25T01:11:52Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "a803c87c48078e57b296e06e08146d7ceca44530",
@@ -8892,7 +8933,7 @@
     "d6744f69ee7aef7e276b40687f2fc6a4fa51631b",
     "daf70f639ae89ac7c075a2d87276769f0d83fffd"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-fork",
    "node": "R_kgDOV66KZw",
    "owner": "9df5cc803aab",
@@ -8901,7 +8942,7 @@
   },
   "1471081451": {
    "created": "2026-11-25T01:45:16Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "c96b4f2b8365bf43d54ab074940923ef8267f4c6",
@@ -8910,7 +8951,7 @@
     "ac8d7dc7947c70a77dc411757eb6c9f4cb505528",
     "df6d85293b53ca8bd803654a3bb9567f8cf8e8d0"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-fork-pr",
    "node": "R_kgDOV67r6w",
    "owner": "89d4cf0069d8",
@@ -8919,7 +8960,7 @@
   },
   "1471099485": {
    "created": "2026-11-25T02:08:20Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "3ff2a2adcd3517f09d120540ae441c947d422e34",
@@ -9200,7 +9241,7 @@
     "fde408da00b6fafbb15d90fa8d53976f5cc9ab41",
     "ff80152d2374b9680a082dd7350d5c79fa796969"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "leonida",
    "node": "R_kgDOV68yXQ",
    "owner": "1da6048b7d0a",
@@ -9209,7 +9250,7 @@
   },
   "1471123027": {
    "created": "2026-11-25T02:37:43Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "940d32f69b22265690a0b5a15d6ded572ba33baf",
@@ -9234,7 +9275,7 @@
     "cd76fca9c07470e4531f9c8263fd48cf427dd032",
     "deafedaeab1843995dc1a7124d8b4c52b0dbe414"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory",
    "node": "R_kgDOV6-OUw",
    "owner": "fa813ff9eab6",
@@ -9243,12 +9284,12 @@
   },
   "1471133527": {
    "created": "2026-11-25T02:50:22Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "05e4d5017c62f2ccb3ebe98f06a5cdcbe7064563"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "BRVIctory-ka1qux",
    "node": "R_kgDOV6-3Vw",
    "owner": "e4bf3da9b9f6",
@@ -9274,13 +9315,13 @@
   },
   "1471181979": {
    "created": "2026-11-25T03:46:44Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "9d7416e9e5f2b0ce49872f03360b24f6628f28d0",
     "3249dc3365697b2b245d8d4ae5614b33eaef4620"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-ka1qux",
    "node": "R_kgDOV7B0mw",
    "owner": "6dbe377a1be6",
@@ -9289,12 +9330,12 @@
   },
   "1471197635": {
    "created": "2026-11-25T04:00:02Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "34e33d3ddc4dd95ad14a074db886df3d25588201"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "leonida",
    "node": "R_kgDOV7Cxww",
    "owner": "5b379e1eb4ed",
@@ -9319,7 +9360,7 @@
   },
   "1471252602": {
    "created": "2026-11-25T04:48:43Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "68e79b7ee8b2c79e34be016b8243441cab1741d2",
@@ -9332,7 +9373,7 @@
     "a76139dc75b65310be6bd51fae220b0401d97604",
     "e949e6ea4e663e2b9decaf4c09bc9e031c52b350"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "TuxBox",
    "node": "R_kgDOV7GIeg",
    "owner": "f1d7d7ce25f7",
@@ -9376,13 +9417,13 @@
   },
   "1471347691": {
    "created": "2026-11-25T06:10:13Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "0e7dd5a7c9646681948fadfebb9088a28fea52d7",
     "b9e8d77baa81da4ffa7f16405eaef8bc8d2c4064"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-fork",
    "node": "R_kgDOV7L76w",
    "owner": "4cf21e4b5543",
@@ -9391,7 +9432,7 @@
   },
   "1471364296": {
    "created": "2026-11-25T06:28:06Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "568e7db7729c8fa6c8f0f4b32d798faaf11462bb",
@@ -9404,7 +9445,7 @@
     "e2ecdfa9fad074dfdb015d81659f4c7183fd1bdb",
     "f3f292295195d96f3e245733562145cf4a7b2475"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV7M8yA",
    "owner": "9601bee29e61",
@@ -9413,7 +9454,7 @@
   },
   "1471367697": {
    "created": "2026-11-25T06:31:55Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "8904f0a9724bae27f18141020e3aac882fe1cd4d",
@@ -9427,7 +9468,7 @@
     "d73df6229e53b54e3dee57dc8bdc3ea5f168ee56",
     "dc6dbeb7bd3670f2e35cbf3d12b9021f2e3fcebe"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-amd-rx9070",
    "node": "R_kgDOV7NKEQ",
    "owner": "2d406508261d",
@@ -9436,7 +9477,7 @@
   },
   "1471373339": {
    "created": "2026-11-25T06:38:16Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "070df424b0967dca422478a1f12afaaf6736ebdd",
@@ -9515,7 +9556,7 @@
     "f57d2184d3b519506fa595e17a8edb5a4cd7d4a4",
     "fe93ef039211f3dbfde8734e1148a7aa5113fee3"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-amd",
    "node": "R_kgDOV7NgGw",
    "owner": "93c065567304",
@@ -9524,12 +9565,12 @@
   },
   "1471392966": {
    "created": "2026-11-25T06:58:13Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "368967f8fea2a982cea134c5a051b2afe7d9fc8f"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-fork",
    "node": "R_kgDOV7Osxg",
    "owner": "34e79ef37f50",
@@ -9583,10 +9624,11 @@
   },
   "1471464195": {
    "created": "2026-11-25T08:09:56Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "0fe06eb0f05459007ebfffc67bb9983acb3a832d",
+    "d52ff48caade1f5350d513bfffd370396dadfeb6",
+    "05b816496277cf77657f16fce5e65de04e87b386",
     "0c0bdca99a8d234e5f158d98f8373607775dc2fb",
     "0fc489130b8d8ba677bd22fd726965eb040e1ba4",
     "1040354821842198bf2cd86003d70989c061fa19",
@@ -9602,8 +9644,11 @@
     "55beb04c6e6346842a1241aeb5c0e487e354d033",
     "568aaca329d18fb766bf699f22f9ab507560f679",
     "5cf6bed29dcce0c13949e1c8d9dbe7a6de2677ba",
+    "5ed3b6b91f5242b8b6149e07c8476404d749539d",
     "62e1a21a571d0365b7446dfcb2ddf2820a1eff1d",
     "6cd9ce140edaaca1fd4f8266ef547c7c5cd834f6",
+    "72417723cd6c29070804eea33c3dc5fd872a1970",
+    "7651b5e8eceb53195bf5cd766e280c9c51b671c4",
     "7778a8f7abba1ceb7208b42e61e26cf9e65b07f8",
     "7ecec07aa6c1978aa39107b78f7b8b1bf298154b",
     "8709ead8adac02367b61750fc4495e4a06c40767",
@@ -9622,12 +9667,14 @@
     "c0076cbffbbd7ab2a3a7858358852ea7ba47b097",
     "c939d6b9972d1d03a7537831fc967a10ef8fef59",
     "d43f78803cc89ffff775ee470826240e1b6f4853",
+    "dede2bc4ce92a173d09f03b67416e89bc729c556",
     "e29025ddae4e479951c73c584535d3f8fcedd4cf",
     "e398501abaa8bba5411c207c892a28d67820133f",
     "f0412b4f1294ca4d66a18b4444a866c6610bd35c",
-    "fa204595a488c60c6c5f905244f0172072c9c2a9"
+    "fa204595a488c60c6c5f905244f0172072c9c2a9",
+    "fb0b25a031f0b6f3a7dd5dc602116ebe5d8fd163"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Godking-Rain-xcl",
    "node": "R_kgDOV7TDAw",
    "owner": "4a1e0684f183",
@@ -9636,10 +9683,10 @@
   },
   "1471488371": {
    "created": "2026-11-25T08:33:02Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "4db854ee42ca071af70adf204ba385dfbf313bf0",
+    "9fe05739f4062e1fc9dcaad820534b7d67ced487",
     "1b754a2554b4e95d9be4f04e08de0bac75d16007",
     "1d658780b78761b7df25ad9e21bea09cb3f4e730",
     "1e2d6d550ccda15e375b66ca3bc50a03a7434a6d",
@@ -9656,7 +9703,7 @@
     "eed9c3197f4cfdfcea738c21156796c78ffed90c",
     "fcfd0a529fd99196a9ccaf1ba3cd64ccd2997f83"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "klbf-lab",
    "node": "R_kgDOV7Uhcw",
    "owner": "67c3c6f80743",
@@ -9666,7 +9713,7 @@
   },
   "1471517579": {
    "created": "2026-11-25T09:00:14Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "9376fd60c0ba0e76a74c39b49b1407dbac0a64c7",
@@ -9699,7 +9746,7 @@
     "f918253a348dea41af2214689a91ee36687e290f",
     "fcadc661113de108a9d316aa54090381157cb362"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-fork",
    "node": "R_kgDOV7WTiw",
    "owner": "deb99af43b6e",
@@ -9708,7 +9755,7 @@
   },
   "1471527111": {
    "created": "2026-11-25T09:09:06Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "ef329958483832297acb53e68be94b439e88a90e",
@@ -10019,7 +10066,7 @@
     "fe4ef3670d37d13f37fbf1b2e06334ae0b0f6cd9",
     "ff80152d2374b9680a082dd7350d5c79fa796969"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "leonida",
    "node": "R_kgDOV7W4xw",
    "owner": "ed96998b26b4",
@@ -10028,7 +10075,7 @@
   },
   "1471529596": {
    "created": "2026-11-25T09:11:19Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "63bcca43c6a00a758510398fa43096ce7e4f7df0",
@@ -10036,7 +10083,7 @@
     "63da5ad92a524ce21c04db474be9c6605851d5ea",
     "9ad90fac80f786e6eba9e7bddd2fd4e7e0d80522"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory",
    "node": "R_kgDOV7XCfA",
    "owner": "b4690c09efb6",
@@ -10045,7 +10092,7 @@
   },
   "1471542417": {
    "created": "2026-11-25T09:22:54Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-27T16:52:52Z",
    "heads": [
     "8e1f0b531e9a4f6b0c6e5b29d7c2c9bdf9df0c89",
@@ -10053,7 +10100,7 @@
     "6f90c09f7ba2cce04c9b29b7a5663a68a5e8ae9f",
     "a54f5aafe2d8ab67fe62a32b5c1e8c1d2a279d93"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctorious",
    "node": "R_kgDOV7X0kQ",
    "owner": "4fa6bd291748",
@@ -10063,12 +10110,12 @@
   },
   "1471547812": {
    "created": "2026-11-25T09:27:44Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "a2e0de8f296471c55dc1f444c926e8cab8c8b0c9"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "flamingo",
    "node": "R_kgDOV7YJpA",
    "owner": "b0d1ec010940",
@@ -10096,7 +10143,7 @@
   },
   "1471580263": {
    "created": "2026-11-25T09:56:49Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "17ee6968aabd5d96fcc846cf97b91688a708a5c9",
@@ -10120,7 +10167,7 @@
     "f4b48ad766ddbec1a1867022cd42f7645b0dd55e",
     "fd411ee2fa3bf32d52f870aabaa0fa4315616c9c"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-fork-cel",
    "node": "R_kgDOV7aIZw",
    "owner": "6ce928606187",
@@ -10129,12 +10176,13 @@
   },
   "1471678867": {
    "created": "2026-11-25T11:25:08Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "6e578973808cac2dde5e44b94202a573f5ba3beb"
+    "e5b372fc92197c1daec917fdec5c8a0ba37baf90",
+    "37dd3be2b7ca4c42b58c223b9df5655f96c8d862"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "vilocity",
    "node": "R_kgDOV7gJkw",
    "owner": "53e343ae3938",
@@ -10144,7 +10192,7 @@
   },
   "1471706464": {
    "created": "2026-11-25T11:50:53Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "80ae7e115a87fc1909e2e5664dee6b4232ef211e",
@@ -10217,7 +10265,7 @@
     "f72005ea864f140f02fe8504cf0e78b670e93370",
     "ff655d8f107c4e04f1c44427be6cf038629b1937"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory",
    "node": "R_kgDOV7h1YA",
    "owner": "5a427b366390",
@@ -10226,7 +10274,7 @@
   },
   "1471708898": {
    "created": "2026-11-25T11:53:03Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "0d80bc5df7c873f40965f34f185cb96913786765",
@@ -10532,7 +10580,7 @@
     "fde408da00b6fafbb15d90fa8d53976f5cc9ab41",
     "ff80152d2374b9680a082dd7350d5c79fa796969"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "leonida-1",
    "node": "R_kgDOV7h-4g",
    "owner": "2b3455043cdd",
@@ -10541,7 +10589,7 @@
   },
   "1471710746": {
    "created": "2026-11-25T11:54:48Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "2159901f6d6c114dd674d9f08b00ec58c3182c3b",
@@ -10549,7 +10597,7 @@
     "8ce8ca0acafeb73d086f2f126912d558e4106d00",
     "91ed24cc35f72607e456fb731c8c85e4b4295050"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "XTP",
    "node": "R_kgDOV7iGGg",
    "owner": "ab15a7ea674f",
@@ -10558,7 +10606,7 @@
   },
   "1471711369": {
    "created": "2026-11-25T11:55:22Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "0d80bc5df7c873f40965f34f185cb96913786765",
@@ -10590,7 +10638,7 @@
     "e1ca6cceac0c76d2ea9de8245d200a83efea2855",
     "f51d6070f7f8542486ca8fb1e51db59868e2c1a4"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "leonida-port",
    "node": "R_kgDOV7iIiQ",
    "owner": "35f031c8d108",
@@ -10599,7 +10647,7 @@
   },
   "1471731510": {
    "created": "2026-11-25T12:13:35Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "a79aedb06db337b10d78114656e5a8b753bbcf8b",
@@ -10613,7 +10661,7 @@
     "a7431e33a8ca35d2c1556fe42c8724c3eb7dfd75",
     "c446619358f4e451785fc34c15baed37ab2f97f0"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "TuxBox",
    "node": "R_kgDOV7jXNg",
    "owner": "bcf8163de59d",
@@ -10622,12 +10670,12 @@
   },
   "1471732581": {
    "created": "2026-11-25T12:14:33Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "4ad869278a348826516e9c3255ff3fd5a947c7c7"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory",
    "node": "R_kgDOV7jbZQ",
    "owner": "04a4b9f6425e",
@@ -10637,12 +10685,12 @@
   },
   "1471766802": {
    "created": "2026-11-25T12:44:41Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "368967f8fea2a982cea134c5a051b2afe7d9fc8f"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Godking-Rain-victory-fork",
    "node": "R_kgDOV7lhEg",
    "owner": "4a1e0684f183",
@@ -10651,12 +10699,13 @@
   },
   "1471817340": {
    "created": "2026-11-25T13:27:16Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "8b289beb00630dcb275ebf438f44dd6e31bd82d9",
     "01e119a219e2356295c7269d87d4a3485d75f03d",
     "024ae8663f9b8763175a52233d9d13a9de2fb8ad",
+    "084419d18abd5467af998f89c37dff02a7910289",
     "0b0074e0b2765e574c622e9a3de566f20f04135b",
     "17b5c125622ab64e57eaec4a5b1ac802525dec91",
     "267eb115fc17c5a64d0e0532fc3089118a13dfbd",
@@ -10669,7 +10718,7 @@
     "e3c28e372ebd297c533a9a64940aee6f40a6e898",
     "eee58d2828ebfc3632f84d12623690239722e900"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-5070ti",
    "node": "R_kgDOV7omfA",
    "owner": "452272678ad3",
@@ -10678,12 +10727,12 @@
   },
   "1471827542": {
    "created": "2026-11-25T13:35:38Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "7af243f622eb20b5e4c3e0087fec2a94fc2f048c"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIniVIdiVIci",
    "node": "R_kgDOV7pOVg",
    "owner": "91a4311cf4de",
@@ -10693,7 +10742,7 @@
   },
   "1471832955": {
    "created": "2026-11-25T13:39:50Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "4f62c2a5e27e7beebf3e8d68f77898e43dc7b77c",
@@ -10708,7 +10757,7 @@
     "c14672ae4703331492502dc4770355263921e501",
     "d82e5a67727c7bf7d7cf9b892b0b067483c428b3"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-Belobug-AMD",
    "node": "R_kgDOV7pjew",
    "owner": "d7608fc8e5d8",
@@ -10717,7 +10766,7 @@
   },
   "1471833585": {
    "created": "2026-11-25T13:40:18Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "01a2197bc08712c4b302cc2f07c2905a9972bb8f",
@@ -10742,7 +10791,7 @@
     "fb6996d54bea4f85889024fd96a5592336275ac5",
     "fd41d5a70d91d02607ca706df420e69fc5bab04b"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Xbox2Windows",
    "node": "R_kgDOV7pl8Q",
    "owner": "3a7fa167bd45",
@@ -10751,7 +10800,7 @@
   },
   "1471843613": {
    "created": "2026-11-25T13:48:36Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "6fbaec4cd3be71c98e68f83f2a1363fc8c1a4270",
@@ -10814,15 +10863,14 @@
     "b1afde9647cfdb9053a786d4a251d0826b88bbbf",
     "b46a297d5362e7cdd6c28725b679f0cc937e52ba",
     "b8c866d4768e5081a7d2e0519a78973f3c034996",
+    "c9bb135ec88f161b293f3a80d74dcdc597765792",
     "cafd1df780bb8f3ac1aad4caebaa1bc73a75bf05",
     "cd9578706682ff06d867d7f9a36eed05936b7604",
     "cf12dbfe062fe21b414b298e57ec7758becd44e2",
     "d139f06a4b600de2ca84d9b397cfdac61f866d7a",
-    "d185d0cfee8141294f7be27d03f50174809167c6",
     "da12d972c280c5c042f331be6df29811f9743927",
     "db4da31791a5a16b14810241440ccb40689de774",
     "dd4b095dd07f013cab7a6b8ee9d74db05d519c67",
-    "dda88ba51b48c76aec83c4aa5b6b1a235629032a",
     "e15ac849aff1381cbb3f0dfdb926db5cc4968bcd",
     "e7d08c5278b2f6132e183cc5a1f1fac7a57c3cf0",
     "e9fba7754023904cd378cabfe404b60a594f2bcc",
@@ -10832,9 +10880,10 @@
     "f269d2f90b11f857b07e5c5e3688c2ae04c84f99",
     "f423d27961920b496803ab108bd414151646f6f3",
     "f6f5f4a4d5d4b94f7e401885040a810afa3bccf0",
+    "fa31ff4c45fbc5245c97d25ce648026487a78c5e",
     "fb8328a59447f96f944433d97a129b3e9e1a5e6b"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-macOS",
    "node": "R_kgDOV7qNHQ",
    "owner": "1a1beb02cabc",
@@ -10843,12 +10892,12 @@
   },
   "1471848688": {
    "created": "2026-11-25T13:52:45Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "c09a44e97df4170ef0caa8cc236f7cb46fd1ce90"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-nvidia-8gb",
    "node": "R_kgDOV7qg8A",
    "owner": "256def7d4de1",
@@ -10857,7 +10906,7 @@
   },
   "1471853129": {
    "created": "2026-11-25T13:56:22Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "ae26882252726ab587faf6e7ee7f3bc954058b17",
@@ -10907,7 +10956,7 @@
     "f423d27961920b496803ab108bd414151646f6f3",
     "fc387209ef317654a8526ab834e9a183f6a1fd91"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-macOS",
    "node": "R_kgDOV7qySQ",
    "owner": "12c5186413f1",
@@ -10916,7 +10965,7 @@
   },
   "1471877415": {
    "created": "2026-11-25T14:15:51Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "033858a984df750f297d35792b037955dbcca7a6",
@@ -10945,7 +10994,7 @@
     "f63772771d7846e899e4fa54c71ac81785d595f1",
     "fcd6954a7e561b637a9cf7434f8c37280b9b2621"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-Belobug-AMD",
    "node": "R_kgDOV7sRJw",
    "owner": "3bebe029e52d",
@@ -10969,7 +11018,7 @@
   },
   "1471921137": {
    "created": "2026-11-25T14:46:50Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "446574e7610921947112069f3b3d36f40a20230b",
@@ -10987,7 +11036,7 @@
     "d1361e9c4fb47ca611b1aa5935e8545784f54d14",
     "e5437f3464f8117f0f6f67e2dc306f9b68350b39"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Leonida-Continued",
    "node": "R_kgDOV7u78Q",
    "owner": "9a033fa5bcab",
@@ -10996,7 +11045,7 @@
   },
   "1471929171": {
    "created": "2026-11-25T14:51:47Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "c7d212d9c1775719058b58906fb0f449836cc1d9",
@@ -11010,7 +11059,7 @@
     "b95a8a9ac92459198d35dccb80ef1a4cb8c55d2d",
     "c03bc7df484c3a966e7d25484c421e4e7aea4e58"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VItoriaBr",
    "node": "R_kgDOV7vbUw",
    "owner": "1d32a4398b3d",
@@ -11019,12 +11068,12 @@
   },
   "1471932788": {
    "created": "2026-11-25T14:54:09Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "92dc8785eb4e5244aea85e41652d428ebd1e663a"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-unified",
    "node": "R_kgDOV7vpdA",
    "owner": "c1ecaac971ee",
@@ -11034,12 +11083,12 @@
   },
   "1471959232": {
    "created": "2026-11-25T15:11:19Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "92c5eb20aff1ecd309f0a4e3b9572ce47a0dbdae"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "ruff-lab",
    "node": "R_kgDOV7xQwA",
    "owner": "7253cf9c6347",
@@ -11049,7 +11098,7 @@
   },
   "1471988924": {
    "created": "2026-11-25T15:31:14Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "b0f3d3998f0401eb7df8ddbb7a303d1e6bee9fb8",
@@ -11058,7 +11107,7 @@
     "b8b866933fb53c4bb72e3d08a00995ef5349569b",
     "c9c73f48c2a74066ff401a4a016826df212bcbc2"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "leonida",
    "node": "R_kgDOV7zEvA",
    "owner": "f5dc8287ba6d",
@@ -11362,7 +11411,7 @@
   },
   "1471999665": {
    "created": "2026-11-25T15:39:44Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "44a568853c392675b29f4e8dabde1241da3155f5",
@@ -11377,7 +11426,7 @@
     "c716d5869c7e0792de1b702644e23f462a9cc2c2",
     "fab9d510004f7e79e74e134ffa9587c23c02b121"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-nvidia-8gb",
    "node": "R_kgDOV7zusQ",
    "owner": "52fbd396a286",
@@ -11386,12 +11435,12 @@
   },
   "1472096093": {
    "created": "2026-11-25T17:05:47Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "368967f8fea2a982cea134c5a051b2afe7d9fc8f"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-fork",
    "node": "R_kgDOV75nXQ",
    "owner": "01556d828769",
@@ -11400,12 +11449,12 @@
   },
   "1472145868": {
    "created": "2026-11-25T17:48:37Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "66b92fbe48c82ecbb334eba19c872f0c538ff1fb"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "AnyXboxX",
    "node": "R_kgDOV78pzA",
    "owner": "ee17fe23af9f",
@@ -11414,7 +11463,7 @@
   },
   "1472188452": {
    "created": "2026-11-25T18:27:33Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "31c5047fed49b0e6a309413eda95d53893c2376b",
@@ -11443,7 +11492,7 @@
     "ee9970b66b22154738683d1b2a5748bf747cdb9d",
     "f423d27961920b496803ab108bd414151646f6f3"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-macOS",
    "node": "R_kgDOV7_QJA",
    "owner": "d6414fb85aad",
@@ -11452,7 +11501,7 @@
   },
   "1472210057": {
    "created": "2026-11-25T18:48:46Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "2e01ab4760db91820ef5f9a9f85761f83cd6b5d0",
@@ -11464,7 +11513,7 @@
     "d67c90522e18d948bbf4925694a9927a37211ae1",
     "e1a9edbed582dd6c08689e708d24fd36c52120ba"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "dexnom-victory",
    "node": "R_kgDOV8AkiQ",
    "owner": "612505a00d5b",
@@ -11473,14 +11522,14 @@
   },
   "1472211105": {
    "created": "2026-11-25T18:49:43Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "177ca80188024a7c7a7aba613e2abc54d01140d0",
     "310c6eb6c16822ab95076aad61fce19bba86bb98",
     "47ff7b06d63d27ec20b94cfa58a05e19fd3e8028"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "ShakiraRED-dt",
    "node": "R_kgDOV8AooQ",
    "owner": "7e93a377ec1c",
@@ -11489,7 +11538,7 @@
   },
   "1472224596": {
    "created": "2026-11-25T19:02:59Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "d510ee4a9b635bcc345207a73ccb4c4fceb8228c",
@@ -11511,7 +11560,7 @@
     "d92ce241c58b66db30e2b8905646a01d8c8cf2e0",
     "f4b48ad766ddbec1a1867022cd42f7645b0dd55e"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-fork",
    "node": "R_kgDOV8BdVA",
    "owner": "72779dab5481",
@@ -11520,20 +11569,20 @@
   },
   "1472243549": {
    "created": "2026-11-25T19:22:09Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "b3fc71c497f6ef05cb2d437c789d30f7e1d10169",
+    "0956f013a27bffc1ed19b3873569e2d5f7a29c27",
     "0c5e2f99f28378120ae6a3d6ee5afce28f558920",
     "0c5e2f99f28378120ae6a3d6ee5afce28f558920",
     "68f8e2addfb6970f973fdd80f857d575632a15a1",
     "b09e09812b48645a0c14d70929f7aae6883595da",
     "b3fc71c497f6ef05cb2d437c789d30f7e1d10169",
-    "d7c9f2f648170e13b47c6399fd648a5fe8e88c70",
     "f526786014ce0a11bbcf90621908e7c59e46852f",
     "f526786014ce0a11bbcf90621908e7c59e46852f"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "flamingo-fork",
    "node": "R_kgDOV8CnXQ",
    "owner": "1da0e798cd1b",
@@ -11542,42 +11591,51 @@
   },
   "1472253202": {
    "created": "2026-11-25T19:32:09Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "4198b48c7d61c1915680b25bf4ceb7fbcd03e68c",
+    "e5d2e9131b0ea29632bfd7bf0102eed9f5f5d011",
     "0038fe83ce661d7fd90c2343005a0a5c6241ded9",
     "020f5b328853a6ff98f61fd64b4a7c208d8e8d82",
     "09fcefdb6b4fb3310d0968370397c29e8512a061",
     "0a5ebfa7544dfad7c99822bccf2af6295ec6190c",
     "0e2e6ef36e4493263457c3b2c3ebd7986c20ae37",
+    "1006ca185aa48cdb162d6ac5020eaafb384863a1",
     "1e5ef81c1bc84f7c0d141f52d8992c1341f2c929",
     "25848e09c609f562e775aabbe842842bca4511be",
     "284e08f8aeafde0e6cc1e20448a9c0df480c1d8b",
     "2b5bc8980669d9785ade8760c0fb9b4eb0345a10",
     "2f0473bd676422f7e4dd8ab5c2aded14a35eb8c8",
-    "3225149157273ff6a00653b1a8d2f3cf06552357",
+    "329da19c2aeee42289de2fc12657540eb7ff5863",
+    "3413b5c532a14643b8f5d83ed9e6462fd4d3986f",
     "3870ac386f0c300524c51418b5836a78a86731e8",
+    "38861d27f1441f254c3f9b5c5e020c1b14ebbbcc",
     "3e33cbbe4b42baf59a0012dd1b137746ec9d0757",
     "4564db59eb9243fe4b2d3c9aa4bcfda2b0053c5e",
     "49fad5f72fe060481244376ebd625861a962ca00",
     "4e8b3e13db00dfb57f36597c680fb593bde62f5b",
+    "53c0c6ba6f1e3f861dea34709f58e20093f029ea",
     "56513f594944d43089c6b18d3d0e4973f92e5810",
+    "568d3a8c5ce3087feba003b43e443997b0562e7d",
     "5773fc29f3ea8f1c79362bb18ae72e17b34718bf",
+    "5b783c8dfc2b05b637a2b2682d06079da106f03a",
     "5c83265a6936ec64e99abaaf33ad6f529e65eeba",
     "60f7cfadb54619cfd15e9bf126992e9a62e93377",
     "6143bb1924c1de195f35fcc6938dd30942926170",
     "65c4a631dea5d0db35e23a02600e7a08d6bf341a",
+    "661b558f5347c1191b0ea19bb60ba12bbb0ca9d7",
     "661ef9cde56c7247063bd2f167a4f44111769f62",
     "680573c523e2f54d28b7dc3dbdec4b336060f713",
     "6ac9fbf7a16ed66b40455e310dc9eb21be5cd1cb",
+    "6b8f96f762282ad6598b01d4f544c326f34b6d8d",
     "6da26fe56c72adbaabd62436e51342b6a477310f",
     "6e994ab982addc0daf2e3f93be16ed3fab02a0a9",
+    "7030aae28f063869be5c72c6bc8456df590081ab",
     "724cd950a8f4499f98661491a0ca62c014177e53",
     "738f140b67ec11872f9055d1d54c87495c667c01",
     "7602f1a4c8be2c064112566049509c2d1b2dedf6",
     "7d5d5357e052fc59b212d47f08b062a566e307ef",
-    "7ed2c0223b1a703a85bd4ba06d95fd27b949f5c8",
+    "7f4fdbb68ffcd94e14ffaa0f14cc30a9da969345",
     "843cc98fd74d8b3bfdc92c7991ad5a14f9044ed7",
     "84a1f92d10e5fb66cc9e885035f04feac68d4e5a",
     "86c9395265150275632e9e2de1ea86f543248bfb",
@@ -11593,10 +11651,15 @@
     "a411a18ffb83ce2ddc90a4777c6304338f7ab956",
     "a65c5c45d1223dd65d475bc8f82a87dc81bf5417",
     "a8f2b9c1d071d1068577e1402a569f5e47e7bf86",
+    "ab18a46cb6b441222386833d54b93a1945ac348b",
+    "ac1cc0d35e395c8968a5c3183e8398e22eb73120",
     "aebffea07d294ea7a22561a6fdba38937d6a6b36",
     "af2cf51bca5db2764991c66ccd6d4b9cdc8dbab2",
     "b1e1d85e04aa47fa42f2d2cbb4cae85b0c1e26c6",
     "b2f39b3a8f22780ef636aa7787b247990a642908",
+    "bc407de07de2324691d6010fa5644421ff24debf",
+    "bd8015d438e997ba2b5ef3059820e4f400a0ab1e",
+    "be5426c31f1d95f818792de18029712c2373a1e2",
     "c204da6e463988dc7c235798c7738e404f1ae78b",
     "c484011314a26887a84727ee7ccf046f2b414460",
     "c9fd064d82161c15d84f633674edb421f7323a6e",
@@ -11606,20 +11669,24 @@
     "ce620c777fa891372d60f36a675c4417fa6cd2d9",
     "ceff8e13d66972f0c98da37caa5899b3228fa18c",
     "d1e4aed5f962eed024d55fc606f69fb53f374e9a",
+    "d275f107f7442011cc3403065eb2db788aaf0a91",
     "db5d899cb2f00658fa80570ce2bbda635b7b52f5",
     "db6d4e8896cffb4b7d1ee4e734a23f239765afdd",
     "dc92a00e0118adcf71b59435446ee43731457495",
     "e1714696829744254595bc86c49652b98490a0dc",
     "e51c5ca01fdbf364ca6d7eb34ba7cf205acb40c3",
     "e56f9ee48cba1e85153801493f54600891a70a84",
+    "e6adb1852782ecb0e5d03610b6d48f9b67c08254",
     "e81864f41eeeb64c06fd721cd7c72ec12f42ebd5",
     "e9134b07f86b078fbe0ea14e917950985fa17d4c",
-    "fbbe6e0eacd7084b839c38ee8f48d29851f1a78e",
+    "eb8c05a9d8d3d482dcca2be22ba0adcf80746d75",
+    "f172e332cf37e6816569aed3bf557af0f2a38333",
+    "f55756a68089096ad5bcc2fa6fab9352afb78ba1",
     "fbea651942131ddd4279f66b9eae309552db1644",
     "fceed4009f99244ccb82d3ff72a9b02826deb21d",
     "fdfcfeb56662257dd55ea8ebe0d3642da8182596"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "TuxBox",
    "node": "R_kgDOV8DNEg",
    "owner": "1ae836c00605",
@@ -11628,7 +11695,7 @@
   },
   "1472264474": {
    "created": "2026-11-25T19:43:41Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "485b230ef596898cdd390cd5d9205b76e4289b82",
@@ -11640,11 +11707,13 @@
     "27275ab20fa9df7f961ed1866898bcaa0bc88ea2",
     "30c865a9567a9f1172454c551efaaccb1cb550a4",
     "33f9d6512449e17d33ff764a8f2bd529469abc51",
+    "354fbeace7bcc6515cfd8debbe29b00e2caad756",
     "387a3d7dccb8f47168e2180c019e46e546c0d39a",
     "3c87380e77cba3b913b21a29880adfcae5a923ea",
     "452b886f0f12a0a8545a37cb5d6ad8f17cfdecff",
     "4b5f978bd6d4e44df540a9957a0ce98e7968b723",
     "5236a3691a8d4603e8c275e54a47ae68f062f2eb",
+    "556f9c3a42c727da903766c66fb88305f2ddb06c",
     "5823d3551d1e51e572ce4d64ff9f567a85cc302d",
     "58a2bc702a53edfb142452d9d2e0af106cb2a3b6",
     "600f50789c1fd654e6f85446091bfc826e8a052a",
@@ -11664,6 +11733,7 @@
     "89150308002d13d99ebf4245c09fd9cb7f53f80f",
     "8a6055c560c16f533cf6e8880125cf7dac315485",
     "8c40004149060a3cd02bac0997738f32649bae63",
+    "8cbd8db241480c8ec858a83ae81ff9a9d0187210",
     "920924fba6d6856ac3a7aa3261e8fce0ebf3d6be",
     "9295c268bba6064f83f1fcbff5889bb555652775",
     "995f72dfc49ae6c5a99823627fde59c7e07f8fa5",
@@ -11694,7 +11764,7 @@
     "f60dd03480dba5902567efb6c940beb38021aab0",
     "f73a21fbc6662900b424b2bc9e89456deb70b959"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-macOS",
    "node": "R_kgDOV8D5Gg",
    "owner": "61e383e032ae",
@@ -11703,7 +11773,7 @@
   },
   "1472265554": {
    "created": "2026-11-25T19:44:50Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "5da72d19f0bec96b716cad601d1af9c920976af7",
@@ -11751,7 +11821,7 @@
     "f8ebd9da6ae0bf5f4a4f9bbfacb2c58385d5f1bb",
     "fef08ed6ceda2f0a918f38f2a9555b9366a363f1"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "leonida",
    "node": "R_kgDOV8D9Ug",
    "owner": "20ee6d4664f0",
@@ -11760,7 +11830,7 @@
   },
   "1472268681": {
    "created": "2026-11-25T19:48:10Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "8820ef7ecb96584d476ef200ddae7f353b82895d",
@@ -11775,7 +11845,7 @@
     "ef49982c9607499c8e1f387179231ca261b344cc",
     "f7a5e2b4d36de5747449fa7b566a85db6b602d93"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-nvidia-8gb",
    "node": "R_kgDOV8EJiQ",
    "owner": "b6735a02e0a6",
@@ -11784,13 +11854,13 @@
   },
   "1472273937": {
    "created": "2026-11-25T19:53:31Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "67f486fab0ea28bb040314864c3da18bcef24048",
-    "83b512d85e575294f055de048f55500497323b9a"
+    "c4da65373df5ea3cd5af0062a62b0d6ae27808cf",
+    "c1d5dc7475c8678dbf3bb26ecd785b702694affb"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "sixth-star",
    "node": "R_kgDOV8EeEQ",
    "owner": "a571be85ff01",
@@ -11799,7 +11869,7 @@
   },
   "1472302721": {
    "created": "2026-11-25T20:25:08Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "085ee7c4c3d1dfaed41d683fa9f465a6f9dac8c3",
@@ -11814,7 +11884,7 @@
     "f266973520783d1d7f61201e7ba7c9fd2ca154a2",
     "f2d68c9ddb2bbea7533033f92e806d719b64efc8"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-fork",
    "node": "R_kgDOV8GOgQ",
    "owner": "bcf8163de59d",
@@ -11823,13 +11893,13 @@
   },
   "1472351753": {
    "created": "2026-11-25T21:20:25Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "93db653ada3ee0b94b2334243d7af81c3d12f27a",
     "5f50c1cc0866e7be923e91bb5b010724ba9f2770"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-fork",
    "node": "R_kgDOV8JOCQ",
    "owner": "abf38ede4989",
@@ -11838,13 +11908,13 @@
   },
   "1472365385": {
    "created": "2026-11-25T21:37:25Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "9c184b35b43de3455b74ac1770e1c8734a047810",
     "a964d82513eed327f5850347b555a139a7be0773"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-fork",
    "node": "R_kgDOV8KDSQ",
    "owner": "43a25dd2d21b",
@@ -11900,13 +11970,13 @@
   },
   "1472386598": {
    "created": "2026-11-25T22:04:20Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "17936e5078762be378587129900b14a7af6b6124",
-    "f567d4522a9da500ff409b646918a6b18db1f14e"
+    "c124d2f78d1bf46404fca506aac37c7e368060c8"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Victory-United",
    "node": "R_kgDOV8LWJg",
    "owner": "8a3cc009c2d0",
@@ -11916,7 +11986,7 @@
   },
   "1472395420": {
    "created": "2026-11-25T22:16:08Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "adc2fd95164cfe4361d93b79015babb9e464e3cf",
@@ -11925,7 +11995,7 @@
     "8617a5223f7a55e9b1e6cd66bf4eb864d068b3c9",
     "96471e482ade9d2b83afc0ebc630a8829a2b4b1c"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Xbox2Windows",
    "node": "R_kgDOV8L4nA",
    "owner": "881a7c4a5df4",
@@ -11967,14 +12037,14 @@
   },
   "1472424024": {
    "created": "2026-11-25T22:55:23Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "21abf93fe5ff0c211da1c46c3b085382e0316302",
     "11b3276d9b6a9b92eba0f6f366a2cc377b8d3449",
     "ddb17408bf530509ecbeb1f05e7dd03deae26322"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-CLOY",
    "node": "R_kgDOV8NoWA",
    "owner": "4bd625bbd3b9",
@@ -11983,14 +12053,14 @@
   },
   "1472425580": {
    "created": "2026-11-25T22:57:32Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "3b8a220fbbb5fed21a122ae7db3f3941511d10d8",
     "1595975d73f189b696a0127ccbd1a01fbdd4efad",
     "db5d899cb2f00658fa80570ce2bbda635b7b52f5"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "TuxBox",
    "node": "R_kgDOV8NubA",
    "owner": "636c5ef8e841",
@@ -11999,7 +12069,7 @@
   },
   "1472426057": {
    "created": "2026-11-25T22:58:13Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "0a43566532c57b34a5397d6fdc91e419de32e8e9",
@@ -12013,7 +12083,7 @@
     "c56e299e2337fafda8a7dd9d37549ad149360bcc",
     "ddb8c0a9877df1ca4914b93c7217dfc8cbf6ae24"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-7900XTX",
    "node": "R_kgDOV8NwSQ",
    "owner": "0a7170de1e71",
@@ -12022,12 +12092,12 @@
   },
   "1472437473": {
    "created": "2026-11-25T23:14:53Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "014d52dedf837d1ac660a0bd256c4704be9eeb40"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-7900XTX",
    "node": "R_kgDOV8Oc4Q",
    "owner": "ee17fe23af9f",
@@ -12052,13 +12122,13 @@
   },
   "1472450223": {
    "created": "2026-11-25T23:33:52Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-27T01:52:38Z",
    "heads": [
     "993fd7b3814a1dd38c0eacacb9565513c905348f",
     "072a41d49df143dee415544fa67c8b27ddf4fda7"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "DanziLoader-Cpp",
    "node": "R_kgDOV8POrw",
    "owner": "ffe5c9e1728c",
@@ -12068,12 +12138,12 @@
   },
   "1472451283": {
    "created": "2026-11-25T23:35:29Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "f72cec7714aa6d6e274b761fb6fa40bfcf44243b"
+    "41adb55167fa778fcaa5dc36fa18a1fa8dacd657"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-NVIDIA",
    "node": "R_kgDOV8PS0w",
    "owner": "a1f33175fe0f",
@@ -12083,7 +12153,7 @@
   },
   "1472451320": {
    "created": "2026-11-25T23:35:32Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "0a43566532c57b34a5397d6fdc91e419de32e8e9",
@@ -12165,6 +12235,7 @@
     "5adff1943ff0f7951f4ff49d11856263c4adef97",
     "5b9babfb3051d5fca1639f99e200e6c872b72007",
     "5d47a589381179affb88d20648920940d204d43e",
+    "5d4f4cd5f2ea0dd067b939850fd008c11e2c799f",
     "5d7311165e6254f054a7485833deb31f55126bec",
     "5d733db6149ef5468f18b02a2907962812750fcb",
     "5dbc9891c4401de5a03ab79bdc5b4220836b9ae3",
@@ -12177,6 +12248,7 @@
     "66e6702b15572618d0201652e2cd97b1757613b4",
     "681f9a51df0e79db7dc2eee7c21013bc54a61ae7",
     "68a7a66c99b6313432f09a6d7352f5e549ce8337",
+    "69e241335aafc4a33c726b519e47ee4de24c568a",
     "6f659b13a8354ce4f575071f6a3dd6010e6e736f",
     "6fc40c1167308d0ce8e6fa08a84d4a5888ccdcc1",
     "7075108591df5b90e3a6a38e78f0c2d05c4acf27",
@@ -12184,12 +12256,15 @@
     "7309177144c17f1cb85b204c6935263bd6c56a68",
     "73d7b69020f12224852b3ef71f57f87fa34f9314",
     "748b64c2c6b8125af87322790a2e3890eb2e6a79",
+    "74a496d105e6d883c2a99daf3a3ded491199050d",
     "75f6b933c28fabab44657a7a11e0e1e91e6c39f0",
     "778138a1fe03a62820b4a1a91973b96cff9d54cc",
     "7818ce98e480a257e2de7ac71517501ac9060033",
+    "797e8eec38a9836c09a94651fc6aaf2f54a3ded6",
     "79ccfca0a0aa6e7bbdff19e85f0f2966eabc238f",
     "79e739bb4ba09b9d613f8fe0e76518c298424d1e",
     "7b596899d2030c0f75792d5726c6ef61249266c6",
+    "7de76d28831ce899f305eb462cb8cc7af2d3be65",
     "7e1b341576f13a6725da65a8eb167de735d31575",
     "7f79d873d777f113de9246364af00d908a93856b",
     "80685279a4a120d3198b9688d9f5b1c6aaf75d99",
@@ -12202,10 +12277,12 @@
     "8687cd223f97ef1537bfce37f89047ae9bdc8e07",
     "8699d96a2371ce4c557c256df1bc1d0cf057750a",
     "86c904b1e1c67751c8623ec35f04f4ec43b1e350",
+    "873b4f3cfb7df65d1cbf4fa8f8cc1c69467670b3",
     "87689ad3747bf65b1cc24b591de8103edf8d96d8",
     "8781531d743ffef49ee0389a4a05b78609edb4cb",
     "8841999f3b6bc497fe8e0543914a34af768e6529",
     "888bf1e2fea81108953826cd47b8be00bd804d41",
+    "8944303425080ec722b1b30496d3e28cf070395a",
     "8985db6055585f41a4a0a1664858b790f417fa70",
     "8a7ecbc2743271143283248139e7718836d2f1c9",
     "8b4d0abaf56e39e267e28a7610a15f2021c3836b",
@@ -12309,7 +12386,7 @@
     "fd1b42e0d6c4427d49193e0b4936ff1747d221e9",
     "fd9520ad9ee5e10891786ddf0987bdd9f3b4db00"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-7900XTX",
    "node": "R_kgDOV8PS-A",
    "owner": "93c065567304",
@@ -12318,12 +12395,12 @@
   },
   "1472451723": {
    "created": "2026-11-25T23:36:09Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "183c0f0d8e1979f0df0bd61e21e9a1cc40362b9e"
+    "76206833e3446a908c5faf2d27eccbb3c6bead65"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-7900XTX",
    "node": "R_kgDOV8PUiw",
    "owner": "0144ee593ddf",
@@ -12332,12 +12409,12 @@
   },
   "1472453791": {
    "created": "2026-11-25T23:39:02Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "3df37b5eaf984b1115511acb2bf19ab4a9da4cc6"
+    "63c7e8698a7df087c65770a06887b6dd62a86454"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-RTX5070",
    "node": "R_kgDOV8Pcnw",
    "owner": "f3bf3f3d983f",
@@ -12361,10 +12438,10 @@
   },
   "1472527965": {
    "created": "2026-11-26T01:27:47Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "5d564a983398c0fa44c50dfd28c456dfe543f5a3",
+    "ce70393ea7f006f61226508ae268660076fe95ad",
     "04f4f58c5de7aa96f788c51673e053fcb762da3f",
     "1c6c3ed33ff07c3e96cbb5d75fe1f336c638686a",
     "20242acbfba908ecba70f9c092ff4d1592ba5331",
@@ -12378,6 +12455,7 @@
     "4468b904b559b2fa024a79470549e83da55856f6",
     "486a8b0f08a02f29def8ce13552601bacb56e74d",
     "4b80efe9163baa5ef66ac3af5f85074372d35f47",
+    "5530f84eb01dd362217763483aa86a4bffc6af12",
     "641bddce56b0e34b0910fc0b6f5d1e0743c2a3db",
     "660292d9b0a52133c85429d7738c75f7260771e5",
     "6daf42a4f3054211beab4bfa2d950ad8e0af5c66",
@@ -12388,7 +12466,9 @@
     "8ae50394279547253c7cb263149a33c40ef63d54",
     "8cfcc69969487289ebf08e064f9a6653d2d4c787",
     "8df24636ae208a3b136b63d459ae0696d5578832",
+    "a37121722ee01404219d3df84a636d1598bbd1e5",
     "a8883afffcdebcf8646861cbe0efea5376343b36",
+    "a986b3d676817cec554eff53716174e4bed33365",
     "ae4e6ba1f28799da6fdf46578d21309118c18ccc",
     "b3d044b316dec2fb676a17a6f4ea511b48372a4d",
     "b3efcf1bd6b647c7846906d33f4f538d5b0dd14a",
@@ -12397,7 +12477,6 @@
     "bb718922716330ef451d859b105efbe929eae0bb",
     "c82d6401d052e13e4f4d2145be605100be70b06d",
     "c991c77bfdaa9e474bf7ebd53083d984b8aca8d0",
-    "cc94af695a74998bf8ad16e53c4503287bba5821",
     "ccc94adea23d47059269d4b88dccad5333bdc251",
     "d798ab80b441eff25587e5f78501784d1ae617a1",
     "d84aef07261671bd970346ee16edd6e5b20cd632",
@@ -12407,11 +12486,12 @@
     "e939f5a6efda39e15b4c56605b2c9464a184a865",
     "e990abb4ef41eca35192cddcf14e8c8aaf9a8837",
     "f0bd97a8e68ebfe81085370c954a419004719a89",
+    "f253757b9e3db19f1bffb56b8e16de3344d1a47d",
     "f28c4bbd5fc6dfcdc5db969baf9ddb2b65c9788d",
     "f3159dbe60cce5c145b100b4fcb72ed89b417249",
     "f41f018ddfc636ef17bc0e12e1cdf8e7b1236d96"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-macOS831",
    "node": "R_kgDOV8T-XQ",
    "owner": "0e9091621c41",
@@ -12420,27 +12500,29 @@
   },
   "1472530326": {
    "created": "2026-11-26T01:30:54Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "b49be1836844fe0b0cdb3211dce3cb7fb4e21ac7",
     "1208606bbe3a896a5677370b96dbec77aabbe333",
     "1eb086d3f282847598cdc0dbbae57c105b7f36f0",
-    "2fd98c3c5675a45c1773c4cf1e3de2253b11ba2e",
+    "2d3e3fe111598096165b7ec2a41e1fcc788cc91d",
     "427330b54638ce7eb7ee14e3b577087a4af4d6e9",
     "445129ba178eebd7b168e7469080d067b40f0e95",
-    "5b064eb4da2141e6a8d41eda5d36b525511604d2",
-    "664d738263ad5fefd638fe5f682af68b8f96f6e3",
+    "5e4becfb7341051c173aa9bcc6b419d2daec8dc5",
     "69817e96bf1646870f81040cb1a443c307b01e1f",
+    "795e4017a57411cf6f5eaafc9083e5bfb96c5305",
     "9da3d90545a4b5afacc4c8c694efe517a15d7c7e",
+    "9f81b661804379a022eb5b969f78c09a0217f4d2",
     "a3e820d8e86fcbd8322fee8e519f4b6593b076ce",
+    "b25dbd80b0461f7d979d308f283743eb41b250b2",
     "b4a8ad8601bf37ed34b822fe44dbf25e82b57913",
-    "d32774f39caf1fcc9db81beb6cd503a13e7068c8",
     "d848cc4c66905558fa33d017b93d393a1b920d94",
     "d8a1f5f1fc30b8640afb76266d24d4a7b79896c5",
-    "da59a507e34a275a8a0235af29bb31a57d52f99a"
+    "da59a507e34a275a8a0235af29bb31a57d52f99a",
+    "fd2cadf7f2a383dfa9a0c454b60bb8477a62461e"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV8UHlg",
    "owner": "74fe0ebd4911",
@@ -12449,7 +12531,7 @@
   },
   "1472555779": {
    "created": "2026-11-26T02:05:53Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "46bf5351707b1697c04e5d871c30973ebaa3e973",
@@ -12458,7 +12540,7 @@
     "e605d8fb02efab7538c5460434bb277ee94d09de",
     "f8eb16ba8356c635212cb2234e549e04399b508f"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-fork",
    "node": "R_kgDOV8VrAw",
    "owner": "73db9d69d826",
@@ -12467,7 +12549,7 @@
   },
   "1472579586": {
    "created": "2026-11-26T02:37:53Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "86dc3d86ee55b343b61dc29847eeb0ee950bbea3",
@@ -12753,7 +12835,7 @@
     "fde408da00b6fafbb15d90fa8d53976f5cc9ab41",
     "ff80152d2374b9680a082dd7350d5c79fa796969"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "leonida-1",
    "node": "R_kgDOV8XIAg",
    "owner": "9a5c8d97de29",
@@ -12783,13 +12865,13 @@
   },
   "1472590105": {
    "created": "2026-11-26T02:50:52Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "85d4620bbf5206964a961c4cfc2df17a593ce0ea",
     "132da61504cc2c2d086796c468a8ace1759aba22"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "AnyXboxX",
    "node": "R_kgDOV8XxGQ",
    "owner": "b77491df00e8",
@@ -12798,12 +12880,12 @@
   },
   "1472657883": {
    "created": "2026-11-26T04:20:54Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "c9c932cbcc38defd8f1683d62dd298187f565031"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-7900XTX",
    "node": "R_kgDOV8b52w",
    "owner": "4a2aa9718986",
@@ -12812,12 +12894,12 @@
   },
   "1472670928": {
    "created": "2026-11-26T04:38:43Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "6f2575559adaaac298d08569c1bae1866d62868e"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-fork",
    "node": "R_kgDOV8cs0A",
    "owner": "52c933888984",
@@ -12826,14 +12908,15 @@
   },
   "1472683464": {
    "created": "2026-11-26T04:55:30Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-27T01:52:38Z",
    "heads": [
+    "136703a35739ee18311afc128077ab64ff4e97b7",
+    "136703a35739ee18311afc128077ab64ff4e97b7",
     "6c9833fb3c5131068ca6ca6315988b155bbd873b",
-    "6c9833fb3c5131068ca6ca6315988b155bbd873b",
-    "a0d94ad25e721a0edcf98770870af50b44809d78"
+    "7a2222aa1ab7926a141e851cf68c94d98429e27d"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "ApexVI",
    "node": "R_kgDOV8ddyA",
    "owner": "9d976a68bb09",
@@ -12842,10 +12925,10 @@
   },
   "1472724885": {
    "created": "2026-11-26T05:49:01Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "3a73a372c87f5fc97d29fca01b8e06e97f892cb3",
+    "1ca754b940ce77c553451a232578745f7bd0be52",
     "08430f2d3b206b0b75031f5aba801a4cbbcd8065",
     "0926020c7a2963ef636173745fa41c00d6294d55",
     "11cfc6cadaf2bbc416b9b9d989170814b26ba955",
@@ -12903,7 +12986,7 @@
     "fad7243e231d24561a4231869cf312bc7a7c9454",
     "fd276f29edfafc7e6025c17f0fd7358a69ac4dee"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "XTP",
    "node": "R_kgDOV8f_lQ",
    "owner": "e3ef7298089e",
@@ -12912,12 +12995,12 @@
   },
   "1472733257": {
    "created": "2026-11-26T05:59:08Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "014d52dedf837d1ac660a0bd256c4704be9eeb40"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIstory-amd",
    "node": "R_kgDOV8ggSQ",
    "owner": "250d22e103a1",
@@ -12926,7 +13009,7 @@
   },
   "1472785849": {
    "created": "2026-11-26T06:56:43Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "26817285087040579eea1f5238f6769dcda32aa8",
@@ -12935,7 +13018,7 @@
     "b3c1a1b0a94af9a4381bd331f544968b2995f3cb",
     "bc3f296624e44423e3cd38e10265dc51c6d06df3"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Native-Victory-macOS",
    "node": "R_kgDOV8jtuQ",
    "owner": "3cacf42f25b3",
@@ -12944,7 +13027,7 @@
   },
   "1472786918": {
    "created": "2026-11-26T06:57:56Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "033be27f336e395745667df5fe20160e375209ca",
@@ -12952,7 +13035,7 @@
     "5b32f4826172c4be1f902e16c637698abf3c1089",
     "dc0c4b91f15277913d9f7352d2b17f8e18ef1ec2"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-NVIDIA",
    "node": "R_kgDOV8jx5g",
    "owner": "eedb6fb260f9",
@@ -12985,7 +13068,7 @@
   },
   "1472818162": {
    "created": "2026-11-26T07:29:49Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "39031cb400fb8f05aec27d164801fbc74166ca2d",
@@ -12995,7 +13078,7 @@
     "bca6fe1317bfb4267f077efaaebd778f0a638215",
     "bda118553e9a8454c67c36f91b8bc500a3fe2b0b"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-7900XTX",
    "node": "R_kgDOV8lr8g",
    "owner": "1a4f1f752bc0",
@@ -13021,14 +13104,14 @@
   },
   "1472858178": {
    "created": "2026-11-26T08:10:11Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-27T16:52:52Z",
    "heads": [
     "3904d230c8d398f21c55c910d11869d3746c5c2b",
     "3904d230c8d398f21c55c910d11869d3746c5c2b",
     "aef26605d23564968e0a97b8922054f2beaf9b64"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "mavis-9070xt",
    "node": "R_kgDOV8oIQg",
    "owner": "2fdd07f05f55",
@@ -13038,7 +13121,7 @@
   },
   "1472873722": {
    "created": "2026-11-26T08:25:15Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "4e34d30fc73943af682bb40d482668eb5506871a",
@@ -13047,7 +13130,7 @@
     "afeee543b2b0a743c6833b68d1e99a8f1871d000",
     "e328bf5b55d5d4d76ee86fb7912f9eeea996558f"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "leonida",
    "node": "R_kgDOV8pE-g",
    "owner": "d0271e0d1c27",
@@ -13056,7 +13139,7 @@
   },
   "1472881574": {
    "created": "2026-11-26T08:32:46Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "fe7c6e52198f2070805ffafc4e55a7163291bad0",
@@ -13079,7 +13162,7 @@
     "f2c0d24bc49f0aaff9989e06db2c6ddb404cd5cd",
     "f40e6d826d8d293a1450bf940766bd6182ce3c9e"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Vice-Tay",
    "node": "R_kgDOV8pjpg",
    "owner": "d1d3b85ff8a9",
@@ -13089,13 +13172,13 @@
   },
   "1472912549": {
    "created": "2026-11-26T09:01:29Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "16e72c298ac0484ddc1871fb71714b1120ddf9f1",
     "f9803c7280fda12b640d1f8d7f52a8745fcbf4ba"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-reloaded",
    "node": "R_kgDOV8rcpQ",
    "owner": "c426c007e263",
@@ -13104,7 +13187,7 @@
   },
   "1472933668": {
    "created": "2026-11-26T09:21:19Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "288f7c0452592ec19e6747d0514ee9c8e2f12f41",
@@ -13122,7 +13205,7 @@
     "2b94a55997de21a6c41b6602c0a1fcb8fb0eb1d4",
     "2e02b8380b1781b9216fc2bfc47880cf53d9d5fe",
     "2fdd2e14756baa7d40c7b48c63fbd8bf020df62a",
-    "314b05f1d3a949b04965073c2e7ab50d492c7257",
+    "32491f443de95bff35584eb074446bb788d7bf33",
     "32e86891685436b33b3fa35417bee75dc9e16c1b",
     "35732321dda1ac65c7485817a45bf8c6acca9a0c",
     "3b2bcb97e8c1c84c03a0a6937d0b90dfc03bc7b4",
@@ -13136,6 +13219,7 @@
     "499527d1806a2946824b195bd923c5b03ebb8a3f",
     "4bb3beb754831b6b4593e8ad24c7e3702315b342",
     "4d6f6a9bb09ba381ae1e31aadba160aef656c395",
+    "5297153bde6bd61c29cda0b5569bd8fd3c7934c3",
     "52c07d549595e6fb494722062cf040a8555e3b4a",
     "5311f00caa89e5e961064a38faa98752d6e1213b",
     "531e88d58ef2da99e220cd03afdba06f4d62a2cb",
@@ -13160,8 +13244,12 @@
     "7a489245d69ab28a47fcb3dc78e9be0217cb7cc8",
     "7ad173c7179a5369a5035a5f048053a96519ca9c",
     "7e960d7056be9b889d9b51e2c99515342679600a",
+    "8697c1bba0b770f4e148060b29f25fff41e3a2c8",
+    "898cceaed91de2b15498fd8d391e3ea9747b9020",
     "8a0d1e3c163817ed4b261cfb8dc911ade79ac28f",
+    "8c6e49e266c2e9be7780a9dc5ca4b297bedf9811",
     "8dc711c23182401aa53b63f7079c5cff424dc866",
+    "8f7bf76d1e9c8f1bba240ae79b17d6b47712f469",
     "90a24c2723d0a36964ab2be72c0b53a84aa764be",
     "9239337fa35b5f08ae82fc85fb176de3d2e3696c",
     "94118a720980f5a00404855e498c208277822cdc",
@@ -13170,6 +13258,7 @@
     "954666cd2433245aef660b9dd07f24c29a3e8293",
     "966733fc23e20828f8bb6120c4d7056b5f878d02",
     "96e6fb15c7475d7088b6446816d6de73103682ab",
+    "9a1bf25011a6b5180666a186912c7ab49f5254d2",
     "9ac8f3e177b9c099f7a028ffebc3d66620854b42",
     "9ce9cd6aab6b523836d7e87e5a5466840c895169",
     "9e6807690668bfeb9c44fb24c70f26626b603bfb",
@@ -13194,6 +13283,7 @@
     "c2abf6555104f577966398b19815efcf4a42ea91",
     "c5284de78a3c444b1b2aa3e8c6813cf8de377374",
     "c55a9e245422138471806bf494c73582f21ab640",
+    "c605d412ab899b2f52df803b72e81db3e8d86f55",
     "c6d850a2e19b72b7929da3c8448936781d6c2d56",
     "c7082e5f625dba8176cd1beb41166473b9d842a6",
     "c72afdc80a992ebc11893f6f3df935c2e1fb8c06",
@@ -13203,6 +13293,7 @@
     "ce4f4fc7e1fbfd5d47db7b6a49c36b6a1772c794",
     "d07e8e2a5735238cc17390ed4aa644d3c1cccee1",
     "d157c10a8d312be2de6d3b4761bc6bb7aaf1478c",
+    "d39be2a14c8a27b1ce3e893d11b86a6d77663a68",
     "d5f30f8dc149ec35b0bcbd94a78d17765b10c1d9",
     "d74b0d77141cb86f956f3bb75b30db3593688efd",
     "d7627d5bbf6bde0c1063e5dbee09a78dd66f6cb5",
@@ -13219,8 +13310,8 @@
     "e4b207014823739bc8b666364cb12ba2e2f84935",
     "e5449713fb3439979c21e03b53534ff646444185",
     "e54561ba4941d80b8239a0073dbaacc4ee3edf97",
-    "e554846af7f2454f71f82a947f6342af9de20ec5",
     "e7045a9d903623a8aa02c23821f0bfed18f2fda1",
+    "eac9cbc86ceb4f788b49ee106c4307081f881123",
     "eb869713d4a61122ca3db4d4c591a25fe378712b",
     "ed2a3536c6c87af3984019b86674ea5fc687f82c",
     "ee007909e8963282061bea1330968df3e1ab6d4c",
@@ -13233,7 +13324,7 @@
     "f80c733c3d6989e2b7f66f3e300dee423985e1d5",
     "ff7da6afdad94eb432d322517a1192152c92be12"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-macOS",
    "node": "R_kgDOV8svJA",
    "owner": "e2f56ada6e61",
@@ -13242,7 +13333,7 @@
   },
   "1472934661": {
    "created": "2026-11-26T09:22:13Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-27T01:52:38Z",
    "heads": [
     "14d8e9dafddb77cbdc61429709fb191ec05d16b7",
@@ -13273,7 +13364,7 @@
     "f8134cf2cd61f21add29bf6b41a293b206eed43d",
     "fe6ecfd66aabe6f6d3f4ce20439cbca4cfada647"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "playablegames-peppa",
    "node": "R_kgDOV8szBQ",
    "owner": "505bca5675d0",
@@ -13282,14 +13373,14 @@
   },
   "1472945339": {
    "created": "2026-11-26T09:31:53Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "387de9bcca4579a2139193b2cc51be56830d4b52",
     "dfb83a81a1b5bac2813c5660dfdaf1ce547b7460",
     "fb82170736956a26c6d36417dcf7c3a55aa27fe3"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-RDNA",
    "node": "R_kgDOV8tcuw",
    "owner": "4b944b1cdbb4",
@@ -13299,7 +13390,7 @@
   },
   "1472969130": {
    "created": "2026-11-26T09:53:33Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "c4c93bdc413191a9dc909998d2d53080a3f0c880",
@@ -13322,7 +13413,7 @@
     "edbf1438c7e3b7bd8c6cc6ebdba233a1c06d888b",
     "f48187d4518a0cf15d0380f609044b921912a991"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "AnyXboxX",
    "node": "R_kgDOV8u5qg",
    "owner": "bcf8163de59d",
@@ -13331,13 +13422,13 @@
   },
   "1472969352": {
    "created": "2026-11-26T09:53:45Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "9127c6cb7a3c3f35cc1933ab7f2f06e3be51b191",
     "dccf941ec4242058c3f7d74033ac3fb0a97c7848"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "BRVIctory-ka1qux",
    "node": "R_kgDOV8u6iA",
    "owner": "352f25760d65",
@@ -13346,7 +13437,7 @@
   },
   "1473016660": {
    "created": "2026-11-26T10:38:20Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "2b981099fe420becb6c9e6a3486cdfeaa83aca15",
@@ -13364,7 +13455,7 @@
     "c8dbf8401326f4da0eeb7ea0a476030d86b10019",
     "fa475283073b4a7e5f84b58a6820ea9021aa1263"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory",
    "node": "R_kgDOV8xzVA",
    "owner": "003d948c9c9e",
@@ -13373,7 +13464,7 @@
   },
   "1473018238": {
    "created": "2026-11-26T10:39:57Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "014d52dedf837d1ac660a0bd256c4704be9eeb40",
@@ -13381,7 +13472,7 @@
     "7328a75cf4dcce75e9695030c7503f337feff83f",
     "af9c8e2538ac2fa76aaba4f731724666268ffa73"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-7900XTX",
    "node": "R_kgDOV8x5fg",
    "owner": "7e1a13c5fbb8",
@@ -13390,7 +13481,7 @@
   },
   "1473056663": {
    "created": "2026-11-26T11:17:14Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "0b25e137d41f08aa9d450874a14b7c2a34844d5c",
@@ -13399,7 +13490,7 @@
     "d5447914dc234983d89051e2ad2b656921df86d7",
     "edf6356499e2c8bc61388d079b2d7aa02e19dfc6"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Native-Victory-macOS",
    "node": "R_kgDOV80Plw",
    "owner": "4f6fcb3027d4",
@@ -13408,7 +13499,7 @@
   },
   "1473060697": {
    "created": "2026-11-26T11:21:11Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "c84e42a3070eebd9d627b84538c92a5ddbff9273",
@@ -13439,7 +13530,7 @@
     "ee9970b66b22154738683d1b2a5748bf747cdb9d",
     "f423d27961920b496803ab108bd414151646f6f3"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-macOS",
    "node": "R_kgDOV80fWQ",
    "owner": "fe8f9c0f055d",
@@ -13463,7 +13554,7 @@
   },
   "1473099386": {
    "created": "2026-11-26T11:57:58Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "b49be1836844fe0b0cdb3211dce3cb7fb4e21ac7",
@@ -13475,7 +13566,7 @@
     "c32c91a30904fdf72071a8fa77db713cfea92b4c",
     "df242efcdcf6f5272821167df467dec819c30a34"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV822eg",
    "owner": "b6e1ceb325dd",
@@ -13499,7 +13590,7 @@
   },
   "1473113169": {
    "created": "2026-11-26T12:10:59Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "5e3467a1145b2f40bd0b9b9c40c505d8278bc6fc",
@@ -13651,7 +13742,7 @@
     "fc6707ebb2e6f6946d7635da39d014c50b3e61d5",
     "ff9b73b2a3d0c374560669f7e9be5ff936a5552c"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Native-Victory-macOS",
    "node": "R_kgDOV83sUQ",
    "owner": "9354ffc4cbd4",
@@ -13660,12 +13751,12 @@
   },
   "1473125472": {
    "created": "2026-11-26T12:22:24Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "1270c422adaef1e0f369f670138d8d29d8f6f4c3"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "kelvaroq",
    "node": "R_kgDOV84cYA",
    "owner": "38943dc344a3",
@@ -13674,7 +13765,7 @@
   },
   "1473156040": {
    "created": "2026-11-26T12:50:32Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "5ec15e0c6163cde04400dba3f9aeb4fcabf95c44",
@@ -13744,7 +13835,7 @@
     "fb5861df37b7d8cdb9e4d580c25e80984bc82f58",
     "fb7a7c85a08f8d740ee2ffb51e08f2e922ee8880"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Native-Victory-macOS",
    "node": "R_kgDOV86TyA",
    "owner": "eeba67a4f64d",
@@ -13753,13 +13844,13 @@
   },
   "1473173410": {
    "created": "2026-11-26T13:05:52Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "126acb35b509bdbe097d607f198d7a2736de5202",
     "fda12a8d0bc2ae1a30ff3a6780c69b2f4bf7516f"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-Mac",
    "node": "R_kgDOV87Xog",
    "owner": "2fae57ef9b9c",
@@ -13768,14 +13859,15 @@
   },
   "1473215843": {
    "created": "2026-11-26T13:42:09Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
-    "11ce5fb55d08034aaca9f3bbfa8ed86a07d3a95f",
+    "a73b2977c9725bfcd39f3665557ee4e4de6a5e02",
     "1345c2335fb2ed2e3b368c52606d3c7169fe4402",
     "182bc2a275bffb716ccf04f47b31082649622a06",
     "61f2618447e2fc098175b3e047b08e2b96dc9985",
     "653f57c5c52f3c86c615e07f551c19754f6a3e50",
+    "6d6bf56b488032f7886a6eef6e6c51570883655f",
     "802b4e6a0f1263fa861335b6b4f727f751205ec7",
     "8987f761edc3caa8fe35ed28cbe6e4a1c3f52271",
     "8b965ec0a1b2e94e4d4266d385af1b3210c5e05b",
@@ -13789,7 +13881,7 @@
     "e94d386844d379d3e4bb0f8e0cb1965c3790826c",
     "f3c48099d8eb79f4422788711a248451527e7a04"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-6700XT",
    "node": "R_kgDOV899Yw",
    "owner": "b71d59ae350e",
@@ -13798,7 +13890,7 @@
   },
   "1473227920": {
    "created": "2026-11-26T13:52:07Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "ffc4266174e68e2bc056c2412330b430049a6ab6",
@@ -13904,7 +13996,7 @@
     "f8abf1ef00a2714fb9994388d3cef2a3c2534184",
     "faba91f0722d3a4ce4ef78d11f9e28d239a0da6d"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory",
    "node": "R_kgDOV8-skA",
    "owner": "cb22327c4fcb",
@@ -13913,7 +14005,7 @@
   },
   "1473232077": {
    "created": "2026-11-26T13:55:35Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "31c5047fed49b0e6a309413eda95d53893c2376b",
@@ -13943,7 +14035,7 @@
     "f423d27961920b496803ab108bd414151646f6f3",
     "fdd12fde5807142cad9ea30bfea6bab861ef6a14"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-macOS",
    "node": "R_kgDOV8-8zQ",
    "owner": "65b38a5f7b18",
@@ -13952,7 +14044,7 @@
   },
   "1473244254": {
    "created": "2026-11-26T14:05:52Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "73516a2902a9872e4d21d1bdbbde4e26059497c5",
@@ -14239,7 +14331,7 @@
     "fde408da00b6fafbb15d90fa8d53976f5cc9ab41",
     "ff80152d2374b9680a082dd7350d5c79fa796969"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "leonida",
    "node": "R_kgDOV8_sXg",
    "owner": "46138ab1c702",
@@ -14248,13 +14340,13 @@
   },
   "1473258472": {
    "created": "2026-11-26T14:17:40Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "502f187865a6d6912f5f95473e4d8b5068b09c64",
     "c1b95875e9b47acb69e689e3d9622236fee5bf5e"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Native-Victory-macOS",
    "node": "R_kgDOV9Aj6A",
    "owner": "9598a87875a3",
@@ -14263,7 +14355,7 @@
   },
   "1473267915": {
    "created": "2026-11-26T14:25:23Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "c9c932cbcc38defd8f1683d62dd298187f565031",
@@ -14271,7 +14363,7 @@
     "a477ca9a7e3ab1ca1e7c96c39694a610edd0ce42",
     "d8d5d20cb013f29381d9f42dd837d866965841da"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-7900XTX",
    "node": "R_kgDOV9BIyw",
    "owner": "868ba6bb0f54",
@@ -14280,7 +14372,7 @@
   },
   "1473299015": {
    "created": "2026-11-26T14:51:22Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "af380ca8f7b381ab4aeb65e4fd9b4e7b29314f68",
@@ -14288,7 +14380,7 @@
     "a78f57c52a4d23773a89fdb66e66c88558586845",
     "b11a2f2115772bc1fe4abee9f9e7c9a527e06889"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Native-Victory-macOS",
    "node": "R_kgDOV9DCRw",
    "owner": "0fd2c190a8a4",
@@ -14297,7 +14389,7 @@
   },
   "1473302864": {
    "created": "2026-11-26T14:54:29Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "64bd58f5fb794216894bc0e33e03a3a64d19c347",
@@ -14318,7 +14410,7 @@
     "8cc9ad4b2934706c08d6a81a36355aa45c7c113e",
     "eb54094e4cccb0aebbfd3e2c55b9d22ae56e1291"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory",
    "node": "R_kgDOV9DRUA",
    "owner": "eef9b9035cb1",
@@ -14327,7 +14419,7 @@
   },
   "1473307140": {
    "created": "2026-11-26T14:57:59Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "67ae7f0599652d3b969fe0f92261ce8251f688f5",
@@ -14337,7 +14429,7 @@
     "a62316710a36edf8b8c532311ce862ab4af39f6c",
     "e4e503ff21e7d1525a038e0057db67870eef9a66"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-NVIDIA",
    "node": "R_kgDOV9DiBA",
    "owner": "91ececdb4b38",
@@ -14346,7 +14438,7 @@
   },
   "1473309068": {
    "created": "2026-11-26T14:59:33Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "fbf100b1b10e391625585fe6a8bf4e653662ca9a",
@@ -14634,7 +14726,7 @@
     "fde408da00b6fafbb15d90fa8d53976f5cc9ab41",
     "ff80152d2374b9680a082dd7350d5c79fa796969"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "leonida",
    "node": "R_kgDOV9DpjA",
    "owner": "7978fb0f39a5",
@@ -14643,7 +14735,7 @@
   },
   "1473309099": {
    "created": "2026-11-26T14:59:34Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "58de9bf4c367d4e27f6dd5da523ca2f68951bc77",
@@ -14683,7 +14775,7 @@
     "f8fab6fb8faaeff0dfd9d3142c5cf5ed5c4f88c6",
     "fe6973762f2a7d0a0c122c12d26ce1685d1ac20c"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-fork",
    "node": "R_kgDOV9Dpqw",
    "owner": "1fa01a2cfa34",
@@ -14692,7 +14784,7 @@
   },
   "1473310369": {
    "created": "2026-11-26T15:00:37Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "1b69ba3c1250b968aa23187c4266a17a8bfcea53",
@@ -14701,7 +14793,7 @@
     "52c32fc831399ff368caf6298432a7718f794a01",
     "90c85a78daa6c44c05bf07fd82403b62a36c31d1"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "MARGARETE-RX580-OPTIMIZED",
    "node": "R_kgDOV9DuoQ",
    "owner": "eb0922c9a3c4",
@@ -14710,7 +14802,7 @@
   },
   "1473311394": {
    "created": "2026-11-26T15:01:29Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "c9c932cbcc38defd8f1683d62dd298187f565031",
@@ -14721,7 +14813,7 @@
     "5a2f8c60aecc10b9a81bb138248b28bc31ebf047",
     "dcfd07c4a125d08a79912f3898b4c2a695302cde"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-7900XTX",
    "node": "R_kgDOV9Dyog",
    "owner": "237700fd4640",
@@ -14730,13 +14822,13 @@
   },
   "1473316720": {
    "created": "2026-11-26T15:06:08Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "372e49b111f137ebaf91b73566043ab9b8790fdc",
     "71021a1e2f2eb23d8b9956254e9a2f15616843cf"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctoria",
    "node": "R_kgDOV9EHcA",
    "owner": "bc46630d9fb5",
@@ -14745,13 +14837,13 @@
   },
   "1473322631": {
    "created": "2026-11-26T15:11:14Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "515f5a8da2cad67108191b9233e497029b4623f1",
     "c88ce88014be167805df05644336f9d65a93f799"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Native-Victory-macOS",
    "node": "R_kgDOV9Eehw",
    "owner": "77459ecbb28f",
@@ -14760,7 +14852,7 @@
   },
   "1473325710": {
    "created": "2026-11-26T15:13:50Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "81ebb7bdc9b7ca6ec2f3169973f50be77c7c803c",
@@ -14769,7 +14861,7 @@
     "5b637a4606b4a587a3374a24abcd1c919a44ae88",
     "71b33844092a8e4e15c09916bb65fbd7d97864cf"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-Belobug-AMD",
    "node": "R_kgDOV9Eqjg",
    "owner": "2c38f0d40072",
@@ -14778,14 +14870,14 @@
   },
   "1473327196": {
    "created": "2026-11-26T15:15:09Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "c9c932cbcc38defd8f1683d62dd298187f565031",
     "5a2f8c60aecc10b9a81bb138248b28bc31ebf047",
     "ce333046ba606e4b77a7037cb7ee75f5ce106251"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-7900XTX",
    "node": "R_kgDOV9EwXA",
    "owner": "57823eeaf745",
@@ -14794,12 +14886,12 @@
   },
   "1473330063": {
    "created": "2026-11-26T15:17:33Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "7aa2d5788eeadc6fc3cec72da2a9af04bb709b41"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "TuxBox",
    "node": "R_kgDOV9E7jw",
    "owner": "2fdced1e1b74",
@@ -14808,7 +14900,7 @@
   },
   "1473331541": {
    "created": "2026-11-26T15:18:53Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "8e8608cc692e7468eee413db93b2aeab4ab7c0f4",
@@ -14838,7 +14930,7 @@
     "ee9970b66b22154738683d1b2a5748bf747cdb9d",
     "f423d27961920b496803ab108bd414151646f6f3"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-macOS",
    "node": "R_kgDOV9FBVQ",
    "owner": "73ef25096e85",
@@ -14847,7 +14939,7 @@
   },
   "1473332617": {
    "created": "2026-11-26T15:19:48Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "63bcca43c6a00a758510398fa43096ce7e4f7df0",
@@ -14855,7 +14947,7 @@
     "c30ed868214f346b5096f76506e201ed1bf84062",
     "ddc621b904b56c7532b34db057a7bebc1532e35a"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory",
    "node": "R_kgDOV9FFiQ",
    "owner": "868ba6bb0f54",
@@ -14864,7 +14956,7 @@
   },
   "1473339321": {
    "created": "2026-11-26T15:25:40Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "3985dabce625279e7667b49663e3c222f4bd5507",
@@ -15115,7 +15207,7 @@
     "ffadf0017e2600762714386cb2981019f2d2f56c",
     "ffe310eb2098e52169f4c44db5ffdabf43a72622"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Scarlight",
    "node": "R_kgDOV9FfuQ",
    "owner": "1c289d5135c6",
@@ -15124,7 +15216,7 @@
   },
   "1473340165": {
    "created": "2026-11-26T15:26:24Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "26817285087040579eea1f5238f6769dcda32aa8",
@@ -15142,7 +15234,7 @@
     "b11a2f2115772bc1fe4abee9f9e7c9a527e06889",
     "d64fe519ff0fb3f258a5f4271b41eac2fdb40f17"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Native-Victory-macOS",
    "node": "R_kgDOV9FjBQ",
    "owner": "78872f532d7e",
@@ -15151,13 +15243,13 @@
   },
   "1473345993": {
    "created": "2026-11-26T15:31:23Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "8b957bec6f82495aec940944c6bf47faa02db590",
     "eb9a9a73e3672e6bce85f60ca878a8c78a253a24"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "xcl",
    "node": "R_kgDOV9F5yQ",
    "owner": "d21a7c49350b",
@@ -15166,12 +15258,12 @@
   },
   "1473347554": {
    "created": "2026-11-26T15:32:43Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "a30ab354e708db3ef024fb89ac5830b0111dd3f0"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-6900XT",
    "node": "R_kgDOV9F_4g",
    "owner": "5e350b4c82e3",
@@ -15180,13 +15272,13 @@
   },
   "1473350366": {
    "created": "2026-11-26T15:35:06Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "63bcca43c6a00a758510398fa43096ce7e4f7df0",
     "6d3e9539f2765ed187f62f1db4cc29357a2a506c"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory",
    "node": "R_kgDOV9GK3g",
    "owner": "bf6336d507a0",
@@ -15195,14 +15287,14 @@
   },
   "1473354094": {
    "created": "2026-11-26T15:38:15Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "c9c932cbcc38defd8f1683d62dd298187f565031",
     "5a2f8c60aecc10b9a81bb138248b28bc31ebf047",
     "fd77b52d83bdc6eed3f35a2430477e0c09ee6755"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-7900XTX",
    "node": "R_kgDOV9GZbg",
    "owner": "6d92f778c333",
@@ -15226,14 +15318,14 @@
   },
   "1473360302": {
    "created": "2026-11-26T15:43:26Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "63bcca43c6a00a758510398fa43096ce7e4f7df0",
     "66d9dc3a3c64eae52ba112aeceacfbd1fe21cfd5",
     "bce054e024cb1a035e10a6752017d550f01cf81a"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory",
    "node": "R_kgDOV9Gxrg",
    "owner": "00365faeb0c2",
@@ -15264,7 +15356,7 @@
   },
   "1473361809": {
    "created": "2026-11-26T15:44:44Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-26T15:52:26Z",
    "heads": [
     "ae26882252726ab587faf6e7ee7f3bc954058b17",
@@ -15299,7 +15391,7 @@
     "ee9970b66b22154738683d1b2a5748bf747cdb9d",
     "f423d27961920b496803ab108bd414151646f6f3"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-macOS",
    "node": "R_kgDOV9G3kQ",
    "owner": "00365faeb0c2",
@@ -15308,12 +15400,12 @@
   },
   "1473448359": {
    "created": "2026-11-26T17:02:33Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-27T01:52:38Z",
    "heads": [
-    "36b9e631cbe52c0eaca67fac0cdb76b5f0634c60"
+    "dfbd90520b0451277882013d26d0d1fec7689c11"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-polaris",
    "node": "R_kgDOV9MJpw",
    "owner": "f7c7c1fb20e5",
@@ -15322,7 +15414,7 @@
   },
   "1473506628": {
    "created": "2026-11-26T17:59:29Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-27T16:52:52Z",
    "heads": [
     "3a3d905c63e28af6fa53a0562597ff89d5daae7f",
@@ -15392,7 +15484,7 @@
     "fd048116361b83076f82913b62200c4a90c089e8",
     "fd048116361b83076f82913b62200c4a90c089e8"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "M1LK",
    "node": "R_kgDOV9PtRA",
    "owner": "eef9b9035cb1",
@@ -15402,13 +15494,13 @@
   },
   "1473513681": {
    "created": "2026-11-26T18:06:41Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-27T16:52:52Z",
    "heads": [
     "44fed2c78cc851d9bcf218ba48d705b5defc4d97",
     "e99e10932a78bcd8055bfe53b2ef46963ce0e00f"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "victory-rtx3060",
    "node": "R_kgDOV9QI0Q",
    "owner": "8a7f0b181e65",
@@ -15417,16 +15509,16 @@
   },
   "1473523294": {
    "created": "2026-11-26T18:16:33Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-27T01:52:38Z",
    "heads": [
     "a3d1818ac0631d17565ae589c7c6a7f709ead8d1",
     "06b540989da5b045f219b6240147b475748a8e6a",
+    "207f7aff7f2e4de7bb4adca1229e0a0de531c4dc",
     "75c63c908736a7b056e28d79debaf9bf8db7f5a8",
-    "a3d1818ac0631d17565ae589c7c6a7f709ead8d1",
     "a3d1818ac0631d17565ae589c7c6a7f709ead8d1"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Kitty6",
    "node": "R_kgDOV9QuXg",
    "owner": "eb0c4f97326d",
@@ -15435,12 +15527,12 @@
   },
   "1473709526": {
    "created": "2026-11-26T21:55:53Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-27T16:52:52Z",
    "heads": [
-    "cd96bfa213585103f6a563a9b34e7b208e1eea2c"
+    "5588e714b8fd765f0233498dc7f7c9e41d139fd7"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-AMD-4K",
    "node": "R_kgDOV9cF1g",
    "owner": "f1f17e974007",
@@ -15449,15 +15541,15 @@
   },
   "1473738241": {
    "created": "2026-11-26T22:36:17Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-27T16:52:52Z",
    "heads": [
-    "42629d935c4a72fab3677c02b4105deb5c08057d",
+    "a8aecd4bb7f100673fbe0c8d2194a72412e9d812",
     "273475d713abca9083c78dc5b0e3d47f5bf44c2e",
     "97ea23cecbd2885d85bad4bbf21a51f8c8dcbbf1",
     "bf99e728b2fa89c3550d51e07626c0da9bd6ec47"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-macOS-halfwave50",
    "node": "R_kgDOV9d2AQ",
    "owner": "a9862ae7c0d3",
@@ -15467,13 +15559,13 @@
   },
   "1473782709": {
    "created": "2026-11-26T23:47:22Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-27T16:52:52Z",
    "heads": [
-    "9206545f0fe2638a10a02271f6d25e89d5dbdc86",
+    "44f86f5846b976cf158717696eccdcf81f31f5e6",
     "b536774ec3b4158c96499d98a960d5018d835b04"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "Tequesta",
    "node": "R_kgDOV9gjtQ",
    "owner": "e423fe52dbdb",
@@ -15499,6 +15591,7 @@
    "created": "2026-11-27T01:10:07Z",
    "fetched": "2026-11-29T20:45:37Z",
    "firstSeen": "2026-11-27T01:52:38Z",
+   "gone": "2026-11-30T08:41:59Z",
    "heads": [
     "7dbe79318f5a3f624b917f1d6ab59b78a13250f8"
    ],
@@ -15511,54 +15604,68 @@
   },
   "1474546762": {
    "created": "2026-11-27T14:39:35Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-28T01:36:03Z",
    "heads": [
-    "02d56dc8b90ea354cfa4adcf0abceb1f5d0356e1",
+    "f3242ab4f1991534e3f0b74cd141e5cb6e79ab8f",
     "02aa0f434a2c8273783dffc3219013f649437eba",
     "05acd969a91e49daa5df571009e99bf56ea394ce",
+    "0692c5a928546008b2d494ebdf6f97ff6b15836c",
+    "09a49defe4f5250e499103dec35f793a266838c3",
     "0fe999cffdef14947679f6e161bd13c370898168",
-    "10ab5952af39ef0942aea16438609b6d44d97c83",
-    "19f15b858b4322b7b4bc24e9016454ad63f41396",
+    "120f6fe7b8726ef4349c6d6ccfc3a93111d41738",
     "1bb3ad2669098514eda9b4147e7d79293be71928",
+    "1c5dd0320079f6e83205f92d7f991e328e4a90ef",
+    "1fa787d46ce78319ab771dff972303c6b78d8efd",
     "21ad7b20a980f5a2392413ddb19b8c9df55949fd",
     "21ded5c778c3ff5d2f1bfb9ee470edbd7a7c0b2f",
     "2422ea818e963a423048ffd70f5186d34539b98a",
     "2a64d671b94a909f6bd3a429496326706a197af7",
+    "2c1f35f88905a9d145979596f59db910da9ff259",
+    "2c4810f283f4d15c459d554f1624462a58f8816c",
+    "2f2e6d38bc4f39c41c24ccada6937400950cdf8b",
     "3298e10090c69714a55a08de0b983c9ad6117fc5",
     "32b4ec2ce8f048ac124fbc3b460667726c3fabde",
+    "3520bb290bf6d3d2ec734b343d23c96b45dd08c7",
     "37afb5e82d49a0768ee6e57643e15ebd9e3071eb",
     "3aa66488a18883dda8f54596e783706e78c06b0b",
+    "3b3978b8c90e80045c80c23b0f08f1bf84b7829e",
     "3e0a9403c214e306cd183f7a8dd31aeccba57ebf",
     "3f3aaa0408cb613c720dfc43d90d4b18c3b858b6",
     "42e4535037b9c35d6922bd92fe1f6b76827af62a",
     "440a75aa8250cbac0df298b68cdec7c5a215df73",
     "4d7403aeb42d0ea6fe6e798d47674a5530a40201",
     "4def0a5aa7e615a9967f4426c1e0e550aea5e103",
-    "50f965857a225a42cc1c104104bab9d23444ffcf",
+    "5054ba86e2002950179e263bf9eb781abaeec8b2",
     "513a9745b3acfd64db45f1e0f182cf54e143b388",
     "51bbe1911a2198b5827aed1bc3c553f8b650ae92",
-    "55c09a81c2d7d27c3ea907559929d1c106dede26",
     "5a57961de54c7cca9e91eef6c3c797c568e5b358",
-    "5c21cb339a803788bb81b7377ab7c437a4ff4995",
+    "5a87b1ffc685cf3972d196ef30876622af977c04",
     "5c4b2c3589175c98bea31097d8ebb0e38a692d6a",
     "63edb8f99d3e5dd3a64d2e6a2c19c2720792b2dd",
     "6403c186363a6bc370840a28de5144aac55c9446",
     "68e35ddabf85f192db8767aeafcdfe58f4c42a29",
     "694ffdff5c2dd310eaa954e28412d4f0db1110d8",
+    "6a9404ef63e2107ba22aa1fbd991ce5211d07ab3",
     "6c43d7d85861faa4c663b3b3a5fa76847fa54f88",
+    "6d4fcb18fd811c1c643421ea385d88f0471e930d",
     "7229ad6500aaefcb52655279571befda5e8a5b3c",
+    "73adcd78212ea180d06baf5f8e2705d82336736b",
     "7853a80ecfbe4d8ae828c970275113d637474044",
-    "7a9a9211b49a298dde8c206aab8ae9559adb307e",
+    "82eb65b2a5aca644431a986bd5a4a7189c31d7a0",
     "85c06803c3ccbd8875e87505f709a1087a104807",
     "87c9f26bfad3c2398822caadd18ea74c20aabc9e",
     "87db3be6edd4aa94eb2ea1fb9cf47d70fbd484de",
+    "889a5f8fc4ddd8a0e694a069d22753578e049a7e",
+    "8925e8cb62a9e96c2103ddec6e87e15c99c40336",
+    "8a2423a2ceb83290be32b36754d2788adb38d190",
     "8acad22f2ea180536b34fa00244ec715967f0845",
-    "8ba223051f1b30036861788828cf5b542c99da53",
     "8ec1e6d428f649100b8acc53ca3e01d3bc0032e0",
     "9133aa81d99936b3e3d372b088aeccc29d21cb4e",
+    "94d56303f1349978a43881cc1a2ed4584aa2019b",
     "ad393dce84d8775d4e34e30a7565802830ace320",
     "b3203ac45946ea8df7839b02953977558d9fb69a",
+    "b3d707d8dae3b3350cf9ff74bd55bfcd906a56e3",
     "baa28b8b284010d14481999789ca9cc467720f8e",
     "c504c82c34fa4e3003d246270483a156b73b2172",
     "c57509ae0d2be29fafed4c6dc8c090a1e26c814b",
@@ -15569,22 +15676,27 @@
     "d3f2e8ffcd5de17095580c5aff27a8c69608dc79",
     "d9fc89a4cf3b6653b43e8dc4d8ce74474e65d5bd",
     "de36245693c8200f5e2478e4f9b99afc8b0047f5",
-    "e0ac6d2f3c760eef2082ad65de13cf206c8f3ee6",
     "e117e048b97dba83f30272e59691619ab636731e",
+    "e2ddc91673eb68f92189df703bf55037f6ebae36",
+    "e3c70d3a75115aebfc5aca7b3d778d3dfa44d1b5",
     "e4396968a766ab47188d9239d70ccd171e24266e",
     "e509487ac513ce7f8914f5f96e2a0dacb7fa8d24",
+    "e6dc54b63d916fa2de58b071f3a6cfcb710cdbc8",
     "e70841051c487955e0968dcb944c4c7afd656723",
     "e8c2e996da5002078582e8c979edb7c4200e00ce",
     "eb3f377bd715895c6553211ae471c531fd849fe6",
     "eb4197671388beccfe84360796c41797efb0574b",
-    "ed6ecd46ad3c27020cc2ef6969dc665ee3a2468a",
-    "eef6683e421a3945f53822b141e3a7c68cd33ff9",
+    "f1b898fba99e4772a72d8d28b406849dc7343e3b",
+    "f2427ba8b06ee866d6c590c935e4c1e48b345a58",
     "f2cb9b8075d92d5f16b2ef6997fea37a2e5ee101",
+    "f48d2aca623601b503719fdbd68cbf1bf01aa539",
     "f56a156cf69875cfb860b1fc204c87db38674bdc",
-    "f5c5907e1f7e5901402d91a4d649a536e8601f95",
-    "fa85cb5e934487f66a424f0805f8fcc725fd5a66"
+    "f95f32a4ae5f903fb3c3e833fd2bbc46db00d8a6",
+    "fa85cb5e934487f66a424f0805f8fcc725fd5a66",
+    "fe79387bb25baa980e794da53e4dfaeed642a6bd",
+    "fe94e80b87aef6e16cbcc94e63980bebcccfa193"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "El1xr",
    "node": "R_kgDOV-PMSg",
    "owner": "2e6fbb2e97bf",
@@ -15593,12 +15705,12 @@
   },
   "1475120957": {
    "created": "2026-11-28T02:48:03Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-28T23:51:47Z",
    "heads": [
-    "f6c7a3251294a086fa3937c8c3277fe804631114"
+    "513ab9519289e989f731a898a02bf4f8037f2cf7"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-NVIDIA",
    "node": "R_kgDOV-yPPQ",
    "owner": "bbb3e657a430",
@@ -15624,11 +15736,12 @@
   },
   "1475537343": {
    "created": "2026-11-28T12:06:40Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-29T07:43:54Z",
    "heads": [
     "3d172be6839ea3e729cdf7cfd2c96f5d9c10578e",
-    "6222579106672ff8c31dbafba9991f09b37c4eeb",
+    "0101623386e03876439985a6df7aebee5eb64672",
+    "3fa93bd496bc27539a7f6311ae3eb9a7ed7c28ad",
     "9938634e4bbc76130e545feca54e91e820ab68ae",
     "9eb3d5b3b2ec46a3104707334e63cc6185d408f9",
     "a9e062547a294f14bfcbd7f2e07cf4281450cb0b",
@@ -15636,7 +15749,7 @@
     "de4b21bbf314cb0c1a3047ab6486d09b3276f2f1",
     "e00e8c7d11b26eb5a37d53fcf4069c097c41455b"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-NVIDIA",
    "node": "R_kgDOV_Lpvw",
    "owner": "dbfacdbce177",
@@ -15645,12 +15758,12 @@
   },
   "1475744195": {
    "created": "2026-11-28T15:54:14Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-29T20:45:37Z",
    "heads": [
-    "f2541f31cfeab4fe562d67656139ff523251f027"
+    "f4d6861fe4590210aaec8a02edcde1dba6f7f6eb"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-NVIDIA",
    "node": "R_kgDOV_YRww",
    "owner": "7ca19e1480f7",
@@ -15659,20 +15772,36 @@
   },
   "1477036935": {
    "created": "2026-11-29T20:34:42Z",
-   "fetched": "2026-11-29T20:45:37Z",
+   "fetched": "2026-11-30T08:41:59Z",
    "firstSeen": "2026-11-29T20:45:37Z",
    "heads": [
     "cec481f45e3529b1e933d31f6be1da218838b9d9",
     "2f6805d13694816c409abd7bbb5f18157ce35fff",
     "c99770ea03d203657c4f08598995afbcb37ea26e",
+    "d2d0ac1a55881722ccd4ab7f87ec0c43a1a9c0fd",
     "f570c622064cba344b28a5d4789135affbf65314"
    ],
-   "lastSeen": "2026-11-29T20:45:37Z",
+   "lastSeen": "2026-11-30T08:41:59Z",
    "name": "VIctory-NVIDIA",
    "node": "R_kgDOWAnLhw",
    "owner": "9f5b4e84d91d",
    "parent": 1472451283,
    "source": "fork-network"
+  },
+  "1477208964": {
+   "created": "2026-11-30T00:55:38Z",
+   "fetched": "2026-11-30T08:41:59Z",
+   "firstSeen": "2026-11-30T08:41:59Z",
+   "heads": [
+    "40215ae6f49c80f58996d52a659325c7e2bdd99f"
+   ],
+   "lastSeen": "2026-11-30T08:41:59Z",
+   "name": "Keylime",
+   "node": "R_kgDOWAxrhA",
+   "owner": "2c9b81c61563",
+   "parent": null,
+   "source": "tracker",
+   "stage": 5
   }
  }
 }
