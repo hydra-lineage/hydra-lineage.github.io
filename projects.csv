@@ -1,0 +1,373 @@
+label,owner,created,base,depth,source,stage,branches,commits,inherited,own,ownAgent,ownTaken,in,out,sourcesIn,takersOut,mirrored,authors,gone
+xvalkyrie,owner-000,2026-11-20T00:25:27Z,,0,tracker,,1,499,131,141,0,87,2,87,1,1,223,3,
+ScarlettX,owner-001,2026-11-20T06:54:47Z,,0,tracker,,1,57,7,17,0,0,20,0,3,0,0,2,
+G6Recomp,owner-002,2026-11-20T15:07:18Z,,0,tracker,,1,61,0,61,61,0,0,0,0,0,0,1,2026-12-02T02:57:31Z
+Xbox2Windows,owner-003,2026-11-20T17:43:52Z,,0,tracker,5,38,6792,1,1124,144,690,27,1354,10,17,3325,75,2026-12-04T08:06:55Z
+xcl,owner-004,2026-11-20T20:03:21Z,,0,tracker,5,23,7027,0,3641,161,306,109,375,9,9,1546,98,2026-12-04T08:06:55Z
+scarlett-layer,owner-005,2026-11-20T23:54:18Z,,0,tracker,,1,161,30,113,0,0,0,0,0,0,0,2,
+AnyXboxX,owner-006,2026-11-21T00:18:13Z,,0,tracker,6,38,1538,1,770,583,4,140,4,2,1,0,35,2026-12-02T02:57:31Z
+OpenScarlett,owner-007,2026-11-21T04:47:46Z,,0,tracker,5,2,153,0,153,150,0,0,0,0,0,0,3,
+xbox-emulator,owner-008,2026-11-21T08:08:39Z,,0,tracker,3,3,595,1,303,140,162,95,162,11,1,39,31,
+g6shim,owner-009,2026-11-21T08:24:20Z,,0,tracker,5,2,202,0,148,0,0,29,0,2,0,23,2,
+ScarlettX #2,owner-010,2026-11-21T09:53:24Z,ScarlettX,1,fork-network,,20,33,14,19,0,15,0,15,0,1,0,1,
+TuxBox,owner-011,2026-11-21T12:07:28Z,,0,tracker,5,2,1704,0,43,17,0,1,0,1,0,1194,14,2026-12-04T08:06:55Z
+Xbox2Windows #2,owner-012,2026-11-21T13:53:19Z,Xbox2Windows,1,fork-network,,268,6719,68,3008,514,1287,161,2197,19,15,1137,125,2026-12-04T08:06:55Z
+ScarlettX #3,owner-013,2026-11-21T14:02:41Z,ScarlettX #2,2,fork-network,,15,81,79,17,0,2,0,2,0,1,0,3,
+ScarlettX #4,owner-014,2026-11-21T14:25:49Z,ScarlettX,1,fork-network,,4,17,14,3,0,3,0,3,0,1,0,2,
+OpenScarlett #2,owner-015,2026-11-21T14:35:25Z,,0,tracker,5,2,659,0,512,258,0,0,0,0,0,0,7,2026-12-04T08:06:55Z
+Xbox2Windows #3,owner-016,2026-11-21T15:56:42Z,Xbox2Windows #2,2,fork-network,,58,6429,107,77,8,12,12,46,4,11,3951,4,2026-12-04T08:06:55Z
+xcl #2,owner-017,2026-11-21T16:34:26Z,xcl,1,fork-network,,408,3496,37,512,34,333,0,661,0,5,1519,4,2026-12-04T08:06:55Z
+Xbox2Windows #4,owner-018,2026-11-21T16:37:49Z,Xbox2Windows #2,2,fork-network,,69,5217,147,31,0,9,988,9,16,1,2155,2,2026-12-04T08:06:55Z
+PercyScarlett,owner-019,2026-11-21T16:49:38Z,,0,tracker,5,1,83,0,77,0,0,3,0,1,0,0,1,
+xbox-emulator #2,owner-020,2026-11-21T17:23:52Z,xbox-emulator,1,fork-network,,2,696,120,13,13,0,0,0,0,0,377,2,
+xbox-emulator #3,owner-021,2026-11-21T17:58:49Z,xbox-emulator #2,2,fork-network,,30,726,124,52,52,7,0,14,0,2,350,2,
+ScarlettX #5,owner-022,2026-11-21T18:39:05Z,ScarlettX,1,fork-network,,9,28,17,14,0,0,0,0,0,0,0,1,
+Xbox2Windows #5,owner-023,2026-11-21T19:49:58Z,Xbox2Windows #2,2,fork-network,,96,6748,438,206,6,32,12,120,3,12,3802,6,2026-12-04T08:06:55Z
+xcl #3,owner-024,2026-11-21T20:40:50Z,xcl,1,fork-network,,19,2770,99,10,10,1,0,1,0,1,1798,1,2026-12-04T08:06:55Z
+Xbox2Windows #6,owner-025,2026-11-21T20:53:41Z,Xbox2Windows #4,3,fork-network,,52,5710,514,6,6,6,0,9,0,4,3344,1,2026-12-04T08:06:55Z
+Xbox2Windows #7,owner-026,2026-11-21T22:29:49Z,Xbox2Windows #6,4,fork-network,,62,5040,580,32,0,9,573,13,16,6,2185,7,2026-12-04T08:06:55Z
+Xbox2Windows #8,owner-027,2026-11-22T00:16:14Z,Xbox2Windows #2,2,fork-network,,69,6541,582,238,91,40,414,72,13,13,3263,6,2026-12-04T08:06:55Z
+Xbox2Windows #9,owner-028,2026-11-22T01:35:29Z,Xbox2Windows #2,2,fork-network,,64,6258,601,31,23,8,58,29,2,5,3573,2,2026-12-04T08:06:55Z
+xbox-emulator #4,owner-029,2026-11-22T05:09:56Z,xbox-emulator #2,2,fork-network,,12,522,200,47,0,9,0,13,0,2,198,3,
+Xbox2Windows #10,owner-030,2026-11-22T05:25:16Z,Xbox2Windows #2,2,fork-network,,149,5381,750,95,0,30,281,37,13,6,2631,2,2026-12-04T08:06:55Z
+xbox-emulator #5,owner-031,2026-11-22T11:01:54Z,xbox-emulator #4,3,fork-network,,31,542,103,53,53,0,212,0,7,0,0,2,
+Xbox2Windows #11,owner-032,2026-11-22T15:22:08Z,Xbox2Windows #7,5,fork-network,,99,5339,998,60,0,33,254,53,13,6,2470,2,2026-12-04T08:06:55Z
+xbox-emulator #6,owner-033,2026-11-22T15:34:53Z,xbox-emulator,1,fork-network,,17,379,164,19,0,14,0,23,0,2,139,1,
+xvalkyrie #2,owner-023,2026-11-22T15:59:22Z,xvalkyrie,1,fork-network,,2,451,210,331,0,49,113,49,2,1,1,2,
+xbox-emulator #7,owner-034,2026-11-22T16:18:01Z,xbox-emulator,1,fork-network,,37,401,177,41,0,14,0,22,0,2,128,1,
+Xbox2Windows #12,owner-035,2026-11-22T19:56:55Z,Xbox2Windows #11,6,fork-network,,331,6681,1101,236,0,101,31,182,7,13,3237,4,2026-12-04T08:06:55Z
+Xbox2Windows #13,owner-036,2026-11-22T23:10:09Z,Xbox2Windows #12,7,fork-network,,125,6536,1198,86,81,17,2,53,1,12,3349,2,2026-12-04T08:06:55Z
+scarlett-layer #2,owner-037,2026-11-22T23:45:09Z,scarlett-layer,1,fork-network,,2,153,147,6,0,0,0,0,0,0,0,1,
+xvalker,owner-038,2026-11-23T00:10:17Z,xvalkyrie #2,2,fork-network,,1,405,244,89,15,0,49,0,1,0,4,3,
+xvalkyrie #3,owner-039,2026-11-23T00:42:36Z,xvalkyrie #2,2,fork-network,,2,251,251,3,0,0,0,0,0,0,0,1,
+ScarlettCompat,owner-040,2026-11-23T02:45:46Z,,0,tracker,,3,170,0,167,3,0,0,0,0,0,0,3,
+xbox-emulator #8,owner-041,2026-11-23T05:26:53Z,xbox-emulator,1,fork-network,,49,643,304,50,4,30,4,45,1,2,140,2,
+xbox-emulator #9,owner-042,2026-11-23T05:29:21Z,xbox-emulator,1,fork-network,,20,393,304,31,0,11,0,22,0,3,33,1,
+xbox-emulator #10,owner-043,2026-11-23T06:33:48Z,xbox-emulator,1,fork-network,,4,362,322,3,0,1,0,1,0,1,26,1,
+xbox-emulator #11,owner-044,2026-11-23T07:09:23Z,xbox-emulator,1,fork-network,,6,363,323,4,0,1,0,1,0,1,26,1,
+Xbox2Windows #14,owner-045,2026-11-23T08:20:47Z,Xbox2Windows #2,2,fork-network,,2,6326,1335,2,0,0,0,0,0,0,3242,1,2026-12-04T08:06:55Z
+five-star-recomp,owner-046,2026-11-23T09:57:42Z,,0,tracker,5,1,2046,45,46,0,0,0,0,0,0,1357,2,2026-12-03T07:45:45Z
+xbox-emulator #12,owner-047,2026-11-23T15:43:15Z,xbox-emulator,1,fork-network,,2,472,359,90,10,0,0,0,0,0,0,1,
+Xbox2Windows #15,owner-048,2026-11-23T15:45:02Z,Xbox2Windows #2,2,fork-network,,1,6100,1537,11,0,2,470,6,13,3,2505,1,2026-12-04T08:06:55Z
+Xbox2Windows #16,owner-049,2026-11-23T15:46:07Z,Xbox2Windows,1,fork-network,,165,6699,1794,96,1,22,45,28,9,4,3101,9,2026-12-04T08:06:55Z
+xbox-emulator #13,owner-050,2026-11-23T16:21:51Z,xbox-emulator,1,fork-network,,6,362,359,3,3,2,0,2,0,1,0,1,
+xvalkyrie #4,owner-051,2026-11-23T16:22:57Z,xvalkyrie #2,2,fork-network,,2,311,306,5,0,0,0,0,0,0,0,1,
+Holy-Interoperability,owner-052,2026-11-23T16:30:37Z,,0,tracker,5,1,175,1,175,174,0,0,0,0,0,0,1,
+GTA6-BootTest,owner-053,2026-11-23T16:34:11Z,,0,tracker,5,1,22,0,22,0,0,0,0,0,0,0,1,
+xbox-emulator #14,owner-054,2026-11-23T17:12:34Z,xbox-emulator #8,2,fork-network,,9,366,361,6,6,5,0,5,0,1,0,1,
+xvalkyrie #5,owner-055,2026-11-23T17:25:14Z,xvalkyrie #2,2,fork-network,,7,413,307,28,0,26,0,28,0,2,78,1,
+xvalkyrie #6,owner-056,2026-11-23T17:29:14Z,xvalkyrie #2,2,fork-network,,29,436,307,121,0,0,0,0,0,0,7,1,
+xbox-emulator #15,owner-057,2026-11-23T17:30:07Z,xbox-emulator,1,fork-network,,4,364,360,5,0,1,0,1,0,1,0,2,
+xvalkyrie #7,owner-058,2026-11-23T17:48:31Z,xvalkyrie #2,2,fork-network,,2,308,306,2,2,0,0,0,0,0,0,1,
+xbox-emulator #16,owner-059,2026-11-23T18:02:05Z,xbox-emulator,1,fork-network,,16,394,359,22,0,2,0,2,0,1,0,1,
+ScarlettX #6,owner-060,2026-11-23T20:06:58Z,ScarlettX,1,fork-network,,18,148,57,86,80,0,0,0,0,0,0,2,
+xcl #4,owner-061,2026-11-23T20:08:35Z,xcl,1,fork-network,,256,3428,364,570,328,217,36,440,9,10,1448,57,2026-12-04T08:06:55Z
+xbox-emulator #17,owner-062,2026-11-23T20:52:24Z,xbox-emulator,1,fork-network,,9,606,461,10,0,0,0,0,0,0,77,1,
+Xbox2Windows #17,owner-063,2026-11-23T20:53:32Z,Xbox2Windows #2,2,fork-network,,32,6320,1812,15,15,9,1,44,1,12,3000,1,2026-12-04T08:06:55Z
+VIctory,owner-064,2026-11-23T21:47:25Z,,0,tracker,6,2,693,6,135,97,135,0,674,0,20,323,34,2026-12-02T02:57:31Z
+xbox-emulator #18,owner-065,2026-11-23T22:08:08Z,xbox-emulator #6,2,fork-network,,4,365,362,3,0,0,0,0,0,0,1,1,
+xcl #5,owner-066,2026-11-23T22:42:21Z,xcl,1,fork-network,,31,1460,491,158,46,64,4,67,2,2,448,25,2026-12-04T08:06:55Z
+xcl #6,owner-067,2026-11-23T23:43:00Z,xcl #5,2,fork-network,,213,3494,525,562,445,91,913,102,16,8,573,41,2026-12-04T08:06:55Z
+AnyXboxX #2,owner-068,2026-11-23T23:49:28Z,AnyXboxX,1,fork-network,,83,1363,199,44,0,0,0,0,0,0,634,2,2026-12-02T02:57:31Z
+mandy,owner-069,2026-11-23T23:54:39Z,,0,tracker,5,17,18765,11521,8161,2487,1320,2734,4767,47,16,171,776,2026-12-04T08:06:55Z
+Xbox2Windows #18,owner-070,2026-11-24T00:04:56Z,Xbox2Windows,1,fork-network,,1418,11513,2381,3527,19,58,841,117,21,9,1919,43,2026-12-04T08:06:55Z
+xcl #7,owner-071,2026-11-24T00:25:30Z,xcl,1,fork-network,,4,1520,540,149,108,11,488,14,8,4,0,25,2026-12-04T08:06:55Z
+xcl #8,owner-072,2026-11-24T00:39:00Z,xcl,1,fork-network,,26,2775,541,20,0,17,0,17,0,1,1515,2,2026-12-04T08:06:55Z
+VIctory-forkAMD,owner-073,2026-11-24T00:46:39Z,VIctory,1,tracker,,122,3107,80,1054,845,141,717,1151,29,29,66,88,2026-12-02T02:57:31Z
+xcl #9,owner-074,2026-11-24T00:59:59Z,xcl,1,fork-network,,58,1771,542,350,250,293,2,590,1,5,479,30,2026-12-04T08:06:55Z
+VIctory-fork,owner-075,2026-11-24T01:16:16Z,VIctory-forkAMD,2,fork-network,,44,1988,154,313,291,25,197,52,13,13,483,26,2026-12-02T02:57:31Z
+leonida2,owner-076,2026-11-24T01:16:31Z,mandy,1,fork-network,,1,17649,11819,59,28,58,3288,209,43,5,95,22,2026-12-04T08:06:55Z
+xcl #10,owner-077,2026-11-24T01:31:07Z,xcl,1,fork-network,,11,2826,571,44,31,1,0,1,0,1,1528,4,2026-12-04T08:06:55Z
+XSXEmu,owner-078,2026-11-24T01:48:05Z,,0,tracker,,1,415,0,414,0,0,0,0,0,0,0,5,
+kta-vic,owner-079,2026-11-24T02:04:32Z,VIctory-forkAMD,2,fork-network,,2,368,191,223,19,57,0,320,0,22,0,45,2026-12-02T02:57:31Z
+cblvictoryvi,owner-080,2026-11-24T02:35:42Z,kta-vic,3,tracker,6,15,1269,82,124,2,1,692,1,21,1,28,8,2026-12-02T02:57:31Z
+xcl #11,owner-081,2026-11-24T02:46:38Z,xcl #5,2,fork-network,,9,1684,563,61,15,9,22,14,7,5,679,16,2026-12-04T08:06:55Z
+leonida,owner-082,2026-11-24T02:49:47Z,mandy,1,fork-network,,29,18652,11521,9,9,0,1,0,1,0,4223,2,2026-12-04T08:06:55Z
+TuxBox #2,owner-083,2026-11-24T02:52:09Z,TuxBox,1,fork-network,,20,1386,102,7,7,6,0,6,0,1,830,1,2026-12-04T08:06:55Z
+VI-BR-PORT,owner-084,2026-11-24T03:07:05Z,VIctory-fork,3,tracker,6,37,3807,154,1336,1013,741,277,880,25,16,483,180,2026-12-02T02:57:31Z
+xcl #12,owner-085,2026-11-24T03:08:35Z,xcl #5,2,fork-network,,19,2320,567,56,45,42,0,86,0,6,1212,8,2026-12-04T08:06:55Z
+VIctory-macOS,owner-086,2026-11-24T03:08:40Z,kta-vic,3,tracker,5,62,2195,83,24,6,8,16,27,3,6,1422,3,2026-12-04T08:06:55Z
+xcl #13,owner-087,2026-11-24T03:14:14Z,xcl #5,2,fork-network,,34,2939,567,31,15,4,2,4,1,3,1692,1,2026-12-04T08:06:55Z
+VIctory #2,owner-088,2026-11-24T03:32:08Z,kta-vic,3,fork-network,,244,1195,109,414,71,144,14,411,5,31,409,52,2026-12-02T02:57:31Z
+leonida-carry,owner-089,2026-11-24T04:25:13Z,leonida2,2,fork-network,,323,19177,12409,1195,483,834,18,2457,3,14,3366,254,2026-12-04T08:06:55Z
+project-flamingo,owner-090,2026-11-24T04:39:05Z,kta-vic,3,tracker,,104,1805,82,868,586,81,240,82,19,4,6,119,2026-12-02T02:57:31Z
+leonida-public,owner-091,2026-11-24T05:16:46Z,leonida-carry,3,fork-network,,336,18868,12453,244,65,169,1,997,1,11,3486,14,2026-12-04T08:06:55Z
+xcl #14,owner-092,2026-11-24T06:18:01Z,xcl #5,2,fork-network,,63,4512,598,1353,486,179,1082,236,21,13,414,246,2026-12-04T08:06:55Z
+victory #3,owner-093,2026-11-24T06:54:48Z,project-flamingo,4,fork-network,,2,958,289,473,39,34,74,207,13,23,0,86,2026-12-02T02:57:31Z
+VIctory-macOS #2,owner-094,2026-11-24T07:47:52Z,VIctory-macOS,4,fork-network,,1,2009,115,2,0,0,1305,0,31,0,0,1,2026-12-04T08:06:55Z
+leonida #2,owner-095,2026-11-24T08:25:32Z,leonida-carry,3,fork-network,,12,16572,12039,21,10,16,774,77,11,8,1924,5,2026-12-04T08:06:55Z
+leonida #3,owner-096,2026-11-24T08:55:24Z,leonida-carry,3,fork-network,,2,18284,12059,380,253,380,28,1883,10,15,3277,81,2026-12-04T08:06:55Z
+TuxBox #3,owner-097,2026-11-24T09:11:19Z,TuxBox,1,fork-network,,35,1574,178,34,33,14,0,19,0,3,928,2,2026-12-04T08:06:55Z
+xcl #15,owner-098,2026-11-24T09:33:16Z,xcl #14,3,fork-network,,4,1061,612,37,5,0,9,0,2,0,259,2,2026-12-04T08:06:55Z
+ScarlettPort,owner-099,2026-11-24T09:36:26Z,,0,tracker,6,41,402,1,392,0,0,0,0,0,0,0,19,2026-12-02T02:57:31Z
+x2w-patch-backports,owner-100,2026-11-24T09:39:13Z,Xbox2Windows #2,2,fork-network,,10,5080,2746,32,0,19,0,47,0,6,1597,2,2026-12-04T08:06:55Z
+leonida #4,owner-101,2026-11-24T09:42:26Z,mandy,1,fork-network,,39,17462,11522,8,1,7,1,35,1,5,3537,7,2026-12-02T02:57:31Z
+VIctory #4,owner-102,2026-11-24T09:48:49Z,VIctory-forkAMD,2,fork-network,,51,791,201,90,0,1,3,1,2,1,351,2,2026-12-02T02:57:31Z
+VItoriaBr,owner-103,2026-11-24T10:05:17Z,VIctory-forkAMD,2,tracker,6,1,383,201,118,9,117,44,166,10,11,0,20,2026-12-02T02:57:31Z
+xcl #16,owner-104,2026-11-24T10:32:42Z,xcl #14,3,fork-network,,5,3145,627,53,53,0,121,0,7,0,1633,3,2026-12-04T08:06:55Z
+gta-vi-astral,owner-105,2026-11-24T10:35:42Z,,0,tracker,,1,181,0,181,0,0,0,0,0,0,0,1,
+TuxBox #4,owner-106,2026-11-24T10:39:15Z,TuxBox,1,fork-network,,90,1049,178,50,1,14,105,16,3,2,352,3,2026-12-04T08:06:55Z
+xcl #17,owner-107,2026-11-24T10:57:10Z,xcl #14,3,fork-network,,18,2880,642,107,86,9,0,16,0,6,1455,18,2026-12-04T08:06:55Z
+CCS03,owner-108,2026-11-24T10:58:15Z,VIctory-forkAMD,2,tracker,,8,594,213,163,32,34,141,52,18,12,10,33,
+leonida-continued,owner-109,2026-11-24T11:13:15Z,leonida-public,4,fork-network,,288,17524,12602,77,41,57,747,196,11,11,2070,26,2026-12-04T08:06:55Z
+Xbox2Windows #19,owner-110,2026-11-24T11:25:09Z,Xbox2Windows #18,2,fork-network,,260,7059,3332,236,165,38,272,61,10,13,2150,9,2026-12-04T08:06:55Z
+AnyXboxX #3,owner-111,2026-11-24T11:27:58Z,AnyXboxX,1,fork-network,,78,1403,228,343,330,0,4,0,1,0,483,3,2026-12-02T02:57:31Z
+leonida #5,owner-112,2026-11-24T11:30:34Z,leonida-continued,5,fork-network,,295,18141,12600,93,53,65,81,345,7,8,3047,40,2026-12-04T08:06:55Z
+g6shim #2,owner-113,2026-11-24T11:57:13Z,g6shim,1,fork-network,,29,302,107,106,43,1,0,1,0,1,68,1,
+VIctory #5,owner-114,2026-11-24T12:09:23Z,VIctory-forkAMD,2,fork-network,,11,697,213,29,28,0,26,0,7,0,316,1,2026-12-02T02:57:31Z
+AnyXboxX #4,owner-115,2026-11-24T12:15:51Z,AnyXboxX #3,2,fork-network,,74,1382,230,62,52,6,0,6,0,1,613,3,2026-12-02T02:57:31Z
+XTP,owner-116,2026-11-24T12:19:36Z,,0,tracker,,15,1355,0,46,4,1,2,1,1,1,820,7,
+TuxBox #5,owner-117,2026-11-24T12:22:06Z,TuxBox,1,fork-network,,2,1704,178,4,0,0,0,0,0,0,1089,1,2026-12-04T08:06:55Z
+xenstride-public,owner-118,2026-11-24T13:02:16Z,,0,tracker,,4,9,1,8,1,0,0,0,0,0,0,2,
+VIcky,owner-119,2026-11-24T13:06:35Z,VIctory-forkAMD,2,tracker,,4,635,213,308,291,2,15,6,4,6,18,13,2026-12-02T02:57:31Z
+leonida-continued #2,owner-120,2026-11-24T13:30:09Z,leonida-continued,5,fork-network,,311,18193,12641,52,15,16,3,64,2,10,3200,9,2026-12-04T08:06:55Z
+leonida #6,owner-121,2026-11-24T13:30:23Z,leonida-continued #2,6,fork-network,,352,19301,12632,79,46,3,185,6,15,5,3627,16,2026-12-04T08:06:55Z
+VIctory #6,owner-122,2026-11-24T13:47:24Z,VIctory-forkAMD,2,fork-network,,6,949,213,106,22,17,175,72,15,21,210,33,2026-11-27T01:52:38Z
+VIctory #7,owner-123,2026-11-24T13:53:23Z,VIctory #2,4,fork-network,,669,2063,223,1113,167,213,68,2001,14,38,193,182,2026-12-02T02:57:31Z
+ScarLight,owner-124,2026-11-24T14:14:12Z,VIctory #2,4,tracker,5,3,1824,298,692,59,32,208,61,21,8,0,77,
+leonida #7,owner-125,2026-11-24T14:15:31Z,leonida-carry,3,fork-network,,31,18702,12175,46,0,0,0,0,0,0,3832,2,2026-12-04T08:06:55Z
+leonida #8,owner-126,2026-11-24T14:19:58Z,mandy,1,fork-network,,41,18365,11521,71,10,60,2,225,2,9,3997,10,2026-12-04T08:06:55Z
+leonida-continued #3,owner-127,2026-11-24T14:23:09Z,leonida-continued #2,6,fork-network,,269,16234,12729,22,10,21,2102,101,36,7,0,7,2026-12-04T08:06:55Z
+XTP #2,owner-128,2026-11-24T14:27:22Z,XTP,1,fork-network,,8,1344,56,4,0,4,0,4,0,2,825,1,
+VIctory #8,owner-129,2026-11-24T14:34:03Z,VIctory #7,5,fork-network,,8,705,213,11,0,1,0,1,0,1,342,1,2026-12-02T02:57:31Z
+NonbigR,owner-130,2026-11-24T14:49:14Z,,0,tracker,,2,119,4,118,113,0,0,0,0,0,0,1,
+xcl #18,owner-131,2026-11-24T15:17:30Z,xcl #14,3,fork-network,,23,5285,656,2,0,0,0,0,0,0,3116,1,2026-12-04T08:06:55Z
+TuxBox #6,owner-131,2026-11-24T15:25:04Z,TuxBox,1,fork-network,,3,1721,199,1100,321,99,50,99,8,1,102,41,2026-12-04T08:06:55Z
+VIctory #9,owner-132,2026-11-24T15:45:36Z,VIctory #7,5,fork-network,,20,725,214,32,2,4,0,5,0,3,342,5,2026-12-02T02:57:31Z
+xcl #19,owner-133,2026-11-24T15:47:10Z,xcl #14,3,fork-network,,15,2703,656,19,19,4,2,9,2,6,1406,2,2026-12-04T08:06:55Z
+XTP #3,owner-134,2026-11-24T15:51:55Z,XTP,1,fork-network,,10,1458,123,24,0,0,25,0,1,0,823,1,
+Xbox2Windows #20,owner-135,2026-11-24T16:15:04Z,Xbox2Windows #19,3,fork-network,,191,9424,3779,10,0,1,0,1,0,1,4145,1,2026-12-04T08:06:55Z
+xcl #20,owner-136,2026-11-24T16:32:38Z,xcl #14,3,fork-network,,10,2841,696,81,51,57,40,222,7,4,1354,27,
+Xbox2Windows #21,owner-137,2026-11-24T16:33:32Z,Xbox2Windows #20,4,fork-network,,234,6759,3793,56,0,7,74,14,9,5,2060,5,2026-12-04T08:06:55Z
+g6shim #3,owner-138,2026-11-24T17:14:50Z,g6shim,1,fork-network,,2,195,129,30,0,28,0,28,0,1,35,1,
+TuxBox #7,owner-139,2026-11-24T17:38:54Z,TuxBox #6,2,fork-network,,22,1659,213,10,0,0,0,0,0,0,1014,1,2026-12-04T08:06:55Z
+Scarlight #2,owner-140,2026-11-24T17:47:08Z,ScarLight,5,fork-network,,3,382,379,3,0,0,0,0,0,0,0,1,
+leonidaRe,owner-141,2026-11-24T18:00:26Z,leonida-carry,3,fork-network,,7,13610,12309,7,6,1,0,4,0,4,746,1,2026-12-04T08:06:55Z
+victory-fork #2,owner-142,2026-11-24T18:02:37Z,VIctory #7,5,tracker,6,4,387,214,27,24,26,1,93,1,17,137,8,2026-12-02T02:57:31Z
+XTP #4,owner-143,2026-11-24T18:20:27Z,XTP,1,fork-network,,77,1855,246,1058,38,83,10,83,3,2,52,20,
+xcl #21,owner-144,2026-11-24T19:14:12Z,xcl #14,3,fork-network,,23,2805,736,44,1,0,0,0,0,0,1391,4,2026-12-04T08:06:55Z
+port-of-the-americas,owner-145,2026-11-24T19:59:37Z,,0,tracker,5,1,88,59,88,86,0,0,0,0,0,0,1,2026-11-28T01:36:03Z
+NVIctory,owner-146,2026-11-24T21:14:22Z,VIctory-fork,3,fork-network,,2,1825,426,17,3,1,81,1,2,1,538,3,2026-12-02T02:57:31Z
+VIctory #10,owner-147,2026-11-24T21:21:33Z,VIctory #7,5,fork-network,,61,1433,259,226,16,10,337,96,8,21,232,33,2026-12-02T02:57:31Z
+victory #11,owner-148,2026-11-24T21:22:13Z,ScarLight,5,fork-network,,223,2619,700,702,388,296,22,2232,9,31,286,65,2026-12-02T02:57:31Z
+victory-dlss,owner-149,2026-11-24T21:29:20Z,VIctory #7,5,fork-network,,9,1493,223,45,0,0,438,0,20,0,0,1,2026-12-02T02:57:31Z
+palmetto,owner-150,2026-11-24T22:05:23Z,,0,tracker,4,1,313,9,312,0,0,0,0,0,0,1,2,
+VIctory-macOS #3,owner-151,2026-11-24T22:35:22Z,VIctory-macOS,4,fork-network,,44,1566,251,299,77,234,382,291,16,13,335,26,2026-12-04T08:06:55Z
+Vertex,owner-152,2026-11-24T22:50:54Z,victory #11,6,tracker,6,7,1211,252,175,96,4,18,4,5,1,547,14,2026-12-02T02:57:31Z
+xcl #22,owner-153,2026-11-24T22:56:49Z,xcl #14,3,fork-network,,98,2847,835,64,0,6,0,7,0,4,1327,2,2026-12-04T08:06:55Z
+kelvaroq,owner-154,2026-11-24T22:58:04Z,,0,tracker,6,4,60,0,56,0,0,0,0,0,0,0,1,2026-12-04T08:06:55Z
+victory-fork #3,owner-155,2026-11-24T23:47:42Z,VIctory-fork,3,fork-network,,31,2054,501,399,232,44,142,181,21,29,431,66,2026-12-02T02:57:31Z
+victory-amd,owner-156,2026-11-24T23:49:52Z,victory #11,6,tracker,6,4,645,260,19,16,1,0,2,0,2,282,2,2026-12-02T02:57:31Z
+victory-fork #4,owner-157,2026-11-24T23:52:39Z,victory #11,6,fork-network,,9,1440,282,73,17,10,140,11,11,5,491,31,2026-12-02T02:57:31Z
+VIctory #12,owner-158,2026-11-25T00:05:58Z,VIctory #7,5,fork-network,,4,848,241,155,0,0,0,0,0,0,314,1,2026-12-02T02:57:31Z
+VIctory #13,owner-159,2026-11-25T00:31:45Z,VIctory #7,5,fork-network,,135,1227,528,376,18,4,20,14,5,7,162,17,2026-12-02T02:57:31Z
+victory-fork #5,owner-160,2026-11-25T01:11:52Z,victory-fork #2,6,fork-network,,5,373,230,7,0,0,0,0,0,0,133,1,2026-12-02T02:57:31Z
+victory-fork-pr,owner-161,2026-11-25T01:45:16Z,victory #11,6,fork-network,,5,795,269,8,0,0,0,0,0,0,380,1,2026-12-02T02:57:31Z
+leonida #9,owner-162,2026-11-25T02:08:20Z,leonida-continued #2,6,fork-network,,277,13508,13193,24,16,16,0,85,0,10,174,9,2026-12-04T08:06:55Z
+VIctory #14,owner-163,2026-11-25T02:37:43Z,VIctory,1,fork-network,,21,728,538,30,0,0,3,0,1,0,157,1,2026-12-02T02:57:31Z
+BRVIctory-ka1qux,owner-164,2026-11-25T02:50:22Z,victory #11,6,tracker,6,1,603,349,277,247,85,11,86,2,7,0,31,
+victory-fork #6,owner-165,2026-11-25T02:54:11Z,victory-fork #2,6,fork-network,,2,290,229,50,50,15,13,227,3,31,0,2,2026-11-29T07:43:54Z
+TuxBox #8,owner-166,2026-11-25T03:33:40Z,TuxBox #6,2,fork-network,,8,1712,409,11,0,1,3,2,1,2,949,2,2026-12-04T08:06:55Z
+victory-ka1qux,owner-167,2026-11-25T03:46:44Z,BRVIctory-ka1qux,7,fork-network,,2,611,360,6,0,0,0,0,0,0,216,1,
+victory-fork #7,owner-168,2026-11-25T04:37:29Z,victory-amd,7,parent,,2,308,291,38,10,1,4,1,1,1,0,15,2026-11-26T16:50:13Z
+TuxBox #9,owner-169,2026-11-25T04:48:43Z,TuxBox #6,2,fork-network,,9,787,409,72,0,0,0,0,0,0,203,6,2026-12-04T08:06:55Z
+zslayer-pc-port-runtime,owner-170,2026-11-25T04:56:47Z,victory #11,6,tracker,,3,254,243,13,10,0,0,0,0,0,0,2,2026-11-29T20:45:37Z
+victory-perf,owner-171,2026-11-25T05:26:46Z,victory-fork #6,7,tracker,6,3,271,231,32,0,0,0,0,0,0,0,3,2026-11-28T01:36:03Z
+victory-fork #8,owner-172,2026-11-25T06:10:13Z,victory-fork #6,7,fork-network,,2,423,231,91,68,28,98,183,11,19,0,47,2026-12-02T02:57:31Z
+xcl #23,owner-173,2026-11-25T06:28:06Z,xcl #14,3,fork-network,,9,2444,1023,8,8,3,0,5,0,3,1023,1,2026-12-04T08:06:55Z
+victory-amd-rx9070,owner-174,2026-11-25T06:31:55Z,victory-amd,7,fork-network,,10,392,267,124,108,6,12,21,2,6,0,14,2026-12-02T02:57:31Z
+victory-amd #2,owner-175,2026-11-25T06:38:16Z,victory #11,6,fork-network,,75,1536,362,645,101,140,11,781,6,23,326,26,2026-12-02T02:57:31Z
+leonida #10,owner-176,2026-11-25T06:59:20Z,leonida #9,7,fork-network,,366,19252,12056,172,141,133,327,481,11,11,3695,30,2026-12-04T08:06:55Z
+victory-fork #9,owner-177,2026-11-25T08:07:36Z,victory-fork #6,7,fork-network,,31,556,233,288,24,0,13,0,3,0,0,1,2026-11-27T01:52:38Z
+Godking-Rain-xcl,owner-178,2026-11-25T08:09:56Z,xcl #14,3,fork-network,,82,2884,1023,98,0,16,0,16,0,1,1222,2,2026-12-04T08:06:55Z
+klbf-lab,owner-179,2026-11-25T08:33:02Z,victory #11,6,tracker,6,20,3237,1144,911,4,11,10,66,5,17,119,20,2026-12-02T02:57:31Z
+TuxBox #10,owner-180,2026-11-25T08:56:37Z,TuxBox #6,2,fork-network,,13,1712,439,10,0,1,0,1,0,1,940,1,2026-12-04T08:06:55Z
+victory-fork #10,owner-181,2026-11-25T09:00:14Z,victory-fork #6,7,fork-network,,29,474,243,66,11,13,12,22,3,11,134,15,2026-12-02T02:57:31Z
+leonida #11,owner-182,2026-11-25T09:09:06Z,leonida #9,7,fork-network,,309,18749,12059,34,33,2,808,8,15,7,3031,2,2026-12-04T08:06:55Z
+VIctory #15,owner-183,2026-11-25T09:11:19Z,VIctory #7,5,fork-network,,4,697,577,4,0,0,0,0,0,0,115,1,2026-12-02T02:57:31Z
+VIctorious,owner-184,2026-11-25T09:22:54Z,victory #11,6,tracker,6,4,736,468,82,55,42,23,43,5,2,117,7,2026-12-02T02:57:31Z
+flamingo,owner-185,2026-11-25T09:27:44Z,,0,tracker,6,1,50,0,25,24,13,0,13,0,1,25,2,2026-12-04T08:06:55Z
+VIctory-Belobug-AMD,owner-186,2026-11-25T09:41:37Z,victory #11,6,tracker,6,3,1389,957,357,230,213,1,738,1,30,229,64,2026-11-28T01:36:03Z
+victory-fork-cel,owner-187,2026-11-25T09:56:49Z,victory #11,6,fork-network,,20,902,468,40,25,10,137,66,16,9,128,18,2026-12-02T02:57:31Z
+xcl #24,owner-188,2026-11-25T11:09:46Z,xcl #9,2,fork-network,,5,2710,1305,47,31,42,9,85,2,5,934,16,2026-12-04T08:06:55Z
+vilocity,owner-189,2026-11-25T11:25:08Z,,0,tracker,6,2,320,1,300,295,0,0,0,0,0,0,6,2026-12-02T02:57:31Z
+VIctory #16,owner-190,2026-11-25T11:50:53Z,victory #11,6,fork-network,,69,1545,920,186,143,6,195,7,11,4,136,33,2026-12-02T02:57:31Z
+leonida-1,owner-191,2026-11-25T11:53:03Z,leonida #9,7,fork-network,,302,14032,13453,31,4,17,0,92,0,17,317,11,2026-12-04T08:06:55Z
+XTP #5,owner-192,2026-11-25T11:54:48Z,XTP #4,2,fork-network,,4,1362,1112,2,0,2,0,2,0,1,146,1,
+leonida-port,owner-193,2026-11-25T11:55:22Z,leonida-carry,3,fork-network,,28,13484,12902,25,0,17,0,77,0,10,330,1,2026-12-04T08:06:55Z
+TuxBox #11,owner-194,2026-11-25T12:13:35Z,TuxBox #6,2,fork-network,,10,678,494,7,0,5,0,5,0,1,117,1,2026-12-04T08:06:55Z
+VIctory #17,owner-195,2026-11-25T12:14:33Z,VIctory #7,5,tracker,6,1,553,532,21,0,19,0,95,0,5,0,3,2026-12-02T02:57:31Z
+xcl #25,owner-196,2026-11-25T12:24:41Z,xcl #14,3,fork-network,,8,2701,1120,10,1,0,5,0,1,0,1118,4,2026-12-04T08:06:55Z
+xcl-mem-clemtho,owner-197,2026-11-25T12:26:48Z,xcl #14,3,fork-network,,4,2671,1120,16,14,0,0,0,0,0,1095,2,2026-12-03T07:45:45Z
+victory-5070ti,owner-198,2026-11-25T13:27:16Z,victory-fork #3,4,fork-network,,17,1554,1058,159,1,0,5,0,2,0,178,6,2026-12-02T02:57:31Z
+VIniVIdiVIci,owner-199,2026-11-25T13:35:38Z,victory-fork #6,7,tracker,6,1,682,236,298,269,11,116,11,15,5,0,55,2026-12-02T02:57:31Z
+VIctory-Belobug-AMD #2,owner-200,2026-11-25T13:39:50Z,VIctory-Belobug-AMD,7,fork-network,,11,767,706,15,0,0,0,0,0,0,34,2,
+Xbox2Windows #22,owner-201,2026-11-25T13:40:18Z,Xbox2Windows #2,2,fork-network,,21,5410,4503,33,1,12,0,41,0,7,799,3,2026-12-04T08:06:55Z
+VIctory-macOS #4,owner-202,2026-11-25T13:48:36Z,VIctory-macOS,4,fork-network,,79,1667,731,117,0,36,30,36,5,4,665,3,2026-12-04T08:06:55Z
+VIctory-macOS #5,owner-203,2026-11-25T13:56:22Z,VIctory-macOS #4,5,fork-network,,46,1287,733,24,20,18,33,24,8,2,358,2,2026-12-04T08:06:55Z
+VIctory-Belobug-AMD #3,owner-204,2026-11-25T14:15:51Z,VIctory-Belobug-AMD,7,fork-network,,25,1431,1045,126,5,1,0,10,0,10,183,17,
+Victory #18,owner-205,2026-11-25T14:40:16Z,VIctory-Belobug-AMD,7,fork-network,,1,895,713,182,0,0,0,0,0,0,0,1,2026-11-28T23:51:47Z
+Leonida-Continued #4,owner-206,2026-11-25T14:46:50Z,leonida #3,4,fork-network,,14,13061,12932,28,12,10,18,53,4,11,37,13,2026-12-04T08:06:55Z
+BRVIctory-ka1qux #2,owner-207,2026-11-25T14:50:32Z,BRVIctory-ka1qux,7,fork-network,,3,511,403,2,0,0,0,0,0,0,99,1,
+VItoriaBr #2,owner-208,2026-11-25T14:51:47Z,VItoriaBr,3,fork-network,,10,394,321,12,0,0,0,0,0,0,58,2,
+victory-unified,owner-209,2026-11-25T14:54:09Z,victory #11,6,tracker,6,1,805,539,13,0,0,4,0,1,0,176,2,
+BRVIctory-ka1qux #3,owner-210,2026-11-25T14:58:14Z,BRVIctory-ka1qux,7,fork-network,,2,383,382,2,2,1,0,1,0,1,0,2,
+five-star-recomp #2,owner-020,2026-11-25T14:59:55Z,five-star-recomp,1,fork-network,,2,2881,1203,1379,2,0,0,0,0,0,1,8,
+ruff-lab,owner-211,2026-11-25T15:11:19Z,,0,tracker,6,1,314,0,40,0,0,181,0,9,0,0,1,2026-12-04T08:06:55Z
+leonida #12,owner-212,2026-11-25T15:31:14Z,leonida #3,4,fork-network,,5,16050,12943,395,68,390,79,1837,11,6,1435,81,2026-12-04T08:06:55Z
+leonida #13,owner-213,2026-11-25T15:32:22Z,leonida-1,8,fork-network,,281,14221,13494,27,16,22,1,133,1,7,383,12,2026-11-28T15:45:18Z
+victory-nvidia-8gb,owner-214,2026-11-25T15:39:44Z,victory-fork #3,4,fork-network,,11,1597,606,121,8,12,74,21,5,9,115,13,2026-12-02T02:57:31Z
+CCS03 #2,owner-215,2026-11-25T17:13:51Z,CCS03,3,fork-network,,2,331,304,13,0,13,12,13,4,1,0,1,
+Scarlight #3,owner-216,2026-11-25T17:22:37Z,ScarLight,5,fork-network,,84,1313,1313,32,4,17,0,17,0,1,0,12,
+VIctory-macOS #6,owner-217,2026-11-25T18:27:33Z,VIctory-macOS #4,5,fork-network,,25,1316,886,21,17,7,8,12,4,5,330,1,2026-12-03T07:45:45Z
+dexnom-victory,owner-218,2026-11-25T18:48:46Z,VIctory #17,6,fork-network,,8,591,548,37,12,2,0,2,0,1,4,3,2026-12-02T02:57:31Z
+ShakiraRED-dt,owner-219,2026-11-25T18:49:43Z,victory-fork #7,8,tracker,,3,311,311,3,0,0,0,0,0,0,0,1,2026-12-02T02:57:31Z
+PercyScarlett #2,owner-220,2026-11-25T18:50:01Z,PercyScarlett,1,fork-network,,4,79,76,3,0,3,0,3,0,1,0,1,
+victory-fork #11,owner-221,2026-11-25T19:02:59Z,victory #11,6,fork-network,,18,987,584,132,70,30,147,31,10,5,41,20,2026-12-02T02:57:31Z
+flamingo-fork,owner-222,2026-11-25T19:22:09Z,victory-nvidia-8gb,5,fork-network,,9,1661,612,125,122,0,91,0,11,0,162,2,2026-12-04T08:06:55Z
+TuxBox #12,owner-223,2026-11-25T19:32:09Z,TuxBox #6,2,fork-network,,117,1802,589,113,105,1,4,1,1,1,796,3,2026-12-04T08:06:55Z
+VIctory-macOS #7,owner-224,2026-11-25T19:43:41Z,VIctory #16,7,fork-network,,74,2635,1256,370,90,146,205,328,18,11,486,13,2026-12-04T08:06:55Z
+leonida #14,owner-225,2026-11-25T19:44:50Z,leonida #3,4,fork-network,,44,13592,13017,57,57,25,0,113,0,13,302,1,2026-12-04T08:06:55Z
+victory-nvidia-8gb #2,owner-226,2026-11-25T19:48:10Z,VIctory #5,3,fork-network,,11,921,344,176,38,25,309,39,14,14,0,30,2026-12-02T02:57:31Z
+sixth-star,owner-227,2026-11-25T19:53:31Z,,0,tracker,,2,182,0,182,0,0,0,0,0,0,0,1,
+victory-fork #12,owner-194,2026-11-25T20:25:08Z,victory-amd #2,7,fork-network,,11,398,243,13,0,0,0,0,0,0,134,1,2026-12-02T02:57:31Z
+victory-fork #13,owner-228,2026-11-25T21:57:28Z,victory-amd #2,7,fork-network,,33,637,248,161,0,3,100,4,4,3,0,7,2026-11-27T16:52:52Z
+Victory-United,owner-229,2026-11-25T22:04:20Z,victory #11,6,tracker,6,3,4308,619,981,86,320,1488,465,44,14,8,155,2026-12-02T02:57:31Z
+palmetto #2,owner-230,2026-11-25T22:07:55Z,palmetto,1,fork-network,,4,315,137,2,0,0,0,0,0,0,175,1,
+Xbox2Windows #23,owner-231,2026-11-25T22:16:08Z,Xbox2Windows #18,2,fork-network,,5,5019,4744,67,58,44,0,48,0,3,250,4,2026-12-04T08:06:55Z
+VIctory-7900XTX,owner-232,2026-11-25T22:18:14Z,victory #11,6,tracker,6,3,809,621,2,2,0,0,0,0,0,133,2,2026-11-28T01:36:03Z
+VIctory-macOS #8,owner-233,2026-11-25T22:51:54Z,VIctory-macOS #3,5,fork-network,,30,1674,885,275,4,17,17,31,6,6,317,9,2026-12-04T08:06:55Z
+VIctory-CLOY,owner-234,2026-11-25T22:55:23Z,victory #11,6,fork-network,,3,809,621,14,14,0,0,0,0,0,115,2,
+VIctory-7900XTX #2,owner-235,2026-11-25T22:58:13Z,victory #11,6,fork-network,,10,829,621,36,11,27,3,127,3,15,116,14,
+BRVIctory-ka1qux #4,owner-236,2026-11-25T23:04:38Z,BRVIctory-ka1qux,7,fork-network,,2,480,475,5,5,0,0,0,0,0,0,1,
+victory-fork #14,owner-237,2026-11-25T23:28:22Z,victory-amd #2,7,fork-network,,2,378,255,54,51,0,64,0,2,0,0,1,2026-11-28T15:45:18Z
+DanziLoader-Cpp,owner-238,2026-11-25T23:33:52Z,,0,tracker,6,2,4,0,4,0,0,0,0,0,0,0,1,2026-12-03T07:45:45Z
+VIctory-NVIDIA,owner-239,2026-11-25T23:35:29Z,victory-nvidia-8gb,5,tracker,6,1,3754,624,1031,360,739,48,758,9,10,447,244,2026-12-02T02:57:31Z
+VIctory-7900XTX #3,owner-175,2026-11-25T23:35:32Z,victory #11,6,fork-network,,237,1625,645,440,163,18,32,39,12,16,126,47,
+VIctory-7900XTX #4,owner-240,2026-11-25T23:36:09Z,victory #11,6,fork-network,,1,1047,622,176,94,0,163,0,12,0,0,4,2026-12-02T02:57:31Z
+VIctory-RTX5070,owner-241,2026-11-25T23:39:02Z,victory #11,6,fork-network,,1,940,621,148,123,12,105,83,5,9,0,8,
+xcl #26,owner-242,2026-11-25T23:42:41Z,xcl #14,3,fork-network,,6,2658,1319,3,1,0,1,0,1,0,983,2,2026-12-04T08:06:55Z
+Afaik,owner-243,2026-11-26T00:33:46Z,victory #11,6,fork-network,,1,833,621,41,0,0,115,0,6,0,0,2,2026-11-26T16:50:13Z
+VIctory-macOS831,owner-244,2026-11-26T01:27:47Z,VIctory-macOS #3,5,fork-network,,49,2494,967,584,272,216,77,533,12,13,506,28,2026-12-04T08:06:55Z
+xcl #27,owner-245,2026-11-26T01:30:54Z,xcl #14,3,fork-network,,46,2942,1325,129,105,3,6,3,4,2,1046,5,2026-12-04T08:06:55Z
+victory-fork #15,owner-246,2026-11-26T02:05:53Z,victory-amd #2,7,fork-network,,5,323,290,5,0,0,0,0,0,0,26,1,2026-12-02T02:57:31Z
+leonida-1 #2,owner-247,2026-11-26T02:37:53Z,leonida-continued #2,6,fork-network,,282,19155,14498,10,10,1,83,4,5,4,2649,2,2026-12-04T08:06:55Z
+Neptune-GDeflate,owner-248,2026-11-26T02:42:50Z,,0,tracker,,7,15,0,10,0,0,0,0,0,0,0,1,2026-11-28T01:36:03Z
+AnyXboxX #5,owner-249,2026-11-26T02:50:52Z,AnyXboxX,1,fork-network,,2,1313,591,3,3,0,0,0,0,0,390,1,2026-12-02T02:57:31Z
+victory-fork #16,owner-250,2026-11-26T04:38:43Z,victory-amd #2,7,fork-network,,1,543,309,162,7,3,44,4,9,3,8,11,2026-12-01T02:30:50Z
+ApexVI,owner-251,2026-11-26T04:55:30Z,victory-fork #6,7,tracker,,4,457,334,193,144,0,0,0,0,0,0,4,
+XTP #6,owner-252,2026-11-26T05:49:01Z,XTP,1,fork-network,,72,1718,1353,101,0,6,59,6,2,1,150,5,
+Native-Victory-macOS,owner-253,2026-11-26T06:56:43Z,VIctory-macOS #3,5,tracker,,5,2329,1076,797,0,308,41,341,3,6,50,38,2026-12-01T02:30:50Z
+VIctory-NVIDIA #2,owner-254,2026-11-26T06:57:56Z,victory-fork #3,4,fork-network,,4,1751,1250,8,3,8,0,26,0,12,337,2,2026-12-02T02:57:31Z
+VIctory-NVIDIA #3,owner-255,2026-11-26T07:12:53Z,VIctory-fork,3,fork-network,,10,1524,1285,62,0,0,0,0,0,0,125,1,2026-11-28T15:45:18Z
+VIctory-7900XTX #5,owner-256,2026-11-26T07:29:49Z,VIctory-Belobug-AMD,7,fork-network,,6,813,669,6,5,0,0,0,0,0,94,2,
+victory-scarlett,owner-257,2026-11-26T07:44:36Z,VIctory #5,3,tracker,6,2,694,686,5,0,4,0,4,0,1,4,1,2026-11-28T01:36:03Z
+mavis-9070xt,owner-258,2026-11-26T08:10:11Z,VIctory-Belobug-AMD,7,tracker,6,3,811,759,22,21,7,1,7,1,1,23,3,
+leonida #15,owner-259,2026-11-26T08:25:15Z,leonida #3,4,fork-network,,5,13609,13390,7,7,1,0,6,0,6,125,2,2026-12-04T08:06:55Z
+Vice-Tay,owner-260,2026-11-26T08:32:46Z,victory-nvidia-8gb,5,tracker,7,2,3313,627,110,28,14,5,28,2,2,1187,9,2026-12-02T02:57:31Z
+VIctory-reloaded,owner-261,2026-11-26T09:01:29Z,Victory-United,7,tracker,,2,1546,769,233,0,1,373,2,9,2,50,1,2026-12-02T02:57:31Z
+VIctory-macOS #9,owner-262,2026-11-26T09:21:19Z,VIctory-macOS #3,5,fork-network,,135,2528,1153,564,460,69,100,147,6,11,357,23,2026-12-04T08:06:55Z
+playablegames-peppa,owner-263,2026-11-26T09:22:13Z,,0,tracker,,27,783,631,119,104,1,34,1,7,1,0,22,2026-12-02T02:57:31Z
+VIctory-RDNA,owner-264,2026-11-26T09:31:53Z,VIctory-Belobug-AMD,7,tracker,6,3,908,767,85,1,67,34,95,3,2,0,5,2026-12-04T08:06:55Z
+leonida #16,owner-265,2026-11-26T09:40:11Z,leonida-1,8,fork-network,,373,19383,13929,156,8,15,2688,51,44,12,373,11,2026-12-04T08:06:55Z
+AnyXboxX #6,owner-194,2026-11-26T09:53:33Z,AnyXboxX,1,fork-network,,19,1380,791,146,134,134,0,134,0,1,256,5,2026-12-02T02:57:31Z
+BRVIctory-ka1qux #5,owner-266,2026-11-26T09:53:45Z,victory-fork #4,7,fork-network,,2,1205,1033,4,0,0,79,0,1,0,47,1,
+xcl #28,owner-267,2026-11-26T09:58:25Z,xcl #11,3,fork-network,,11,2989,1524,5,5,0,1,0,1,0,1054,1,2026-12-04T08:06:55Z
+VIctory-macOS #10,owner-268,2026-11-26T10:09:41Z,VIctory-macOS,4,fork-network,,58,2171,1116,89,46,57,34,146,5,12,646,8,2026-12-04T08:06:55Z
+VIctory #19,owner-269,2026-11-26T10:38:20Z,VIctory,1,fork-network,,17,1007,731,262,32,0,0,0,0,0,2,7,2026-12-02T02:57:31Z
+VIctory-7900XTX #6,owner-270,2026-11-26T10:39:57Z,VIctory-Belobug-AMD,7,fork-network,,4,853,774,34,32,2,2,3,2,3,29,5,
+Native-Victory-macOS #2,owner-271,2026-11-26T11:17:14Z,Native-Victory-macOS,6,fork-network,,5,1435,1124,106,0,0,97,0,2,0,0,10,
+VIctory-macOS #11,owner-272,2026-11-26T11:21:11Z,VIctory-macOS #10,5,fork-network,,27,1193,1136,6,0,2,0,3,0,2,49,2,2026-12-04T08:06:55Z
+VIolet,owner-273,2026-11-26T11:26:27Z,VIctory-Belobug-AMD,7,fork-network,,1,840,774,11,11,0,46,0,3,0,0,2,2026-11-28T15:45:18Z
+xbox-emulator #19,owner-274,2026-11-26T11:59:51Z,xbox-emulator,1,fork-network,,3,597,597,2,0,0,0,0,0,0,0,1,
+victory-nvidia-8gb-16fps,owner-275,2026-11-26T12:04:20Z,victory-nvidia-8gb #2,4,fork-network,,1,388,351,36,34,2,0,2,0,1,0,2,2026-11-28T01:36:03Z
+Native-Victory-macOS #3,owner-276,2026-11-26T12:10:59Z,VIctory-macOS #9,6,fork-network,,148,3493,1447,239,1,1,81,1,8,1,938,9,
+Native-Victory-macOS #4,owner-277,2026-11-26T12:50:32Z,Native-Victory-macOS,6,fork-network,,66,2170,1148,40,0,33,30,66,1,4,512,3,
+VIctory-Mac,owner-278,2026-11-26T13:05:52Z,VIctory-Belobug-AMD,7,fork-network,,2,871,787,70,70,0,0,0,0,0,12,1,
+VIctory-6700XT,owner-279,2026-11-26T13:42:09Z,VIctory-Belobug-AMD,7,fork-network,,18,866,787,75,0,2,0,2,0,1,0,1,
+VIctory #20,owner-280,2026-11-26T13:52:07Z,VIctory #2,4,fork-network,,102,1174,693,398,24,0,8,0,2,0,0,10,2026-12-02T02:57:31Z
+VIctory-macOS #12,owner-281,2026-11-26T13:55:35Z,VIctory-macOS #10,5,fork-network,,26,1172,1159,2,2,0,10,0,5,0,0,1,2026-12-04T08:06:55Z
+leonida #17,owner-282,2026-11-26T14:05:52Z,leonida-1,8,fork-network,,281,18699,13945,3,3,2,2702,12,41,8,80,2,2026-12-04T08:06:55Z
+Native-Victory-macOS #5,owner-283,2026-11-26T14:17:40Z,Native-Victory-macOS,6,fork-network,,2,2177,1194,80,0,7,168,7,2,1,350,5,
+VIctory-7900XTX #7,owner-284,2026-11-26T14:25:23Z,VIctory-7900XTX,7,fork-network,,4,790,788,2,2,1,0,2,0,2,0,1,
+VIctory #21,owner-285,2026-11-26T14:54:29Z,VIctory #17,6,fork-network,,17,620,551,56,56,0,1,0,1,0,0,12,2026-12-02T02:57:31Z
+VIctory-NVIDIA #4,owner-286,2026-11-26T14:57:59Z,victory-fork #3,4,fork-network,,6,3248,694,22,3,5,4,5,2,1,1164,8,2026-12-02T02:57:31Z
+leonida #18,owner-287,2026-11-26T14:59:33Z,leonida-1,8,fork-network,,284,14083,14010,4,0,1,36,6,1,6,0,1,2026-12-04T08:06:55Z
+victory-fork #17,owner-288,2026-11-26T14:59:34Z,victory-amd #2,7,fork-network,,36,427,323,41,0,3,1,4,1,4,57,1,2026-12-02T02:57:31Z
+MARGARETE-RX580-OPTIMIZED,owner-289,2026-11-26T15:00:37Z,VIctory-Belobug-AMD,7,fork-network,,5,802,787,11,11,0,0,0,0,0,0,1,
+VIctory-7900XTX #8,owner-290,2026-11-26T15:01:29Z,VIctory-7900XTX,7,fork-network,,7,793,790,5,5,0,0,0,0,0,0,1,
+VIctoria,owner-291,2026-11-26T15:06:08Z,VIctory #17,6,fork-network,,2,580,552,29,0,0,0,0,0,0,0,1,2026-12-02T02:57:31Z
+Native-Victory-macOS #6,owner-292,2026-11-26T15:11:14Z,Native-Victory-macOS,6,fork-network,,2,1210,1208,2,0,0,0,0,0,0,0,1,
+VIctory-Belobug-AMD #4,owner-293,2026-11-26T15:13:50Z,VI-BR-PORT,4,fork-network,,6,2745,2003,146,115,78,91,96,4,8,308,12,
+TuxBox #13,owner-294,2026-11-26T15:17:33Z,TuxBox #6,2,fork-network,,1,711,671,40,0,0,0,0,0,0,0,1,2026-12-04T08:06:55Z
+VIctory-macOS #13,owner-295,2026-11-26T15:18:53Z,VIctory-macOS #10,5,fork-network,,27,1642,1165,3,3,1,0,3,0,3,447,1,2026-12-04T08:06:55Z
+VIctory #22,owner-284,2026-11-26T15:19:48Z,VIctory,1,fork-network,,4,698,693,5,5,3,0,3,0,1,0,1,2026-12-02T02:57:31Z
+Scarlight #4,owner-296,2026-11-26T15:25:40Z,ScarLight,5,fork-network,,247,2271,2241,265,24,50,0,54,0,8,12,37,2026-12-02T02:57:31Z
+Native-Victory-macOS #7,owner-297,2026-11-26T15:26:24Z,Native-Victory-macOS,6,fork-network,,14,2291,1251,8,0,0,0,0,0,0,591,1,
+VIctory-6900XT,owner-298,2026-11-26T15:32:43Z,VIctory-Belobug-AMD,7,fork-network,,1,789,787,2,0,0,0,0,0,0,0,1,
+VIctory-7900XTX #9,owner-299,2026-11-26T15:39:07Z,VIctory-Belobug-AMD,7,fork-network,,1,836,787,49,0,0,0,0,0,0,0,1,2026-11-27T16:52:52Z
+VIctory-7900XTX #10,owner-300,2026-11-26T15:43:50Z,VIctory-7900XTX,7,fork-network,,8,808,788,7,6,0,0,0,0,0,12,2,2026-11-27T16:52:52Z
+VIctory-macOS #14,owner-301,2026-11-26T15:44:44Z,VIctory-macOS,4,fork-network,,31,1421,1175,10,8,3,11,9,4,4,221,2,2026-12-04T08:06:55Z
+leonida #19,owner-302,2026-11-26T16:28:18Z,leonida #3,4,fork-network,,13,18418,14155,13,13,1,0,6,0,6,2500,1,2026-12-04T08:06:55Z
+victory-polaris,owner-303,2026-11-26T17:02:33Z,VIctory #7,5,tracker,,2,635,554,96,0,0,0,0,0,0,0,3,
+M1LK,owner-285,2026-11-26T17:59:29Z,,0,tracker,6,66,286,2,275,274,0,1,0,1,0,0,3,
+victory-rtx3060,owner-304,2026-11-26T18:06:41Z,victory-amd #2,7,tracker,,2,780,741,42,41,1,0,2,0,2,0,3,
+Kitty6,owner-305,2026-11-26T18:16:33Z,VIctory-Belobug-AMD,7,tracker,,6,1039,809,222,40,2,14,2,5,2,0,12,
+VIctory-macOS #15,owner-306,2026-11-26T18:50:18Z,VIctory-macOS #3,5,fork-network,,3,2151,1183,2,0,0,0,0,0,0,697,1,2026-12-04T08:06:55Z
+VIctory-AMD-4K,owner-307,2026-11-26T21:55:53Z,VIctory-Belobug-AMD,7,tracker,,2,896,762,128,14,10,2,10,1,1,0,5,
+VIctory-macOS-halfwave50,owner-308,2026-11-26T22:36:17Z,VIctory-macOS #9,6,tracker,6,4,1854,1313,403,402,81,8,81,4,3,67,14,2026-12-02T02:57:31Z
+Tequesta,owner-309,2026-11-26T23:47:22Z,victory-nvidia-8gb,5,tracker,,2,1851,723,91,5,0,0,0,0,0,276,2,
+PiloteBox,owner-310,2026-11-27T00:47:20Z,,0,tracker,,1,62,41,62,0,0,0,0,0,0,0,1,2026-11-28T01:36:03Z
+Victory-Grimkaaah,owner-311,2026-11-27T01:10:07Z,,0,tracker,,1,2,1,2,2,0,0,0,0,0,0,1,2026-11-30T08:41:59Z
+TuxBox #14,owner-312,2026-11-27T02:22:39Z,TuxBox #6,2,fork-network,,6,1669,784,5,4,0,0,0,0,0,673,2,2026-12-04T08:06:55Z
+ruff-lab #2,owner-313,2026-11-27T03:57:38Z,ruff-lab,1,fork-network,,1,363,301,53,29,0,0,0,0,0,3,3,2026-12-04T08:06:55Z
+VIctory-macOS #16,owner-314,2026-11-27T05:21:20Z,VIctory-macOS,4,fork-network,,35,1970,1310,3,0,1,0,4,0,4,492,1,2026-12-04T08:06:55Z
+xcl #29,owner-315,2026-11-27T07:04:11Z,xcl,1,fork-network,,3,2656,1344,2,0,1,0,1,0,1,968,1,2026-12-04T08:06:55Z
+VIctory-macOS #17,owner-316,2026-11-27T07:29:18Z,VIctory-macOS,4,fork-network,,36,1976,1329,3,3,0,0,0,0,0,478,1,2026-12-04T08:06:55Z
+VIctory-macOS #18,owner-317,2026-11-27T13:55:06Z,VIctory-macOS,4,fork-network,,36,1976,1362,3,1,1,0,4,0,4,445,1,2026-12-04T08:06:55Z
+El1xr,owner-318,2026-11-27T14:39:35Z,AnyXboxX,1,tracker,,110,3745,1028,1646,0,0,0,0,0,0,0,1,
+TuxBox #15,owner-319,2026-11-27T17:07:09Z,TuxBox #6,2,fork-network,,34,1699,871,77,0,13,1,13,1,2,554,3,2026-12-04T08:06:55Z
+xvalkyrie #8,owner-320,2026-11-27T18:41:03Z,xvalkyrie #2,2,fork-network,,3,447,447,2,2,0,0,0,0,0,0,1,
+VI-macOS,owner-321,2026-11-27T18:44:27Z,VIctory-macOS #3,5,fork-network,,3,2067,1339,4,0,0,489,0,17,0,0,2,2026-12-04T08:06:55Z
+VIctory-NVIDIA #5,owner-322,2026-11-27T22:31:11Z,VIctory-Belobug-AMD #4,5,fork-network,,89,3965,1424,148,4,19,6,30,2,5,1357,14,2026-12-02T02:57:31Z
+VIctory-NVIDIA #6,owner-323,2026-11-28T02:48:03Z,VIctory-Belobug-AMD #4,5,fork-network,,1,3215,1479,4,0,0,1012,0,12,0,0,1,2026-12-02T02:57:31Z
+VIctory-NVIDIA #7,owner-288,2026-11-28T07:22:59Z,VIctory-Belobug-AMD #4,5,fork-network,,25,3296,1480,116,0,3,9,3,1,1,974,2,2026-12-02T02:57:31Z
+VIctory-NVIDIA #8,owner-324,2026-11-28T08:18:58Z,VIctory-Belobug-AMD #4,5,fork-network,,3,1508,1480,28,28,0,0,0,0,0,0,3,2026-11-28T23:51:47Z
+VIctory-AMD-4K #2,owner-325,2026-11-28T11:32:04Z,VIctory-AMD-4K,8,fork-network,,5,854,785,22,0,0,10,0,1,0,33,2,
+VIctory-NVIDIA #9,owner-326,2026-11-28T12:06:40Z,VIctory-Belobug-AMD #4,5,fork-network,,9,3265,1482,56,4,0,0,0,0,0,1011,4,2026-12-02T02:57:31Z
+VIctory-NVIDIA #10,owner-327,2026-11-28T15:54:14Z,VIctory-Belobug-AMD #4,5,fork-network,,1,1991,1485,505,0,0,0,0,0,0,0,1,2026-12-02T02:57:31Z
+VIctory-macOS #19,owner-328,2026-11-28T18:48:09Z,VIctory-macOS #3,5,fork-network,,6,1938,1446,5,0,2,0,8,0,4,325,1,2026-12-04T08:06:55Z
+VIctory-macOS #20,owner-329,2026-11-28T19:22:35Z,VIctory-macOS #3,5,fork-network,,2,1473,1446,27,0,0,0,0,0,0,0,2,2026-12-04T08:06:55Z
+TuxBox #16,owner-330,2026-11-28T20:42:45Z,TuxBox #6,2,fork-network,,50,2406,1879,710,128,2,0,2,0,1,399,6,2026-12-04T08:06:55Z
+VIctory-macOS #21,owner-331,2026-11-29T04:35:50Z,VIctory-macOS #3,5,fork-network,,4,2016,1479,38,37,1,60,4,5,4,250,3,2026-12-04T08:06:55Z
+VIctory-macOS #22,owner-332,2026-11-29T15:25:05Z,VIctory-macOS #3,5,fork-network,,41,1905,1506,18,0,12,0,40,0,4,243,2,2026-12-04T08:06:55Z
+xcl #30,owner-333,2026-11-29T17:24:46Z,xcl,1,fork-network,,14,2984,2489,116,6,5,121,11,6,4,89,11,2026-12-04T08:06:55Z
+Xbox2Windows #24,owner-334,2026-11-29T18:24:42Z,Xbox2Windows #2,2,fork-network,,15,6088,5701,18,0,0,0,0,0,0,251,1,2026-12-04T08:06:55Z
+VIctory-macOS #23,owner-335,2026-11-29T18:44:56Z,VIctory-macOS #10,5,fork-network,,350,5692,3024,923,795,128,33,269,6,15,279,49,2026-12-04T08:06:55Z
+VIctory-NVIDIA #11,owner-336,2026-11-29T20:34:42Z,VIctory-NVIDIA,6,fork-network,,5,3190,3179,7,7,0,0,0,0,0,0,1,2026-12-02T02:57:31Z
+VIctory-AMD-4K #3,owner-337,2026-11-29T21:56:22Z,VIctory-AMD-4K,8,fork-network,,3,859,859,2,2,2,0,2,0,1,0,1,
+OpenScarlett #3,owner-338,2026-11-29T23:27:51Z,OpenScarlett,1,fork-network,,3,164,164,11,11,0,0,0,0,0,0,1,
+Keylime,owner-339,2026-11-30T00:55:38Z,,0,tracker,5,1,72,68,72,71,0,0,0,0,0,0,2,
+VIctory-macOS #24,owner-340,2026-11-30T12:32:27Z,VIctory-macOS #7,8,fork-network,,6,1759,1616,6,4,4,0,20,0,5,78,1,2026-12-04T08:06:55Z
+Xbox2Windows #25,owner-341,2026-11-30T12:41:00Z,Xbox2Windows,1,fork-network,,77,6931,6237,84,12,8,91,26,9,5,278,2,2026-12-04T08:06:55Z
+mandy #2,owner-342,2026-11-30T16:45:26Z,leonida #10,8,fork-network,,305,19186,18070,60,30,0,0,0,0,0,565,1,2026-12-04T08:06:55Z
+xcl #31,owner-343,2026-12-01T00:52:38Z,xcl,1,fork-network,,8,3914,3753,82,75,0,10,0,2,0,0,3,2026-12-03T07:45:45Z
+VIctory-macOS #25,owner-344,2026-12-01T03:18:08Z,VIctory-macOS,4,fork-network,,77,1872,1799,15,0,15,16,60,2,4,0,2,2026-12-03T07:45:45Z
+Not-Enough-FPS-Kelvaroq,owner-345,2026-12-01T05:06:31Z,kelvaroq,1,fork-network,,3,60,58,2,0,0,0,0,0,0,0,1,2026-12-04T08:06:55Z
+VIctory-macOS #26,owner-346,2026-12-01T08:00:20Z,VIctory-macOS #23,6,fork-network,,64,2296,2203,13,5,13,0,52,0,6,48,3,2026-12-04T08:06:55Z
+VIctory-macOS #27,owner-347,2026-12-01T15:59:13Z,VIctory-macOS831,6,fork-network,,2,2077,1896,18,0,0,80,0,9,0,0,1,2026-12-04T08:06:55Z
+victory-polaris-vega64,owner-348,2026-12-01T16:31:11Z,victory-polaris,6,fork-network,,3,695,629,66,0,0,0,0,0,0,0,1,
+Xbox2Windows #26,owner-349,2026-12-01T17:55:50Z,Xbox2Windows #2,2,fork-network,,2,6118,6117,3,0,0,0,0,0,0,0,2,2026-12-04T08:06:55Z
+mandy #3,owner-350,2026-12-01T20:10:30Z,mandy,1,fork-network,,5,18286,18141,7,0,0,0,0,0,0,92,2,2026-12-04T08:06:55Z
+mandy-fork,owner-351,2026-12-01T21:17:20Z,mandy,1,fork-network,,12,18437,18271,19,19,4,0,17,0,6,99,2,2026-12-04T08:06:55Z
+mandy-fork #2,owner-075,2026-12-01T22:00:36Z,mandy,1,fork-network,,4,18493,18158,7,7,0,0,0,0,0,202,1,2026-12-04T08:06:55Z
+mandy #4,owner-352,2026-12-01T23:22:41Z,mandy,1,fork-network,,3,18504,18178,5,0,0,0,0,0,0,196,1,2026-12-04T08:06:55Z
+mandy #5,owner-353,2026-12-01T23:43:14Z,mandy-fork,2,fork-network,,10,18401,18369,76,0,1,0,3,0,3,19,3,2026-12-04T08:06:55Z
+mandy #6,owner-354,2026-12-01T23:53:27Z,mandy,1,fork-network,,18,18582,18183,28,28,0,0,0,0,0,224,1,2026-12-04T08:06:55Z
+VIctory-macOS #28,owner-355,2026-12-02T00:01:33Z,VIctory-macOS831,6,fork-network,,28,2151,1934,15,0,13,0,13,0,1,100,2,2026-12-04T08:06:55Z
+Kristy,owner-356,2026-12-02T01:32:27Z,mandy,1,fork-network,,1,18691,18139,47,0,0,293,0,12,0,0,1,2026-12-04T08:06:55Z
+mandy #7,owner-357,2026-12-02T01:47:48Z,mandy,1,fork-network,,2,18619,18277,14,14,0,195,0,11,0,0,2,2026-12-04T08:06:55Z
+xcl #32,owner-358,2026-12-02T02:44:01Z,xcl #14,3,fork-network,,11,2768,2656,12,12,0,0,0,0,0,61,1,2026-12-04T08:06:55Z
+mandy #8,owner-359,2026-12-02T11:20:37Z,mandy,1,fork-network,,8,18574,18469,3,2,0,51,0,6,0,0,2,2026-12-04T08:06:55Z
+xbox-emulator #20,owner-360,2026-12-02T20:36:21Z,xbox-emulator,1,fork-network,,4,616,595,24,0,0,2,0,1,0,0,2,
+mandy #9,owner-361,2026-12-02T21:06:08Z,mandy,1,fork-network,,19,18765,18650,4,0,0,0,0,0,0,84,1,2026-12-04T08:06:55Z
