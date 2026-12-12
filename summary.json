@@ -1,0 +1,117 @@
+{
+ "generated": "2026-12-12T09:48:57Z",
+ "start": "2026-11-20T00:00:00Z",
+ "bins": 538,
+ "seedCount": 83,
+ "unavailable": 53,
+ "forkNetworkFound": 1,
+ "gone": 265,
+ "projects": 373,
+ "recorded": 475,
+ "excluded": 102,
+ "minOwnChanges": 2,
+ "owners": 363,
+ "roots": 39,
+ "maxDepth": 8,
+ "commits": 118892,
+ "mergeCommits": 29588,
+ "changes": 72575,
+ "travelled": 14473,
+ "travelled2": 7861,
+ "travelled5": 2407,
+ "twoHop": 738,
+ "maxReach": 18,
+ "events": 38567,
+ "mirrored": 207030,
+ "sameOwnerEvents": 134,
+ "eventsByMode": {
+  "sync": 207030,
+  "merge": 37489,
+  "reapply": 1078
+ },
+ "pairs": 1503,
+ "givers": 226,
+ "takers": 188,
+ "both": 146,
+ "lagMedianH": 15.4,
+ "lagQ1H": 4.0,
+ "lagQ3H": 46.5,
+ "lagHist": [
+  3714,
+  4080,
+  3918,
+  5385,
+  6593,
+  5887,
+  8990
+ ],
+ "lagEdges": [
+  1,
+  3,
+  6,
+  12,
+  24,
+  48
+ ],
+ "lagBasis": 38567,
+ "agentChanges": 22095,
+ "agentShare": 30.4,
+ "agentFamilies": {
+  "Claude": 20889,
+  "Copilot": 302,
+  "Codex": 276,
+  "Cursor": 486,
+  "Other agent": 142
+ },
+ "agentProjects": 235,
+ "agentTakenShare": 26.2,
+ "plainTakenShare": 17.2,
+ "convergentPatches": 554,
+ "new24": 387,
+ "newPrev24": 298,
+ "adopt24": 0,
+ "adoptPrev24": 0,
+ "active24": 5,
+ "reachHist": [
+  [
+   1,
+   6612
+  ],
+  [
+   2,
+   2391
+  ],
+  [
+   3,
+   1364
+  ],
+  [
+   4,
+   1699
+  ],
+  [
+   5,
+   1213
+  ],
+  [
+   6,
+   439
+  ],
+  [
+   7,
+   36
+  ],
+  [
+   8,
+   168
+  ],
+  [
+   9,
+   188
+  ],
+  [
+   10,
+   363
+  ]
+ ]
+}
